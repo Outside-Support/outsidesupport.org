@@ -4,11 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Outside Support</title>
+  <meta name="description" content="Get in touch with Outside Support, a nonprofit offering free online peer support groups for middle schoolers who have experienced bullying." />
+  <link rel="canonical" href="https://outsidesupport.org/outside-support-contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Outside Support" />
+  <meta property="og:title" content="Contact — Outside Support" />
+  <meta property="og:description" content="Get in touch with Outside Support, a nonprofit offering free online peer support groups for middle schoolers who have experienced bullying." />
+  <meta property="og:url" content="https://outsidesupport.org/outside-support-contact.html" />
+  <meta property="og:image" content="https://outsidesupport.org/video-poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,300&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="favicon.png?v=3" />
   <link rel="stylesheet" href="contact.css?v=4" />
   <script src="contact-config.js" defer></script>
   <script src="contact.js" defer></script>
+  <!-- Google tag (gtag.js) — GA4 + Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQTMWCMP8Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-EQTMWCMP8Y');
+    gtag('config', 'AW-18565855510');
+    window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
+  </script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -123,7 +142,8 @@ nav{position:sticky;top:0;left:auto;right:auto;z-index:100;background:rgba(249,2
 .nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none;width:auto;flex-wrap:nowrap;padding-bottom:0;}
 .nav-links a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--mid-gray);cursor:pointer;white-space:nowrap;transition:color .2s;}
 .nav-links a:hover{color:var(--teal);}
-.nav-links a.active{color:var(--teal);font-weight:600;}
+.nav-links a.active{color:var(--teal-dark);font-weight:600;position:relative;}
+.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:2px;background:var(--amber);}
 .nav-cta{background:var(--teal);color:#fff !important;padding:.5rem 1.2rem;border-radius:100px;font-size:.85rem !important;font-weight:600 !important;}
 .nav-cta:hover{background:var(--teal-dark) !important;}
 .page-hero{margin-top:0 !important;}

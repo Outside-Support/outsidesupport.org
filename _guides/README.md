@@ -43,11 +43,12 @@ python3 -B -m unittest discover -s _guides
 node --test _guides/test_contact.js
 ```
 
-The contact tests simulate the form endpoint and Google tags. A confirmed `interest-home`
-submission sends `generate_lead` to GA4. School referrals retain their existing Ads conversion.
-The `lead_source` is `district_guide`, `guide_directory` or `website`. For a direct visit from
-a known district page, `guide` uses the same public key as `guide_cta_click`. When a referrer is
-unavailable or a visitor goes through another page, the event falls back to `website`.
+The contact tests simulate the form endpoint and Google tags. The homepage, directory and
+district inquiry forms send `generate_lead` to GA4 only after the server confirms success.
+School referrals retain their existing Ads conversion. Opening a guide form sends
+`guide_cta_click`. Both guide events use the same public `guide` key and a `lead_source` of
+`district_guide` or `guide_directory`. For homepage submissions, the script recognizes
+direct referrals from a known guide or the directory. Other visits default to `website`.
 The event parameters contain no form values. No tracking cookies or storage are added by this code.
 
 ## Research rules

@@ -11,21 +11,33 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
                        ok = true, endpoint = "https://example.invalid/", blocked = false } = {}) {
   const events = [];
   const button = {};
-  const status = {};
-  let submit, posts = 0;
+  const status = { focus() {}, querySelector: () => ({}) };
+  const key = type.startsWith("interest-guide-") ? type.slice("interest-guide-".length) : undefined;
+  let submit, open, posts = 0;
   const form = {
     hidden: false,
+    dataset: { guide: key },
+    elements: { namedItem: () => ({ value: "6th grade" }) },
+    reset() {},
     parentNode: { querySelector: () => status },
     getAttribute: key => key === "data-referral-capture" ? type : null,
     addEventListener: (name, handler) => { submit = handler; },
     querySelector: key => key.startsWith("button") ? button : { value: "fixture@example.invalid" }
   };
+  const dialog = { showModal() {}, querySelector: () => form, addEventListener() {} };
+  const trigger = { addEventListener: (name, handler) => { open = handler; } };
   const sandbox = {
     URL, URLSearchParams, AbortController, setTimeout, clearTimeout,
     document: {
       referrer,
       addEventListener: (name, handler) => handler(),
-      querySelectorAll: key => key === "[data-referral-capture]" ? [form] : []
+      getElementById: id => id === "group-inquiry" ? (key ? dialog : null) : {},
+      querySelector: () => ({ href: guide }),
+      querySelectorAll: selector => {
+        if (selector === "[data-referral-capture]") return [form];
+        if (selector === '[aria-controls="group-inquiry"]') return [trigger];
+        return [];
+      }
     },
     window: {
       location: { origin: site, href: site + "/#form" },
@@ -42,10 +54,41 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
   for (const script of ["report-bullying/guide-sources.js", "contact.js"]) {
     vm.runInNewContext(readFileSync(join(__dirname, "..", script), "utf8"), sandbox);
   }
-  return { submit: () => submit({ preventDefault() {} }), events, form, button, posts: () => posts };
+  return { submit: () => submit({ preventDefault() {} }), open: () => open({ preventDefault() {} }),
+           events, form, button, posts: () => posts };
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
+
+test("in-page inquiries use the current guide or directory, with one lead per success", async () => {
+  for (const key of ["lausd", "directory"]) {
+    const f = formFixture({ type: "interest-guide-" + key, referrer: site + "/report-bullying/" });
+    const params = { send_to: "G-EQTMWCMP8Y", guide: key,
+                     lead_source: key === "directory" ? "guide_directory" : "district_guide" };
+    f.open();
+    f.submit();
+    f.submit();
+    assert.deepEqual(f.events, [["event", "guide_cta_click", params]]);
+    await settle();
+    f.open();
+    f.submit();
+    assert.equal(f.posts(), 1);
+    assert.deepEqual(f.events, [
+      ["event", "guide_cta_click", params], ["event", "generate_lead", params],
+      ["event", "conversion", { send_to: "test-ads" }]
+    ]);
+  }
+});
+
+test("a failed guide request leaves the form available and records no lead", async () => {
+  const f = formFixture({ type: "interest-guide-lausd", body: '{"ok":false}' });
+  f.open();
+  f.submit();
+  await settle();
+  assert.deepEqual(f.events.map(e => e[1]), ["guide_cta_click"]);
+  assert.equal(f.form.hidden, false);
+  assert.equal(f.button.disabled, false);
+});
 
 test("one confirmed parent inquiry, no form or query data, Ads preserved", async () => {
   const f = formFixture({ referrer: guide + "?email=private#form", body: '{"ok":true,"alertSent":false}' });

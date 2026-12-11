@@ -23,25 +23,15 @@
   }
 
   // Use only a known public guide key. Never copy a URL or form field to GA4.
-  function trackParentLead() {
-    if (typeof window.gtag !== "function") return;
+  function referringGuide() {
+    if (!document.referrer) return;
     try {
-      var params = { send_to: "G-EQTMWCMP8Y", lead_source: "website" };
-      if (document.referrer) {
-        var source = new URL(document.referrer);
-        if (source.origin === window.location.origin) {
-          var guide = (window.OUTSIDE_SUPPORT_GUIDES || {})[source.pathname];
-          if (guide) {
-            params.lead_source = "district_guide";
-            params.guide = guide;
-          } else if (source.pathname === "/report-bullying/") {
-            params.lead_source = "guide_directory";
-          }
-        }
-      }
-      window.gtag("event", "generate_lead", params);
+      var source = new URL(document.referrer);
+      if (source.origin !== window.location.origin) return;
+      if (source.pathname === "/report-bullying/") return "directory";
+      return (window.OUTSIDE_SUPPORT_GUIDES || {})[source.pathname];
     } catch (err) {
-      if (window.console && console.warn) console.warn("Lead tracking failed:", err);
+      return;
     }
   }
 
@@ -76,16 +66,17 @@
     if (inquiryLink) status.querySelector("a").href = inquiryLink.href;
   }
 
-  function trackGuideEvent(event, guide) {
+  function trackInquiryEvent(event, guide) {
     if (typeof window.gtag !== "function") return;
     try {
-      window.gtag("event", event, {
-        send_to: "G-EQTMWCMP8Y",
-        guide: guide,
-        lead_source: guide === "directory" ? "guide_directory" : "district_guide"
-      });
+      var params = { send_to: "G-EQTMWCMP8Y", lead_source: "website" };
+      if (guide) {
+        params.guide = guide;
+        params.lead_source = guide === "directory" ? "guide_directory" : "district_guide";
+      }
+      window.gtag("event", event, params);
     } catch (err) {
-      if (window.console && console.warn) console.warn("Guide tracking failed:", err);
+      if (window.console && console.warn) console.warn("Inquiry tracking failed:", err);
     }
   }
 
@@ -97,7 +88,7 @@
       link.addEventListener("click", function (event) {
         event.preventDefault();
         dialog.showModal();
-        if (!form.hidden) trackGuideEvent("guide_cta_click", form.dataset.guide);
+        if (!form.hidden) trackInquiryEvent("guide_cta_click", form.dataset.guide);
       });
     });
     dialog.addEventListener("click", function (event) {
@@ -218,9 +209,9 @@
               document.getElementById("group-title").textContent = "Thanks for reaching out!";
               form.parentNode.querySelector(".inquiry-action[data-close]").hidden = false;
               status.focus();
-              trackGuideEvent("generate_lead", guide);
+              trackInquiryEvent("generate_lead", guide);
             } else if (payload.formType === "interest-home") {
-              trackParentLead();
+              trackInquiryEvent("generate_lead", referringGuide());
             }
             trackAdsConversion();
           })

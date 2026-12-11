@@ -38,7 +38,9 @@ class GuideTests(unittest.TestCase):
         org = structured_data((ROOT / "index.html").read_text())
         self.assertEqual(org["@type"], "Organization")
         self.assertTrue((ROOT / urlsplit(org["logo"]).path.lstrip("/")).is_file())
-        self.assertEqual(structured_data((ROOT / "report-bullying/index.html").read_text())["publisher"]["@id"], org["@id"])
+        directory = (ROOT / "report-bullying/index.html").read_text()
+        self.assertEqual(structured_data(directory)["publisher"]["@id"], org["@id"])
+        self.assertIn('data-referral-capture="interest-guide-directory" data-guide="directory"', directory)
         paths = {build.url_path(d): d for d in DISTRICTS}
         source_map = (ROOT / "report-bullying/guide-sources.js").read_text()
         self.assertEqual(json.loads(source_map.split(" = ", 1)[1].strip().rstrip(";")),
@@ -49,6 +51,8 @@ class GuideTests(unittest.TestCase):
                 page = (ROOT / path[1:] / "index.html").read_text()
                 self.assertNotIn("claude:search", page)
                 self.assertNotIn("search_summary", d)
+                key = d["key"]
+                self.assertIn(f'data-referral-capture="interest-guide-{key}" data-guide="{key}"', page)
                 title = html.unescape(re.search(r"<title>(.+?)</title>", page)[1])
                 self.assertIn(d["district_name"].lower(), title.lower())
                 self.assertIn(d["alternate_names"][0], title)

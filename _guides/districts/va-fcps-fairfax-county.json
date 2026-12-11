@@ -148,7 +148,7 @@
               ],
               [
                 "<strong>Title IX complaint</strong> (sexual harassment only)",
-                "<a href=\"https://fcps.guardianconduct.com/incident-reporting\" rel=\"noopener\">Online complaint form</a>, titleixcoordinator@fcps.edu, 571-423-4074",
+                "<a href=\"https://fcps.guardianconduct.com/incident-reporting\" rel=\"noopener\">Online complaint form</a>, titleixcoordinator@fcps.edu, <a href=\"https://www.fcps.edu/title-ix\" rel=\"noopener\">Title IX office</a> at 571-423-4074",
                 "Any time",
                 "Evidence gathering in about 30 days. Each side gets 10 calendar days to respond, twice. A dismissal can be appealed."
               ],
@@ -326,9 +326,7 @@
     }
   ],
   "sources": "FCPS <a href=\"https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and\" rel=\"noopener\">Bullying Prevention and Intervention</a>, <a href=\"https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights\" rel=\"noopener\">Student Rights and Responsibilities</a> (2026-27), <a href=\"https://www.fcps.edu/ombuds\" rel=\"noopener\">Office of the Ombuds</a>, <a href=\"https://www.fcps.edu/title-ix\" rel=\"noopener\">Title IX</a>, <a href=\"https://www.fcps.edu/about-fcps/registration/student-transfer-information\" rel=\"noopener\">Student Transfer Information</a> and School Board pages. Code of Virginia §§ 22.1-279.6, 22.1-87 and 2.2-3907, and 8VAC20-81-200. Fairfax County Government <a href=\"https://www.fairfaxcounty.gov/youthsurvey\" rel=\"noopener\">Youth Survey</a>, police and hotline pages. Virginia Office of the Attorney General. U.S. Department of Education Office for Civil Rights.",
-  "unverified": [
-    "Title IX coordinator phone: the Title IX page and the Regulation 2601 text inside the 2026-27 SR&R show 571-423-4074; the booklet's contact page for Title IX complaints shows 571-423-3153. The page uses 571-423-4074 and also gives the email. On 2026-12-11 the Title IX page still showed only 571-423-4074; the older Title IX parent and student resource pages that search engines list with 571-423-3153 now return Access denied. Ask: \"Is 571-423-4074 the current direct line for the Title IX Coordinator, and does 571-423-3153 still reach the office?\" Who: titleixcoordinator@fcps.edu."
-  ],
+  "unverified": [],
   "facts": [
     {
       "claim": "FCPS staff must report bullying immediately to the principal or designee; students, parents and others can report by in-person appointment, phone call, email, or the school's anonymous bullying reporting tool.",
@@ -574,6 +572,7 @@
   "notes": [
     "The survey chart shows Fairfax County alone. Virginia and U.S. YRBS values exist only for odd years, so they don't match the county's annual series.",
     "Settled 2026-12-11: the Virginia Human Rights Act covers educational institutions as places of public accommodation (§ 2.2-3904) and treats conduct that violates federal discrimination statutes as an unlawful discriminatory practice (§ 2.2-3902), so the Office of Civil Rights route on the page stands. Whether it opens a case on a given student-on-student complaint is its own decision.",
-    "fcps.edu/title-ix/about-us and /title-ix/parent-resources return 403 Access denied in a browser; the SR&R PDF refuses curl."
+    "fcps.edu/title-ix/about-us and /title-ix/parent-resources return 403 Access denied in a browser; the SR&R PDF refuses curl.",
+    "2026-12-11 review. The official Title IX page and Regulation 2601 agree on 571-423-4074. The alternate booklet number 571-423-3153 is not used."
   ]
 }

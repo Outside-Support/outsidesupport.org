@@ -24,7 +24,7 @@
   "h1": "How to report bullying in Gwinnett County Public Schools",
   "quick": {
     "heading": "Report GCPS bullying to an administrator, in writing",
-    "body": "Email the assistant principal or principal, or use the anonymous GCPS Tips line. Georgia law makes the school investigate promptly, but GCPS publishes no deadline in days.",
+    "body": "Email the assistant principal or principal, or use the anonymous GCPS Tips line. Ask the school when to expect the results of its investigation.",
     "buttons": [
       {
         "label": "Send an anonymous tip to GCPS",
@@ -79,7 +79,7 @@
             "rows": [
               [
                 "Investigate and decide whether bullying happened",
-                "\"Promptly\" (state model policy). No number of days"
+                "Promptly under the state model policy. Ask the principal for the school’s timeline."
               ],
               [
                 "Tell you if your child is found to be a target, with counseling referrals",
@@ -87,7 +87,7 @@
               ],
               [
                 "Send a letter of findings on a discrimination complaint",
-                "No deadline in Procedure JCE"
+                "Ask the school’s Title IX Coordinator for the date"
               ],
               [
                 "Send a student in grades 6 to 12 to alternative school",
@@ -97,7 +97,7 @@
           }
         },
         {
-          "p": "With no deadline in writing, ask the principal for a date."
+          "p": "Ask the principal to confirm the investigation timeline in writing."
         },
         {
           "email": {
@@ -149,9 +149,9 @@
               ],
               [
                 "<strong>Appeal</strong>",
-                "In writing to the Executive Director of Employee Relations and Compliance, 678-301-6811. An older version of Procedure JCE that GCPS still posts names a different office, so confirm at that number.",
-                "10 business days",
-                "Aims for 10 business days. Final"
+                "The handbook says to write to the Executive Director of Employee Relations and Compliance. The <a href=\"https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure\" rel=\"noopener\">HR version of JCE</a> names a School Improvement Team member. Confirm the recipient at 678-301-6811 before filing.",
+                "10 business days from the school’s decision under the handbook",
+                "The handbook aims for 10 business days. The HR version says 5 working days."
               ],
               [
                 "<strong>Board of Education formal hearing</strong>",
@@ -349,8 +349,7 @@
   ],
   "sources": "GCPS <a href=\"https://www.gcpsk12.org/schools/safety-and-security/bullying\" rel=\"noopener\">bullying page</a>, <a href=\"https://www.gcpsk12.org/students/report-a-concern\" rel=\"noopener\">Report a Concern</a>, <a href=\"https://www.gcpsk12.org/families/parents-bill-of-rights/addressing-concerns-at-school\" rel=\"noopener\">Addressing Concerns at School</a>, the Student Conduct Behavior Code, Policy and Procedure JCE, <a href=\"https://www.gcpsk12.org/schools/permissive-transfers\" rel=\"noopener\">permissive transfers</a> and the <a href=\"https://www.gcpsk12.org/about-us/board\" rel=\"noopener\">Board of Education</a>. Georgia Department of Education <a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\">formal hearings and appeals</a>, discrimination complaint and special education complaint pages. <a href=\"https://apps.gadoe.org/GSHSSurveyResults/Pages/default.aspx\" rel=\"noopener\">Georgia Student Health Survey results</a>. Georgia General Assembly, SB 351 (2024). U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "Investigation deadline: the page says GCPS publishes no number of days. Policy JCD, the board's bullying policy, is not on the public BoardDocs site (its Policies tab is empty) and the Simbli policy library needs a login, so a deadline in JCD or a procedure under it could not be ruled out. Ask: \"Does Policy JCD or any GCPS procedure give a number of days to investigate a bullying report and tell the parent the result?\" Who: Office of Student Discipline, 770-513-6607, or Board Services, MySchoolBoard@gcpsk12.org.",
-    "Two official versions of Procedure JCE conflict. The handbook version (linked, undated, uses current Title IX terms) sends appeals to the Executive Director of Employee Relations and Compliance within 10 business days, decision aimed for in 10. The HR page version (https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure, effective March 18, 2021) sends appeals to the School Improvement Team member within 10 working days, answer aimed for in 5, and says district Title IX investigations take about 30 to 45 working days. The page follows the handbook and tells parents to confirm. Ask: \"Which version of Procedure JCE is in force, and who receives a written appeal of a school's discrimination finding?\" Who: Employee Relations and Compliance, 678-301-6811."
+    "The handbook and HR versions of Procedure JCE name different appeal offices and response targets. Which version governs? Ask Employee Relations and Compliance at 678-301-6811."
   ],
   "facts": [
     {
@@ -551,6 +550,7 @@
     }
   ],
   "notes": [
-    "GCPS BoardDocs (go.boarddocs.com/ga/gcps) shows no active policies; gcpsk12.org pages refuse curl and were read in a browser."
+    "GCPS BoardDocs (go.boarddocs.com/ga/gcps) shows no active policies; gcpsk12.org pages refuse curl and were read in a browser.",
+    "2026-12-11 review. The public handbook points to Policy JCD. Its investigation timeline could not be confirmed. The guide no longer claims that GCPS has no deadline."
   ]
 }

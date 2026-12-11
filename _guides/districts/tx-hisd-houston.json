@@ -114,7 +114,7 @@
         {
           "ul": [
             "<strong>Your school's deputy chief.</strong> Each school's division deputy chief is listed in the <a href=\"https://www.houstonisd.org/schools-academics/our-schools\" rel=\"noopener\">HISD school directory</a>.",
-            "<strong>Family Connections Center</strong>, the central office for parent concerns. 713-556-7121 (the Student Handbook lists 713-556-FACE, 3223), ParentAssistance@houstonisd.org, or the <a href=\"https://forms.office.com/Pages/ResponsePage.aspx?id=Zpnr9TaTM0uIlZmCQlsT7fwwoycb_MNIgZiQe9Hg3MVUNjZTM0VKOEM0NEM4M1FMUE01QkpaWjdHTy4u&amp;origin=QRCode\" rel=\"noopener\">online concern form</a>. Monday to Friday, 8am to 4:30pm.",
+            "<strong>Family Connections Center</strong>, the central office for parent concerns. 713-556-7121, ParentAssistance@houstonisd.org, or the <a href=\"https://forms.office.com/Pages/ResponsePage.aspx?id=Zpnr9TaTM0uIlZmCQlsT7fwwoycb_MNIgZiQe9Hg3MVUNjZTM0VKOEM0NEM4M1FMUE01QkpaWjdHTy4u&amp;origin=QRCode\" rel=\"noopener\">online concern form</a>. Monday to Friday, 8am to 4:30pm.",
             "<strong>HISD Police safety concerns:</strong> pdconcerns@houstonisd.org."
           ]
         }
@@ -176,7 +176,7 @@
       "who": "Board of Managers · Commissioner · State legislators",
       "blocks": [
         {
-          "p": "HISD is under state control. Since June 1, 2023 a nine-member <strong>Board of Managers</strong>, appointed by the Texas Commissioner of Education, has run the district. In June 2025 TEA extended its authority to June 1, 2027. The nine elected trustees still hold office but have no governing power. The Commissioner decides when they return, and that date could change. Check the HISD Board pages for who governs before a Level Three appeal."
+          "p": "HISD’s nine-member <strong>Board of Managers</strong> was appointed by the Texas Commissioner of Education. In June 2025, <a href=\"https://tea.texas.gov/about-tea/newsroom/tea-announces-extension-houston-isd-intervention-and-new-appointments-houston-isd-board-managers\" rel=\"noopener\">the state announced an extension</a> through June 1, 2027. Before a Level Three appeal, check <a href=\"https://www.houstonisd.org/board-governance/our-board\" rel=\"noopener\">HISD’s current board</a> and confirm the hearing body with Board Services."
         },
         {
           "ul": [
@@ -381,14 +381,13 @@
     }
   ],
   "sources": "HISD <a href=\"https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources\" rel=\"noopener\">Anti-Bullying Resources</a>, <a href=\"https://www.houstonisd.org/contact-hisd\" rel=\"noopener\">Contact HISD</a>, <a href=\"https://www.houstonisd.org/families-students/family-support-services/continuum-of-care/family-connections-center\" rel=\"noopener\">Family Connections Center</a>, <a href=\"https://www.houstonisd.org/board-governance/board-meetings\" rel=\"noopener\">Board Meetings</a> and <a href=\"https://www.houstonisd.org/board-governance/trustees\" rel=\"noopener\">Elected Trustees</a> pages, the <a href=\"https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf\" rel=\"noopener\">2026–27 Student Handbook</a>, and Board Policies FFI, FFH, FNG and FDB on <a href=\"https://pol.tasb.org/PolicyOnline?key=592\" rel=\"noopener\">Policy Online</a>. Texas Education Agency <a href=\"https://tea.texas.gov/about-tea/newsroom/tea-announces-extension-houston-isd-intervention-and-new-appointments-houston-isd-board-managers\" rel=\"noopener\">June 2025 release</a>, <a href=\"https://tea.texas.gov/about-tea/government-relations-and-legal/hearings-and-appeals/texas-education-code-ss-7057-grievance-appeals\" rel=\"noopener\">grievance appeals</a> and <a href=\"https://tea.texas.gov/special-populations-and-support/special-education/dispute-resolution/special-education-complaints-process\" rel=\"noopener\">special education complaints</a> pages. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "Family Connections Center phone: the FCC web page and Contact HISD page say 713-556-7121; the 2026–27 Student Handbook says 713-556-FACE (3223). The page shows both. Question: does 713-556-3223 still reach the Family Connections Center? Ask the FCC at 713-556-7121 or ParentAssistance@houstonisd.org.",
-    "When elected trustees regain control is unsettled. TEA's June 2025 release sets June 1, 2027; TEA's newsroom has no 2026 release on the timeline (checked December 11, 2026; latest Houston item is the July 16, 2026 board change), while November 2026 news reports say managers expect to hand over by mid-January 2027. The page gives June 1, 2027 and says the date could change. Question: on what date do the elected trustees resume governing, and who hears Level Three grievances after that? Ask HISD Board Services, BoardServices@HoustonISD.org."
-  ],
+  "unverified": [],
   "notes": [
     "No HISD web page with an online, electronic-filing version of the FNG grievance form was found, though Education Code 26A.003 requires one. The 2026–27 Student Handbook leaves the online link blank and says forms are at the principal's or superintendent's office; the page now says that. The FNG exhibit on Policy Online (issued 7/6/2015) still lists Regional Superintendent and Board of Education.",
     "The 24-hour parent notice in FFI(LOCAL) is stricter than the state minimum (third business day) that the 2026–27 handbook repeats; the board policy controls and the page shows both.",
-    "houstonisd.org pages return a Cloudflare challenge to scripts (December 2026)."
+    "houstonisd.org pages return a Cloudflare challenge to scripts (December 2026).",
+    "2026-12-11 review. The Family Connections Center and Contact HISD pages agree on 713-556-7121. The guide omits the unconfirmed handbook number 713-556-3223.",
+    "2026-12-11 review. The TEA extension date is attributed to its June 2025 announcement. The guide does not predict a handover or identify a future appeals body. Recheck HISD governance before the next review."
   ],
   "facts": [
     {

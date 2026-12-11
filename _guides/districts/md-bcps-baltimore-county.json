@@ -24,7 +24,7 @@
   "h1": "How to report bullying in Baltimore County Public Schools",
   "quick": {
     "heading": "The BCPS bullying form is the BHI Reporting Form",
-    "body": "Anyone can file it: a student, a parent, a close adult relative, a bystander. Once it's filed, the school has to start investigating within 2 business days and tell the target's parent within 3.",
+    "body": "A student, parent, close adult relative or bystander can file. Under Rule 5580, the school must begin investigating within 2 business days and notify the target’s parent within 3 business days.",
     "buttons": [
       {
         "label": "File a BCPS bullying report",
@@ -83,7 +83,7 @@
               ],
               [
                 "Start investigating",
-                "2 business days after the form (Rule 5580; the 2024-25 BCPS pamphlet says 5 school days)"
+                "Within 2 business days of the report or complaint under Rule 5580, section X. The district pamphlet says 5 school days. Ask about the shorter deadline."
               ],
               [
                 "Enter the report in the student information system",
@@ -134,7 +134,7 @@
       "who": "Superintendent · county Board · State Board",
       "blocks": [
         {
-          "p": "No BCPS page sets out an appeal of a bullying finding. Under Policy 8340, the county Board hears appeals only from a decision of the Superintendent or a designee. One way to get one is to ask the Chief of Schools office in writing for a decision on your complaint. That is a suggestion based on Policy 8340, not a published BCPS procedure."
+          "p": "Under Policy 8340 the Board reviews decisions of the Superintendent or a designee. Ask the district who can issue that decision on your bullying complaint and whether the response you received qualifies."
         },
         {
           "table": {
@@ -147,8 +147,8 @@
             "rows": [
               [
                 "<strong>Superintendent or designee</strong>",
-                "Written request. Suggested: the Chief of Schools office, 443-809-3172",
-                "None",
+                "Ask the Chief of Schools office at 443-809-3172 which official handles your case and how to request a written decision.",
+                "Confirm with the district",
                 "None set. A written decision is mailed within 3 business days after it is completed"
               ],
               [
@@ -342,7 +342,7 @@
   "sources": "BCPS <a href=\"https://www.bcps.org/parents/bullying_information\" rel=\"noopener\">bullying page</a>, Policy 5580, Rule 5580, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI-Flowchart.pdf\" rel=\"noopener\">BHI flowchart</a>, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI%20Pamphlet%202024-2025.pdf\" rel=\"noopener\">2024-25 BHI pamphlet</a>, Policy 8340, the Questions and Answers on Appeals and Hearings, Rule 5140, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/System/DOS%20-%20Zone%20Chart.pdf\" rel=\"noopener\">2026-27 zone chart</a>, the <a href=\"https://www.bcps.org/students/safety\" rel=\"noopener\">school safety page</a>, the <a href=\"https://www.bcps.org/dos/department_of_school_safety/title_i_x/\" rel=\"noopener\">Title IX page</a>, the <a href=\"https://www.bcps.org/board_of_education/board_members\" rel=\"noopener\">Board members</a> and <a href=\"https://www.bcps.org/board_of_education/participation_by_the_public\" rel=\"noopener\">public participation</a> pages, and the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/Students/StudentHandbook/StudentHandbook.pdf\" rel=\"noopener\">2026-27 Student Handbook</a>. Md. Education <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/3-2B-01.pdf\" rel=\"noopener\">§ 3-2B-01</a>. Maryland State Board of Education <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">appeals page</a>. MSDE <a href=\"https://msde.maryland.gov/nondiscrimination-education-procedure\" rel=\"noopener\">Nondiscrimination in Education Procedure</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
   "unverified": [
     "Investigation start: Rule 5580 (revised 05/17/22, still the attachment on the Diligent policy page, rechecked 2026-12-11) says 2 business days; the BCPS flowchart (July 2022) and the 2024-25 pamphlet (still the one linked from the bullying page) say 5. The page shows both. Ask the Department of School Safety (443-809-4360): does a bullying investigation have to start within 2 business days (Rule 5580) or 5 school days (pamphlet)?",
-    "No BCPS page describes how a parent gets an appealable decision on a bullying complaint. Policy 8340 and § 4-205(c) require a Superintendent or designee decision; asking the Chief of Schools for one is the page's own suggestion and is worded as such. Ask the Chief of Schools office (443-809-3172): who issues the Superintendent's-designee decision on a bullying complaint that can be appealed to the Board under Policy 8340?"
+    "Who issues an appealable Superintendent or designee decision on a bullying complaint under Policy 8340? Ask the Chief of Schools office at 443-809-3172. The transfer rule does not establish authority for bullying complaints."
   ],
   "notes": [
     "No official lookup for Board of Education districts was found (BCPS Board pages have no map or lookup, rechecked 2026-12-11). The County Council moved to nine districts in 2026 while the Board still has seven, so the council map is not used; the page links the Board members page, which lists each member's district.",

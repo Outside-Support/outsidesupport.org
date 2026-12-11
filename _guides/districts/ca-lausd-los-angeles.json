@@ -116,7 +116,7 @@
         {
           "ul": [
             "<strong>Your Region's Administrator of Operations</strong> hears the first appeal of a school's bullying decision. Region East 323-224-3100, North 818-654-3600, South 310-354-3400, West 310-914-2100. <a href=\"https://schooldirectory.lausd.net/schooldirectory/\" rel=\"noopener\">Find your school's region</a> or see the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Region contacts</a>.",
-            "<strong>Office of Human Relations, Diversity and Equity</strong>, the central office that hears bullying appeals: humanrelations@lausd.net, 213-241-0754 on its own site (the district directory and the 2022 bulletin list 213-241-8719).",
+            "<strong>Office of Human Relations, Diversity and Equity.</strong> For a bullying appeal, email humanrelations@lausd.net. The <a href=\"https://humanrelations.lausd.org/\" rel=\"noopener\">office website</a> lists 213-241-0754 for questions.",
             "<strong>Office of Student Civil Rights</strong>, if the bullying is about race, religion, sex, gender identity, sexual orientation, disability, immigration status or another protected trait: EquityCompliance@lausd.net, 213-241-7682."
           ]
         }
@@ -181,7 +181,7 @@
               ],
               [
                 "<strong>California Department of Education</strong>",
-                "Written, signed appeal with your complaint and the district's report. LAUSD's guide gives the address 1430 N Street, Sacramento, CA 95814. Questions: eeucpo@cde.ca.gov",
+                "Send a signed appeal with your complaint and the district report. For filing help, <a href=\"https://www.cde.ca.gov/Re/di/eo/non-discrim.asp\" rel=\"noopener\">contact the Education Equity UCP Office</a> at eeucpo@cde.ca.gov or 1430 N Street, Suite 5319, Sacramento, CA 95814.",
                 "30 calendar days after the district's report",
                 "60 days after it receives your appeal, unless extended"
               ]
@@ -405,10 +405,7 @@
     }
   ],
   "sources": "LAUSD <a href=\"https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&amp;type=d&amp;pREC_ID=2646097\" rel=\"noopener\">bullying page</a>, Bulletin BUL-5212.3 and its attachments, the Office of Student Civil Rights <a href=\"https://generalcounsel.lausd.org/apps/pages/index.jsp?uREC_ID=4428912&amp;type=d&amp;pREC_ID=2666696\" rel=\"noopener\">UCP page</a> and Reference Guide REF-103784.0, the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Regions page</a>, the <a href=\"https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&amp;type=d&amp;pREC_ID=2642787\" rel=\"noopener\">intra-district permits page</a> and Bulletin BUL-5347.2, and the <a href=\"https://boe.lausd.org/\" rel=\"noopener\">Board of Education</a> site. California Department of Education, California Education Code, Commission on Teacher Credentialing. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "Human Relations, Diversity and Equity phone: the office's own site (humanrelations.lausd.org, December 2026) shows 213-241-0754; the district's A-Z Department Directory and Bulletin BUL-5212.3 (2022) list 213-241-8719. The page shows both. Question: which number reaches the office for a bullying appeal? Ask humanrelations@lausd.net.",
-    "The CDE mailing address for a UCP appeal (1430 N Street, Sacramento, CA 95814) comes only from LAUSD's REF-103784.0 (August 2026); CDE's UCP Contacts page showed a CAPTCHA. The page attributes the address to LAUSD's guide and gives eeucpo@cde.ca.gov. Question: what is the mailing or email address for filing a UCP appeal? Ask the CDE Uniform Complaint Procedures Office, eeucpo@cde.ca.gov."
-  ],
+  "unverified": [],
   "facts": [
     {
       "claim": "LAUSD's bullying and hazing policy is Bulletin BUL-5212.3, Bullying and Hazing Policy (Student-to-Student), dated March 11, 2022.",
@@ -649,10 +646,16 @@
     {
       "claim": "CDE: a complainant has 30 calendar days to file a written, signed appeal of the LEA Investigation Report, with a copy of the original complaint and the report; questions to the UCP Office, eeucpo@cde.ca.gov.",
       "url": "https://www.cde.ca.gov/re/cp/uc/"
+    },
+    {
+      "claim": "CDE lists its Education Equity UCP Office at 1430 N Street, Suite 5319, Sacramento, CA 95814 and eeucpo@cde.ca.gov for assistance submitting an appeal.",
+      "url": "https://www.cde.ca.gov/Re/di/eo/non-discrim.asp"
     }
   ],
   "notes": [
     "The California Civil Rights Department was not confirmed to take complaints about public school bullying, so it is deliberately left off the page.",
-    "cde.ca.gov: the UCP main page (/re/cp/uc/) loaded in the built-in browser on 2026-12-11; the UCP Contacts page then showed a Radware CAPTCHA. leginfo.legislature.ca.gov and govt.westlaw.com/calregs show a Cloudflare challenge to scripts; leginfo loads in the built-in browser. humanrelations.lausd.org returns 403 to scripts."
+    "cde.ca.gov: the UCP main page (/re/cp/uc/) loaded in the built-in browser on 2026-12-11; the UCP Contacts page then showed a Radware CAPTCHA. leginfo.legislature.ca.gov and govt.westlaw.com/calregs show a Cloudflare challenge to scripts; leginfo loads in the built-in browser. humanrelations.lausd.org returns 403 to scripts.",
+    "2026-12-11 review. The office lists 213-241-0754 for contact. The directory and 2022 bulletin list 213-241-8719. The guide uses the office contact and does not identify either number as an appeal intake line.",
+    "2026-12-11 review. CDE confirms the mailing and email contacts for Education Equity UCP appeal assistance. Neither is presented as a guaranteed filing method for all UCP appeals."
   ]
 }

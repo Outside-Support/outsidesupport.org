@@ -202,9 +202,9 @@
       "blocks": [
         {
           "ul": [
-            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. OCR handles Ohio from its Denver office: 303-844-5695, OCR.Denver@ed.gov. The <a href=\"https://civ.ohio.gov/how-to-file-a-charge\" rel=\"noopener\">Ohio Civil Rights Commission</a> takes charges about places of public accommodation within six months; call 1-888-278-7101 to ask whether it will take a school case.",
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> ordinarily within 180 days of the last act of discrimination. OCR handles Ohio from its Denver office: 303-844-5695, OCR.Denver@ed.gov.",
             "<strong>Your child has an IEP.</strong> File a <a href=\"https://education.ohio.gov/Topics/Special-Education/Dispute-Resolution\" rel=\"noopener\">state special education complaint</a> with the Ohio Department of Education and Workforce within one year: oeccomplaints@education.ohio.gov. Findings are due within 60 days.",
-            "<strong>A staff member is involved.</strong> Report a licensed educator to the State Board of Education's Office of Professional Conduct with the <a href=\"https://sboe.ohio.gov/static/Professional-Conduct/Citizen-Reporting-Form.pdf\" rel=\"noopener\">citizen reporting form</a>: 855-983-4868, educator.conduct@sboe.ohio.gov.",
+            "<strong>A licensed educator is involved.</strong> Use the Ohio State Board of Education’s Citizen Reporting Form. For the current form or help completing it, call 855-983-4868 or email contact.center@sboe.ohio.gov.",
             "<strong>Threats or assault.</strong> Call 911, or CMSD Safety and Security dispatch at 216-838-7777.",
             "<strong>Anonymous tip.</strong> Safer Ohio School Tip Line: call or text 844-723-3764, 24 hours a day."
           ]
@@ -214,14 +214,13 @@
     {
       "title": "Change schools",
       "toc": "Change schools",
-      "who": "Any time · Transfer request",
+      "who": "Office of School Choice and Enrollment",
       "blocks": [
         {
-          "p": "CMSD has no bullying transfer. There are two routes."
+          "p": "CMSD’s Code of Conduct discusses health and safety exceptions under involuntary transfers. For a parent-requested transfer, contact the Office of School Choice and Enrollment."
         },
         {
           "ul": [
-            "<strong>Safety exception.</strong> The Code of Conduct lets the CEO or a designee move a student to another school for health or safety reasons. It is written as an involuntary transfer, so ask the principal or Ombuds in writing whether it can be used for your child. No timeline is published.",
             "<strong>Open enrollment transfer.</strong> Send the <a href=\"https://resources.finalsite.net/images/v1745946998/clevelandmetroschoolsorg/hbliczme88mswcjfewxa/transferrequestform_interactive.pdf\" rel=\"noopener\">Transfer Request Form</a> to the Office of School Choice and Enrollment, 216-838-3675. Transfers depend on space at the school and grade. This school year's transfer window was September 8-11; School Choice for next year opens in January 2027.",
             "Students with an IEP go through the Special Education Office: 216-838-7733."
           ]
@@ -366,14 +365,13 @@
     }
   ],
   "sources": "CMSD Board Policies <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">JFCF</a>, AC, KL and JECBD, the 2026-27 <a href=\"https://www.clevelandmetroschools.org/students/student-code-of-conduct\" rel=\"noopener\">Student Code of Conduct</a>, the <a href=\"https://www.clevelandmetroschools.org/parents/civil-rights-notices\" rel=\"noopener\">Civil Rights Notices</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/resolution-process\" rel=\"noopener\">Ombuds Office</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/safety-and-security\" rel=\"noopener\">Safety and Security</a> and <a href=\"https://www.clevelandmetroschools.org/board-of-education\" rel=\"noopener\">Board of Education</a> pages. Ohio Revised Code <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3313.666\" rel=\"noopener\">3313.666</a> and <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3311.71\" rel=\"noopener\">3311.71</a>. Ohio Department of Education and Workforce <a href=\"https://education.ohio.gov/Topics/Student-Supports/Safe-and-Supportive-Schools/Anti-Harassment-Intimidation-and-Bullying-Resource\" rel=\"noopener\">bullying page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "The Ohio Civil Rights Commission takes public accommodation charges, but ORC 4112.01(A)(9) defines a place of public accommodation without naming schools, and no OCRC page says whether a public K-12 school counts. The page tells parents to call first. Question: \"Will the Commission take a public accommodation charge against a public school district over harassment of a student?\" Ask: Ohio Civil Rights Commission, 1-888-278-7101.",
-    "No CMSD page names a safety or bullying transfer; the safety exception rests on the Code of Conduct's student assignment section (XIII.B), written for involuntary transfers. The page tells parents to ask in writing. Question: \"Can a parent ask for a transfer for a bullied student under the health or safety exception in Code of Conduct XIII.B, and who decides and how fast?\" Ask: Office of School Choice and Enrollment, 216-838-3675, or the Ombuds Office, 216-838-0090."
-  ],
+  "unverified": [],
   "notes": [
     "Safety and Security hotline: the department's own page gives (216) 838-SAFE (7233); the 2026-27 Code of Conduct prints 216.838.SAFE (7223), which does not match the letters SAFE. The page uses 7233.",
     "No state-level appeal: ORC 3313.666 (effective November 4, 2012, as on codes.ohio.gov) contains no appeal, complaint route or deadline. The page states this as a reading of the statute.",
-    "clevelandmetroschools.org board policy index pages return 403 to scripts."
+    "clevelandmetroschools.org board policy index pages return 403 to scripts.",
+    "2026-12-11 review. Ohio Civil Rights Commission jurisdiction over public K-12 schools as public accommodations is unclear. The guide retains the federal OCR route and omits the unconfirmed state option.",
+    "2026-12-11 review. Code of Conduct XIII.B concerns involuntary transfers. It does not establish a parent-requested safety transfer. The guide directs families to the regular transfer process."
   ],
   "facts": [
     {
@@ -541,8 +539,8 @@
       "url": "https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf"
     },
     {
-      "claim": "Citizen Reporting Form: email to educator.conduct@sboe.ohio.gov; help at (855) 983-4868.",
-      "url": "https://sboe.ohio.gov/static/Professional-Conduct/Citizen-Reporting-Form.pdf"
+      "claim": "Parents can use the Citizen Reporting Form for licensed educator misconduct. Form assistance is available at 855-983-4868 or contact.center@sboe.ohio.gov.",
+      "url": "https://sboe.ohio.gov/professional-conduct/report-educator-misconduct/report-educator-misconduct"
     },
     {
       "claim": "CDC YRBS H23 values for Cleveland, U.S., NYC, Houston and Los Angeles 2015-2023 match the chart; Ohio has no 2015 or 2017 value.",

@@ -24,7 +24,7 @@
   "h1": "How to report bullying in DC Public Schools",
   "quick": {
     "heading": "Report DCPS bullying to the principal or the central CARE Team",
-    "body": "Anyone can report, and you can stay anonymous. Under DCPS policy the principal must start investigating within 1 day and finish within 30 days. If you disagree with the outcome, DC law gives you 30 days to appeal.",
+    "body": "Anyone can report, and you can stay anonymous. Under DCPS policy the principal must start investigating within 1 day and finish within 30 days. Check the appeal instructions immediately. Some DCPS notices give only 10 calendar days (step 5).",
     "buttons": [
       {
         "label": "DCPS bullying form (PDF, Appendix B)",
@@ -139,8 +139,8 @@
             "rows": [
               [
                 "<strong>DCPS appeal</strong>",
-                "In writing to the Chief Integrity Officer, dcps.cio@k12.dc.gov, after a CARE Letter of Resolution. Only for new information, a procedural error or a conflict of interest",
-                "10 calendar days to be safe. The 2021 DCPS policy says 30; DC regulations and CARE letters say 10",
+                "Check the instructions in your CARE letter. DCPS has directed written appeals to the Chief Integrity Officer at dcps.cio@k12.dc.gov. Give new information or identify a procedural error or conflict of interest that affected the outcome.",
+                "Some CARE letters require receipt within 10 calendar days. The <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf\" rel=\"noopener\">DCPS grievance policy</a> says 30 calendar days from receipt of the letter. Contact CARE immediately if they differ.",
                 "A panel reports in 20 calendar days; the Chief Integrity Officer decides within 20 more. Final"
               ],
               [
@@ -153,7 +153,7 @@
           }
         },
         {
-          "p": "DC's <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">bullying law</a> gives either side 30 days to appeal and the district 30 days, or 45 with written reasons, to finish a second investigation. If you reported only to the principal, DC regulations say to file a written grievance with your school's Instructional Superintendent within 10 calendar days of the principal's report."
+          "p": "For a principal’s report, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/Section2405StudentGrievanceProcedure.pdf\" rel=\"noopener\">DC regulation 5-B § 2405</a> gives you 10 calendar days from issuance to file a written grievance with the Instructional Superintendent. For a second bullying investigation, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">DC law</a> gives either side 30 days from the end of the investigation to appeal in writing. The second investigation takes up to 30 days, or 45 with written reasons."
         }
       ]
     },
@@ -358,7 +358,7 @@
   ],
   "sources": "DCPS <a href=\"https://dcps.dc.gov/bullying\" rel=\"noopener\">Bullying Prevention page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf\" rel=\"noopener\">Bullying Prevention Policy</a>, <a href=\"https://dcps.dc.gov/page/studentparentvisitor-grievance-process\" rel=\"noopener\">grievance process page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf\" rel=\"noopener\">grievance policy</a>, <a href=\"https://dcps.dc.gov/page/office-integrity\" rel=\"noopener\">Office of Integrity</a> and <a href=\"https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers\" rel=\"noopener\">student placement transfers</a>. DC Office of Human Rights <a href=\"https://ohr.dc.gov/page/youth-bullying-prevention-program\" rel=\"noopener\">Youth Bullying Prevention Program</a>. D.C. Code <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.03\" rel=\"noopener\">§ 2-1535.03</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">§ 2-1535.04</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-172\" rel=\"noopener\">§ 38-172</a> and <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-2651\" rel=\"noopener\">§ 38-2651</a>. <a href=\"https://educationombudsman.dc.gov/page/services-support\" rel=\"noopener\">Ombudsman for Public Education</a>. <a href=\"https://osse.dc.gov/service/dc-youth-risk-behavior-survey-yrbs\" rel=\"noopener\">OSSE DC YRBS</a> and the <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Appeal deadline for a DCPS bullying decision: the October 2021 grievance policy gives 30 calendar days after a CARE Letter of Resolution; 5-B DCMR § 2405 (effective 2014, not repealed on dcregs) and the most recent posted CARE letters (2022) give 10 calendar days, sent to the Chief Integrity Officer, and send appeals from a principal's report to the Instructional Superintendent within 10 calendar days. D.C. Code § 2-1535.04 allows 30 days. The page tells parents to file within 10. Ask: \"For a bullying finding from a principal or a CARE Letter of Resolution, who receives the appeal and how many days do I have?\" Who: CARE Team, dcps.care@k12.dc.gov, (202) 442-5405."
+    "CARE letters have used 10 calendar days while the 2021 policy gives 30. Which deadline and recipient apply to a current CARE bullying decision? Confirm with the CARE Team at dcps.care@k12.dc.gov or (202) 442-5405."
   ],
   "facts": [
     {

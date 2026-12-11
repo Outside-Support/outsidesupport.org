@@ -293,7 +293,11 @@ a,td,li,p,pre{overflow-wrap:break-word}
   gtag('js', new Date());
   gtag('config', 'G-EQTMWCMP8Y');
   gtag('config', 'AW-18565855510');
+  window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
 </script>
+<link rel="stylesheet" href="/group-inquiry.css">
+<script src="/contact-config.js" defer></script>
+<script src="/contact.js?v=guide-inquiry" defer></script>
 </head>
 <body>
 
@@ -417,7 +421,7 @@ I would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].
             <div class="card">
               <h3>Meanwhile, get your child support</h3>
               <p>Outside Support runs a free six-week online group for bullied students in grades 6–8, with kids from other schools and never their own.</p>
-              <p><a class="btn amber" href="https://outsidesupport.org/#form">Ask about a group</a> &nbsp;<a href="#group">How it works ↓</a></p>
+              <p><a class="btn amber" href="mailto:team@outsidesupport.org?subject=Group%20inquiry%20(mcps)" aria-haspopup="dialog" aria-controls="group-inquiry">Ask about a group</a> &nbsp;<a href="#group">How it works ↓</a></p>
             </div>
           </li>
           <li class="step" id="step-4">
@@ -528,7 +532,7 @@ I would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].
             <div class="eyebrow" style="color:var(--amber)">Who wrote this guide</div>
             <h2>Outside Support: free peer groups for middle schoolers who've been bullied</h2>
             <p>We're a nonprofit focused on helping kids recover from bullying.</p>
-            <a class="btn amber" href="https://outsidesupport.org/#form">Ask about a group · 1 minute, no commitment</a>
+            <a class="btn amber" href="mailto:team@outsidesupport.org?subject=Group%20inquiry%20(mcps)" aria-haspopup="dialog" aria-controls="group-inquiry">Ask about a group · 1 minute, no commitment</a>
             <p class="fine">BELONG is a peer-support and skill-building group. It is not therapy or a crisis service.</p>
           </div>
           <ul>
@@ -576,6 +580,39 @@ I would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].
     <p><a href="/">Home</a> · <a href="/report-bullying/">All district guides</a> · <a href="/outside-support-for-schools.html">For schools</a> · <a href="/outside-support-about.html">About us</a> · <a href="/outside-support-contact.html">Contact</a> · <a href="/research.html">Research</a> · <a href="/privacy.html">Privacy</a></p>
   </div>
 </footer>
+<dialog id="group-inquiry" aria-labelledby="group-title">
+  <div class="inquiry-panel">
+    <div class="inquiry-top">
+      <span><img src="/brand-logo.png?v=1" alt="">Outside Support</span>
+      <button type="button" data-close aria-label="Close" autofocus>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <h2 id="group-title">Ask about a free support group</h2>
+    <form method="post" data-referral-capture="interest-guide-mcps" data-guide="mcps" data-source-page="Montgomery County Public Schools (MD) · District guide"
+          data-success="We’ll reach out to answer your questions and talk about whether a group is right for your child.">
+      <p>We’ll answer your questions and help you decide if a group is a good fit for your child.</p>
+      <label for="group-email">Your email</label>
+      <input id="group-email" name="email" type="email" autocomplete="email" required>
+      <fieldset>
+        <legend>Child’s grade</legend>
+        <div class="inquiry-grades">
+          <label><input type="radio" name="grade" value="6th grade" required>6th</label>
+          <label><input type="radio" name="grade" value="7th grade">7th</label>
+          <label><input type="radio" name="grade" value="8th grade">8th</label>
+        </div>
+      </fieldset>
+      <label for="group-phone">Phone number <span>(optional)</span></label>
+      <input id="group-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint">
+      <small id="phone-hint">Add a number if you’d like a call.</small>
+      <button class="inquiry-action" type="submit">Have someone reach out</button>
+      <small class="inquiry-note">1 minute · No commitment · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></small>
+    </form>
+    <div data-referral-status role="status" tabindex="-1"></div>
+    <button type="button" class="inquiry-action" data-close hidden>Back to the guide</button>
+  </div>
+</dialog>
+
 
 <script>
 (function(){
@@ -650,7 +687,6 @@ I would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].
   var CFG={"h": 280, "xs": [2013, 2014, 2016, 2018, 2021.5, 2022.5, 2024.5], "labels": ["2013", "2014", "2016", "2018", "2021–22", "2022–23", "2024–25"], "tickEvery": 1, "ymax": 25, "yticks": [0, 5, 10, 15, 20, 25], "unit": "%", "aria": "Line chart: share of high school students who say they were bullied at school in the past year. MCPS fell from 18.9% in 2013 to 10.9% in 2022-23, then rose to 12.7% in 2024-25. Maryland fell from 19.6% to 13.7%, then rose to 15.9%.", "series": [{"k": "MCPS", "me": 1, "v": [18.9, 17.5, 16.3, 14.3, 11.7, 10.9, 12.7]}, {"k": "Maryland", "v": [19.6, 17.7, 18.2, 16.7, 13.7, 14.2, 15.9]}]};
   if(CFG)chart("survey",CFG);
 
-  document.querySelectorAll('a[href$="#form"]').forEach(function(a){a.addEventListener("click",function(){if(window.gtag)gtag("event","guide_cta_click",{guide:"mcps"})})});
   document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){
     navigator.clipboard.writeText(document.getElementById(b.getAttribute("data-copy")).textContent).then(function(){var o=b.textContent;b.textContent="Copied";setTimeout(function(){b.textContent=o},1600)});
   })});

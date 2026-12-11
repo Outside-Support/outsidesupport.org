@@ -45,11 +45,41 @@
       .finally(function () { clearTimeout(timer); });
   }
 
-  function mailtoFallback(status, recipientEmail) {
+  function mailtoFallback(status, recipientEmail, inquiryLink) {
     if (!status) return;
     status.innerHTML =
       'We couldn\'t submit that. Please email <a href="mailto:' + recipientEmail + '">' +
       recipientEmail + "</a> and we'll follow up.";
+    if (inquiryLink) status.querySelector("a").href = inquiryLink.href;
+  }
+
+  function trackGuideEvent(event, guide) {
+    if (typeof window.gtag !== "function") return;
+    try {
+      window.gtag("event", event, {
+        send_to: "G-EQTMWCMP8Y",
+        guide: guide,
+        lead_source: guide === "directory" ? "guide_directory" : "district_guide"
+      });
+    } catch (err) {
+      if (window.console && console.warn) console.warn("Guide tracking failed:", err);
+    }
+  }
+
+  function wireGroupInquiry() {
+    var dialog = document.getElementById("group-inquiry");
+    if (!dialog || !dialog.showModal || !getConfig().endpoint) return;
+    var form = dialog.querySelector("form");
+    document.querySelectorAll('[aria-controls="group-inquiry"]').forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        dialog.showModal();
+        if (!form.hidden) trackGuideEvent("guide_cta_click", form.dataset.guide);
+      });
+    });
+    dialog.addEventListener("click", function (event) {
+      if (event.target === dialog || event.target.closest("[data-close]")) dialog.close();
+    });
   }
 
   // ---- Simple email capture (waitlist / contact) ----
@@ -110,8 +140,11 @@
     });
 
     document.querySelectorAll("[data-referral-capture]").forEach(function (form) {
+      var pending = false;
+      var guide = form.dataset.guide;
       form.addEventListener("submit", function (event) {
         event.preventDefault();
+        if (pending || form.hidden) return;
         var status = form.parentNode.querySelector("[data-referral-status]");
         var button = form.querySelector('button[type="submit"]');
 
@@ -127,14 +160,14 @@
           email: email,
           phone: (form.querySelector('[name="phone"]') || {}).value || "",
           school: (form.querySelector('[name="school"]') || {}).value || "",
-          grade: (form.querySelector('[name="grade"]') || {}).value || "",
+          grade: (form.elements.namedItem("grade") || {}).value || "",
           parentName: (form.querySelector('[name="parentName"]') || {}).value || "",
           parentEmail: (form.querySelector('[name="parentEmail"]') || {}).value || "",
           parentPhone: (form.querySelector('[name="parentPhone"]') || {}).value || "",
           counselorFollowUp: (function () { var c = form.querySelector('[name="counselorFollowUp"]'); return c ? (c.checked ? "Yes" : "No") : ""; })(),
           formType: form.getAttribute("data-referral-capture") || "interest",
-          sourcePage: document.title,
-          pageUrl: window.location.href,
+          sourcePage: form.dataset.sourcePage || document.title,
+          pageUrl: guide ? document.querySelector('link[rel="canonical"]').href : window.location.href,
           submittedAt: new Date().toISOString()
         };
 
@@ -148,6 +181,7 @@
           return;
         }
 
+        pending = true;
         if (status) status.textContent = "Sending...";
         if (button) button.disabled = true;
 
@@ -156,13 +190,21 @@
             form.hidden = true;
             var msg = form.getAttribute("data-success") || "Thanks — we've got your details. A member of our team will be in touch shortly.";
             if (status) status.textContent = msg;
+            if (guide) {
+              form.reset();
+              document.getElementById("group-title").textContent = "Thanks for reaching out!";
+              form.parentNode.querySelector(".inquiry-action[data-close]").hidden = false;
+              status.focus();
+              trackGuideEvent("generate_lead", guide);
+            }
             trackAdsConversion();
           })
           .catch(function (err) {
             if (window.console && console.warn) console.warn("Referral failed:", err);
-            mailtoFallback(status, recipientEmail);
+            mailtoFallback(status, recipientEmail, guide && document.querySelector('[aria-controls="group-inquiry"]'));
+            if (guide) status.focus();
           })
-          .finally(function () { if (button) button.disabled = false; });
+          .finally(function () { pending = false; if (button) button.disabled = false; });
       });
     });
   }
@@ -170,5 +212,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     wireEmailCapture();
     wireReferralCapture();
+    wireGroupInquiry();
   });
 })();

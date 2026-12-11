@@ -70,7 +70,6 @@
   var CFG=/*CHART*/null;
   if(CFG)chart("survey",CFG);
 
-  document.querySelectorAll('a[href$="#form"]').forEach(function(a){a.addEventListener("click",function(){if(window.gtag)gtag("event","guide_cta_click",{guide:/*KEY*/""})})});
   document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){
     navigator.clipboard.writeText(document.getElementById(b.getAttribute("data-copy")).textContent).then(function(){var o=b.textContent;b.textContent="Copied";setTimeout(function(){b.textContent=o},1600)});
   })});

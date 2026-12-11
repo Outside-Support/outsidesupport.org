@@ -13,7 +13,6 @@ import glob, html, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SITE = "https://outsidesupport.org"
-SIGNUP = SITE + "/#form"
 MONTHS = "January February March April May June July August September October November December".split()
 
 GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
@@ -24,7 +23,11 @@ GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
   gtag('js', new Date());
   gtag('config', 'G-EQTMWCMP8Y');
   gtag('config', 'AW-18565855510');
+  window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
 </script>
+<link rel="stylesheet" href="/group-inquiry.css">
+<script src="/contact-config.js" defer></script>
+<script src="/contact.js?v=guide-inquiry" defer></script>
 """
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
@@ -92,15 +95,60 @@ def step(n, s):
             ) % (n, n, e(s["title"]), e(s["who"]), "".join(block(b) for b in s["blocks"]), nxt)
 
 
+def group_trigger(key):
+    # Direct email remains available if the dialog or the site script is unavailable.
+    return ('href="mailto:team@outsidesupport.org?subject=Group%%20inquiry%%20(%s)" '
+            'aria-haspopup="dialog" aria-controls="group-inquiry"') % e(key)
+
+
+def group_inquiry(d=None):
+    key = d["key"] if d else "directory"
+    source = ("%s (%s) · District guide" % (d["district_name"], d["state_code"].upper())
+              if d else "All district guides")
+    return """<dialog id="group-inquiry" aria-labelledby="group-title">
+  <div class="inquiry-panel">
+    <div class="inquiry-top">
+      <span><img src="/brand-logo.png?v=1" alt="">Outside Support</span>
+      <button type="button" data-close aria-label="Close" autofocus>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <h2 id="group-title">Ask about a free support group</h2>
+    <form method="post" data-referral-capture="interest-guide-%s" data-guide="%s" data-source-page="%s"
+          data-success="We’ll reach out to answer your questions and talk about whether a group is right for your child.">
+      <p>We’ll answer your questions and help you decide if a group is a good fit for your child.</p>
+      <label for="group-email">Your email</label>
+      <input id="group-email" name="email" type="email" autocomplete="email" required>
+      <fieldset>
+        <legend>Child’s grade</legend>
+        <div class="inquiry-grades">
+          <label><input type="radio" name="grade" value="6th grade" required>6th</label>
+          <label><input type="radio" name="grade" value="7th grade">7th</label>
+          <label><input type="radio" name="grade" value="8th grade">8th</label>
+        </div>
+      </fieldset>
+      <label for="group-phone">Phone number <span>(optional)</span></label>
+      <input id="group-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint">
+      <small id="phone-hint">Add a number if you’d like a call.</small>
+      <button class="inquiry-action" type="submit">Have someone reach out</button>
+      <small class="inquiry-note">1 minute · No commitment · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></small>
+    </form>
+    <div data-referral-status role="status" tabindex="-1"></div>
+    <button type="button" class="inquiry-action" data-close hidden>%s</button>
+  </div>
+</dialog>
+""" % (e(key), e(key), e(source), "Back to the guide" if d else "Back to all guides")
+
+
 GROUP_INSET = """          <li class="step side" id="step-group">
             <div class="num">+</div>
             <div class="card">
               <h3>Meanwhile, get your child support</h3>
               <p>Outside Support runs a free six-week online group for bullied students in grades 6–8, with kids from other schools and never their own.</p>
-              <p><a class="btn amber" href="%s">Ask about a group</a> &nbsp;<a href="#group">How it works ↓</a></p>
+              <p><a class="btn amber" %s>Ask about a group</a> &nbsp;<a href="#group">How it works ↓</a></p>
             </div>
           </li>
-""" % SIGNUP
+"""
 
 PLUG = """      <section id="group">
         <div class="plug">
@@ -108,7 +156,7 @@ PLUG = """      <section id="group">
             <div class="eyebrow" style="color:var(--amber)">Who wrote this guide</div>
             <h2>Outside Support: free peer groups for middle schoolers who've been bullied</h2>
             <p>We're a nonprofit focused on helping kids recover from bullying.</p>
-            <a class="btn amber" href="%s">Ask about a group · 1 minute, no commitment</a>
+            <a class="btn amber" %s>Ask about a group · 1 minute, no commitment</a>
             <p class="fine">BELONG is a peer-support and skill-building group. It is not therapy or a crisis service.</p>
           </div>
           <ul>
@@ -119,7 +167,7 @@ PLUG = """      <section id="group">
           </ul>
         </div>
       </section>
-""" % SIGNUP
+"""
 
 
 def footer(not_affiliated):
@@ -186,10 +234,10 @@ def page(d, everyone, css, js):
     for i, s in enumerate(d["steps"]):
         steps += step(i + 1, s)
         if i == 2:
-            steps += GROUP_INSET
+            steps += GROUP_INSET % group_trigger(d["key"])
     has_data = bool(d.get("data"))
     chart_cfg = json.dumps(d["data"]["chart"], ensure_ascii=False) if has_data else "null"
-    script = js.replace("/*CHART*/null", chart_cfg).replace('/*KEY*/""', json.dumps(d["key"]))
+    script = js.replace("/*CHART*/null", chart_cfg)
     search = ('<meta name="claude:search" content="%s" />\n' % e(d["search_summary"])) if d.get("search_summary") else ""
     return """<!DOCTYPE html>
 <html lang="en">
@@ -294,6 +342,7 @@ def page(d, everyone, css, js):
 </main>
 
 %(footer)s
+%(inquiry)s
 
 <script>
 %(script)s</script>
@@ -306,7 +355,8 @@ def page(d, everyone, css, js):
         qh=e(q["heading"]), qbody=q["body"], buttons=buttons, esc=e(q["escalate_label"]), qnote=q["note"],
         toc=toc, toc_data='        <li><a href="#data">Is it getting better or worse?</a></li>\n' if has_data else "",
         steps_heading=e(d["steps_heading"]), steps=steps, data=data_section(d),
-        laws="".join("          <li>%s</li>\n" % x for x in d["laws"]), plug=PLUG, faq_heading=e(d["faq_heading"]),
+        laws="".join("          <li>%s</li>\n" % x for x in d["laws"]), faq_heading=e(d["faq_heading"]),
+        plug=PLUG % group_trigger(d["key"]), inquiry=group_inquiry(d),
         faq="".join("        <details><summary>%s</summary><p>%s</p></details>\n" % (e(f["q"]), f["a"]) for f in d["faq"]),
         others=others(d, everyone), sources=d["sources"],
         mailsubj=e("Correction: %s bullying guide" % d["crumb"]).replace(" ", "%20").replace(":", "%3A"),
@@ -354,13 +404,14 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
 <main class="wrap">
   <h1>How to report bullying, by school district</h1>
   <p>Each guide has the district's bullying form, the deadlines the school must meet, and every step above the principal.</p>
-%(body)s  <p style="margin-top:2rem">Outside Support runs free online peer-support groups for bullied students in grades 6–8. <a href="/#form">Ask about a group</a>.</p>
+%(body)s  <p style="margin-top:2rem">Outside Support runs free online peer-support groups for bullied students in grades 6–8. <a %(trigger)s>Ask about a group</a>.</p>
 </main>
 <footer><div class="wrap"><p><strong>Outside Support</strong> is a registered 501(c)(3) nonprofit, EIN 42-2256441. These guides are independent and are general information, not legal advice.</p>
 <p><a href="/">Home</a> · <a href="/outside-support-about.html">About us</a> · <a href="/outside-support-contact.html">Contact</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
+%(inquiry)s
 </body>
 </html>
-""" % dict(site=SITE, fonts=FONTS, gtag=GTAG, body=body)
+""" % dict(site=SITE, fonts=FONTS, gtag=GTAG, body=body, trigger=group_trigger("directory"), inquiry=group_inquiry())
 
 
 def sitemap(everyone):

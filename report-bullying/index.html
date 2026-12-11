@@ -33,7 +33,11 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
   gtag('js', new Date());
   gtag('config', 'G-EQTMWCMP8Y');
   gtag('config', 'AW-18565855510');
+  window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
 </script>
+<link rel="stylesheet" href="/group-inquiry.css">
+<script src="/contact-config.js" defer></script>
+<script src="/contact.js?v=guide-inquiry" defer></script>
 </head>
 <body>
 <header><div class="wrap"><a href="/"><img src="/brand-logo.png?v=1" alt="">Outside Support</a></div></header>
@@ -122,9 +126,42 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
   <ul class="d">
     <li><a href="/report-bullying/wa/sps-seattle/">SPS (Seattle Public Schools)<span>Seattle Public Schools</span></a></li>
   </ul>
-  <p style="margin-top:2rem">Outside Support runs free online peer-support groups for bullied students in grades 6–8. <a href="/#form">Ask about a group</a>.</p>
+  <p style="margin-top:2rem">Outside Support runs free online peer-support groups for bullied students in grades 6–8. <a href="mailto:team@outsidesupport.org?subject=Group%20inquiry%20(directory)" aria-haspopup="dialog" aria-controls="group-inquiry">Ask about a group</a>.</p>
 </main>
 <footer><div class="wrap"><p><strong>Outside Support</strong> is a registered 501(c)(3) nonprofit, EIN 42-2256441. These guides are independent and are general information, not legal advice.</p>
 <p><a href="/">Home</a> · <a href="/outside-support-about.html">About us</a> · <a href="/outside-support-contact.html">Contact</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
+<dialog id="group-inquiry" aria-labelledby="group-title">
+  <div class="inquiry-panel">
+    <div class="inquiry-top">
+      <span><img src="/brand-logo.png?v=1" alt="">Outside Support</span>
+      <button type="button" data-close aria-label="Close" autofocus>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <h2 id="group-title">Ask about a free support group</h2>
+    <form method="post" data-referral-capture="interest-guide-directory" data-guide="directory" data-source-page="All district guides"
+          data-success="We’ll reach out to answer your questions and talk about whether a group is right for your child.">
+      <p>We’ll answer your questions and help you decide if a group is a good fit for your child.</p>
+      <label for="group-email">Your email</label>
+      <input id="group-email" name="email" type="email" autocomplete="email" required>
+      <fieldset>
+        <legend>Child’s grade</legend>
+        <div class="inquiry-grades">
+          <label><input type="radio" name="grade" value="6th grade" required>6th</label>
+          <label><input type="radio" name="grade" value="7th grade">7th</label>
+          <label><input type="radio" name="grade" value="8th grade">8th</label>
+        </div>
+      </fieldset>
+      <label for="group-phone">Phone number <span>(optional)</span></label>
+      <input id="group-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint">
+      <small id="phone-hint">Add a number if you’d like a call.</small>
+      <button class="inquiry-action" type="submit">Have someone reach out</button>
+      <small class="inquiry-note">1 minute · No commitment · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></small>
+    </form>
+    <div data-referral-status role="status" tabindex="-1"></div>
+    <button type="button" class="inquiry-action" data-close hidden>Back to all guides</button>
+  </div>
+</dialog>
+
 </body>
 </html>

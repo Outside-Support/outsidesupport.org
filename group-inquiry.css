@@ -1,3 +1,18 @@
+#parent-contact {
+  margin: 2rem 0 3rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: .9rem;
+  background: #e8f4f3;
+}
+#parent-contact h2 { margin: 0; color: #1f5956; font-size: 1.4rem; }
+#parent-contact p { margin: .45rem 0 0; text-wrap: pretty; }
+#parent-contact [aria-controls="group-inquiry"] { display: inline-block; font-weight: 600; }
+[data-parent-email] {
+  font-weight: 600;
+  color: #1f5956;
+  text-underline-offset: .15em;
+  overflow-wrap: anywhere;
+}
 html:has(#group-inquiry[open]) { overflow: hidden; }
 #group-inquiry:not([open]) { display: none; }
 #group-inquiry {
@@ -79,6 +94,7 @@ html:has(#group-inquiry[open]) { overflow: hidden; }
 }
 #group-inquiry :is(input, button, a):focus-visible { outline: 3px solid #2e7d78; outline-offset: 2px; }
 #group-inquiry small { display: block; color: var(--inquiry-muted); font-size: .85rem; margin-top: .4rem; }
+#group-inquiry fieldset small { text-wrap: pretty; }
 .inquiry-action {
   width: 100%;
   background: #2e7d78;
@@ -98,6 +114,7 @@ html:has(#group-inquiry[open]) { overflow: hidden; }
 #group-inquiry [data-referral-status]:not(:empty) { margin-bottom: 0; }
 #group-inquiry form:not([hidden]) ~ [data-referral-status] { text-align: center; }
 @media (max-width: 600px) {
+  #parent-contact { padding: 1.1rem; }
   #group-inquiry {
     margin: 0;
     width: 100%;

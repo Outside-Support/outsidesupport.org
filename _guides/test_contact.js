@@ -26,6 +26,10 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
   };
   const dialog = { showModal() {}, querySelector: () => form, addEventListener() {} };
   const trigger = { addEventListener: (name, handler) => { open = handler; } };
+  const emailLinks = ["form", "page_bottom"].map(parentEmail => ({
+    dataset: { parentEmail },
+    addEventListener(name, handler) { this[name] = handler; }
+  }));
   const sandbox = {
     URL, URLSearchParams, AbortController, setTimeout, clearTimeout,
     document: {
@@ -36,6 +40,7 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
       querySelectorAll: selector => {
         if (selector === "[data-referral-capture]") return [form];
         if (selector === '[aria-controls="group-inquiry"]') return [trigger];
+        if (selector === "[data-parent-email]") return emailLinks;
         return [];
       }
     },
@@ -55,10 +60,25 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
     vm.runInNewContext(readFileSync(join(__dirname, "..", script), "utf8"), sandbox);
   }
   return { submit: () => submit({ preventDefault() {} }), open: () => open({ preventDefault() {} }),
-           events, form, button, posts: () => posts };
+           events, form, button, emailLinks, posts: () => posts };
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
+
+test("parent email links report their placement and guide without submitting or claiming a lead", () => {
+  for (const key of ["lausd", "directory"]) {
+    const f = formFixture({ type: "interest-guide-" + key });
+    for (const link of f.emailLinks) link.click();
+    assert.deepEqual(f.events, ["form", "page_bottom"].map(placement => [
+      "event", "guide_email_click", {
+        send_to: "G-EQTMWCMP8Y", guide: key, email_placement: placement,
+        lead_source: key === "directory" ? "guide_directory" : "district_guide"
+      }
+    ]));
+    assert.equal(f.posts(), 0);
+    assert.equal(f.form.hidden, false);
+  }
+});
 
 test("in-page inquiries use the current guide or directory, with one lead per success", async () => {
   for (const key of ["lausd", "directory"]) {

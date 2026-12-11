@@ -66,7 +66,7 @@
     if (inquiryLink) status.querySelector("a").href = inquiryLink.href;
   }
 
-  function trackInquiryEvent(event, guide) {
+  function trackInquiryEvent(event, guide, emailPlacement) {
     if (typeof window.gtag !== "function") return;
     try {
       var params = { send_to: "G-EQTMWCMP8Y", lead_source: "website" };
@@ -74,6 +74,7 @@
         params.guide = guide;
         params.lead_source = guide === "directory" ? "guide_directory" : "district_guide";
       }
+      if (emailPlacement) params.email_placement = emailPlacement;
       window.gtag("event", event, params);
     } catch (err) {
       if (window.console && console.warn) console.warn("Inquiry tracking failed:", err);
@@ -82,8 +83,14 @@
 
   function wireGroupInquiry() {
     var dialog = document.getElementById("group-inquiry");
-    if (!dialog || !dialog.showModal || !getConfig().endpoint) return;
+    if (!dialog) return;
     var form = dialog.querySelector("form");
+    document.querySelectorAll("[data-parent-email]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        trackInquiryEvent("guide_email_click", form.dataset.guide, link.dataset.parentEmail);
+      });
+    });
+    if (!dialog.showModal || !getConfig().endpoint) return;
     document.querySelectorAll('[aria-controls="group-inquiry"]').forEach(function (link) {
       link.addEventListener("click", function (event) {
         event.preventDefault();

@@ -12,6 +12,7 @@ Run from anywhere:  python3 _guides/build.py
 import glob, html, json, math, os, re, sys
 from itertools import combinations
 from datetime import date
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -30,9 +31,9 @@ GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
   gtag('config', 'AW-18565855510');
   window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
 </script>
-<link rel="stylesheet" href="/group-inquiry.css">
+<link rel="stylesheet" href="/group-inquiry.css?v=parent-email">
 <script src="/contact-config.js" defer></script>
-<script src="/contact.js?v=guide-inquiry" defer></script>
+<script src="/contact.js?v=parent-email" defer></script>
 """
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
@@ -110,10 +111,26 @@ def step(n, s):
             ) % (n, n, e(s["title"]), e(s["who"]), "".join(block(b) for b in s["blocks"]), nxt)
 
 
-def group_trigger(key):
+def parent_email_url(d):
+    source = d["district_name"] if d else "All district guides"
+    return "mailto:team@outsidesupport.org?subject=" + quote("Parent inquiry — " + source, safe="")
+
+
+def group_trigger(d=None):
     # Direct email remains available if the dialog or the site script is unavailable.
-    return ('href="mailto:team@outsidesupport.org?subject=Group%%20inquiry%%20(%s)" '
-            'aria-haspopup="dialog" aria-controls="group-inquiry"') % e(key)
+    return ('href="%s" aria-haspopup="dialog" aria-controls="group-inquiry"'
+            % parent_email_url(d))
+
+
+def parent_contact(d=None):
+    intro = ("Our groups are for students in grades 6–8." if d else
+             'Outside Support runs free online peer-support groups for bullied students in grades 6–8. '
+             '<a %s>Ask about a group</a>.' % group_trigger())
+    return """<section id="parent-contact">
+  <h2>Want to talk to someone?</h2>
+  <p>%s</p>
+  <p>We’re happy to hear from parents of children of any age.<br>Email <a href="%s" data-parent-email="page_bottom">team@outsidesupport.org</a>.</p>
+</section>""" % (intro, parent_email_url(d))
 
 
 def group_inquiry(d=None):
@@ -141,6 +158,7 @@ def group_inquiry(d=None):
           <label><input type="radio" name="grade" value="7th grade">7th</label>
           <label><input type="radio" name="grade" value="8th grade">8th</label>
         </div>
+        <small>Have questions or a child in another grade?<br>Email <a href="%s" data-parent-email="form">team@outsidesupport.org</a>.</small>
       </fieldset>
       <label for="group-phone">Phone number <span>(optional)</span></label>
       <input id="group-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint">
@@ -152,7 +170,7 @@ def group_inquiry(d=None):
     <button type="button" class="inquiry-action" data-close hidden>%s</button>
   </div>
 </dialog>
-""" % (e(key), e(key), e(source), "Back to the guide" if d else "Back to all guides")
+""" % (e(key), e(key), e(source), parent_email_url(d), "Back to the guide" if d else "Back to all guides")
 
 
 GROUP_INSET = """          <li class="step side" id="step-group">
@@ -290,7 +308,7 @@ def page(d, related, css, js):
     for i, s in enumerate(d["steps"]):
         steps += step(i + 1, s)
         if i == 2:
-            steps += GROUP_INSET % group_trigger(d["key"])
+            steps += GROUP_INSET % group_trigger(d)
     has_data = bool(d.get("data"))
     chart_cfg = json.dumps(d["data"]["chart"], ensure_ascii=False) if has_data else "null"
     script = js.replace("/*CHART*/null", chart_cfg)
@@ -393,6 +411,7 @@ def page(d, related, css, js):
         <p>Something out of date? <a href="mailto:team@outsidesupport.org?subject=%(mailsubj)s">Tell us</a> at team@outsidesupport.org.</p>
       </section>
 
+      %(parent_contact)s
     </article>
   </div>
 </main>
@@ -414,7 +433,7 @@ def page(d, related, css, js):
         toc=toc, toc_data='        <li><a href="#data">Is it getting better or worse?</a></li>\n' if has_data else "",
         steps_heading=e(d["steps_heading"]), steps=steps, data=data_section(d),
         laws="".join("          <li>%s</li>\n" % x for x in d["laws"]), faq_heading=e(d["faq_heading"]),
-        plug=PLUG % group_trigger(d["key"]), inquiry=group_inquiry(d),
+        plug=PLUG % group_trigger(d), inquiry=group_inquiry(d), parent_contact=parent_contact(d),
         faq="".join("        <details><summary>%s</summary><p>%s</p></details>\n" % (e(f["q"]), f["a"]) for f in d["faq"]),
         others=others(related), sources=d["sources"],
         mailsubj=e("Correction: %s bullying guide" % d["crumb"]).replace(" ", "%20").replace(":", "%3A"),
@@ -475,7 +494,7 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
 <main class="wrap">
   <h1>How to report bullying, by school district</h1>
   <p>Each guide has the district's bullying form, the deadlines the school must meet, and every step above the principal.</p>
-%(body)s  <p style="margin-top:2rem">Outside Support runs free online peer-support groups for bullied students in grades 6–8. <a %(trigger)s>Ask about a group</a>.</p>
+%(body)s  %(parent_contact)s
 </main>
 <footer><div class="wrap"><p><strong>Outside Support</strong> is a registered 501(c)(3) nonprofit, EIN 42-2256441. These guides are independent and are general information, not legal advice.</p>
 <p><a href="/">Home</a> · <a href="/outside-support-about.html">About us</a> · <a href="/outside-support-contact.html">Contact</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
@@ -483,7 +502,7 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
 </body>
 </html>
 """ % dict(site=SITE, fonts=FONTS, gtag=GTAG, body=body,
-           trigger=group_trigger("directory"), inquiry=group_inquiry(),
+           trigger=group_trigger(), inquiry=group_inquiry(), parent_contact=parent_contact(),
            ld=json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
                           "name": "How to report bullying by school district",
                           "url": SITE + "/report-bullying/", "publisher": ORGANIZATION}, indent=2))

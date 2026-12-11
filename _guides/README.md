@@ -46,7 +46,10 @@ node --test _guides/test_contact.js
 The contact tests simulate the form endpoint and Google tags. The homepage, directory and
 district inquiry forms send `generate_lead` to GA4 only after the server confirms success.
 School referrals retain their existing Ads conversion. Opening a guide form sends
-`guide_cta_click`. Both guide events use the same public `guide` key and a `lead_source` of
+`guide_cta_click`. A click on a parent email link sends `guide_email_click` with
+`email_placement` set to `form` or `page_bottom`. This records a click only. It does
+not confirm delivery or trigger a lead or Ads conversion. All three guide events
+use the same public `guide` key and a `lead_source` of
 `district_guide` or `guide_directory`. For homepage submissions, the script recognizes
 direct referrals from a known guide or the directory. Other visits default to `website`.
 The event parameters contain no form values. No tracking cookies or storage are added by this code.

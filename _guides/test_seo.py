@@ -6,7 +6,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 import build
 
@@ -19,6 +19,22 @@ def structured_data(page):
 
 
 class GuideTests(unittest.TestCase):
+    def test_parent_email_links(self):
+        sources = {build.url_path(d): d["district_name"] for d in DISTRICTS}
+        sources["/report-bullying/"] = "All district guides"
+        for path, source in sources.items():
+            with self.subTest(path=path):
+                page = (ROOT / path[1:] / "index.html").read_text()
+                self.assertEqual(page.count("data-parent-email="), 2)
+                for tag, placement in [("fieldset", "form"), ('section id="parent-contact"', "page_bottom")]:
+                    block = page.split("<" + tag + ">", 1)[1].split("</" + tag.split()[0] + ">", 1)[0]
+                    link = re.search(r'<a href="([^"]+)" data-parent-email="' + placement +
+                                     r'">team@outsidesupport\.org</a>', block)
+                    self.assertIsNotNone(link)
+                    target = urlsplit(html.unescape(link[1]))
+                    self.assertEqual((target.scheme, target.path), ("mailto", "team@outsidesupport.org"))
+                    self.assertEqual(parse_qs(target.query), {"subject": ["Parent inquiry — " + source]})
+
     def test_navigation_and_canonicals(self):
         sitemap = ET.parse(ROOT / "sitemap.xml")
         urls = [loc.text for loc in sitemap.findall(".//{*}loc")]

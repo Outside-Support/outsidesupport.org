@@ -1,0 +1,470 @@
+{
+  "key": "mdcps",
+  "state_code": "fl",
+  "state_name": "Florida",
+  "slug": "mdcps-miami-dade",
+  "index_label": "M-DCPS (Miami-Dade County Public Schools)",
+  "district_name": "Miami-Dade County Public Schools",
+  "alternate_names": [
+    "M-DCPS",
+    "MDCPS",
+    "Miami-Dade Schools",
+    "School Board of Miami-Dade County"
+  ],
+  "locality": "Miami",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Miami-Dade County Public Schools (M-DCPS)",
+  "meta_description": "How to report bullying in M-DCPS, the deadlines the school must meet under Policy 5517.01 and Florida law, and eight steps to escalate if Miami-Dade schools don't act, up to the elected School Board and the state.",
+  "og_description": "The M-DCPS bullying report options, the deadlines the school must meet, and every step above the principal. Independent guide for Miami-Dade parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Miami-Dade County Public Schools, Florida. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, including Florida's Hope Scholarship transfer for bullied students. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in M-DCPS, the deadlines the school must meet, and eight escalation steps, from the principal to the elected School Board.",
+  "breadcrumb_name": "M-DCPS (Miami-Dade County Public Schools)",
+  "crumb": "M-DCPS",
+  "eyebrow": "Miami-Dade County Public Schools · Florida",
+  "h1": "How to report bullying in Miami-Dade County Public Schools",
+  "quick": {
+    "heading": "Report M-DCPS bullying to the principal, or anonymously online",
+    "body": "Anyone can report. The school must act on a report within 24 hours, contact you the day it starts investigating, and offer your child a move to another school within 15 days.",
+    "buttons": [
+      {
+        "label": "Anonymous online form",
+        "href": "https://dadeschools.jotform.com/220216062832041"
+      },
+      {
+        "label": "Anonymous form (PDF)",
+        "href": "https://forms.dadeschools.net/webpdf/7229.pdf"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or call the M-DCPS bullying line, 305-995-CARE (2273), or fax the PDF form to 305-995-7337. Details on the <a href=\"https://studentservices.dadeschools.net/#!/fullWidth/3709\" rel=\"noopener\">M-DCPS bullying page</a>."
+  },
+  "steps_heading": "The M-DCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or administrator and ask what will change. Follow up by email so there is a date on it. In M-DCPS the principal or an administrator they assign investigates, never a counselor."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "Report it to the principal",
+      "toc": "Report it to the principal",
+      "who": "Principal or administrative designee",
+      "blocks": [
+        {
+          "ul": [
+            "Email or write to the principal. Written and spoken reports both count. The main office has a Bullying and Harassment Report Form.",
+            "To stay anonymous: the <a href=\"https://dadeschools.jotform.com/220216062832041\" rel=\"noopener\">online form</a> (also in the parent portal and app), the <a href=\"https://forms.dadeschools.net/webpdf/7229.pdf\" rel=\"noopener\">PDF form</a> in the school's report box or faxed to 305-995-7337, or 305-995-CARE (2273).",
+            "Bullying over race, sex, disability, religion, sexual orientation or another protected trait also goes to the Office of Civil Rights Compliance: 305-995-1580, crc@dadeschools.net.",
+            "If the principal is the problem, go to your Region Office (<a href=\"#step-4\">step 4</a>)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Policy 5517.01 and Florida law",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Act on the report and start investigating",
+                "24 hours"
+              ],
+              [
+                "Give you a copy of the incident report",
+                "When it receives the report (state law)"
+              ],
+              [
+                "Tell the parents of every student involved",
+                "The same day the investigation starts"
+              ],
+              [
+                "Send the report to the other student's parent and the Superintendent",
+                "24 hours (state law)"
+              ],
+              [
+                "Offer a move to another school with space, explain private school scholarships, and give you the Hope Scholarship Notification Form (FM-7709)",
+                "When the investigation ends, or 15 days after the report, whichever comes first"
+              ],
+              [
+                "Write a final report with its finding",
+                "No deadline set"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The policy also requires updates on what is being done to protect your child, with no set schedule. Get the final report in writing: you need it for <a href=\"#step-5\">step 5</a>."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under School Board Policy 5517.01. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. What is in place now to keep [NAME] safe.\n3. A copy of the incident report, which Florida law (s. 1002.40) says I should receive.\n4. The Hope Scholarship Notification Form (FM-7709). It is due when the investigation ends or within 15 days of my report, whichever comes first.\n5. The date I will receive the written final report and finding.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two school days pass with no reply, 15 days pass with no Hope form, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Region Office · central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's Region Office</strong>, which supervises principals. North Region, Hialeah: 305-820-2222. Central Region, Doral: 305-499-5050. South Region, Miami: 305-252-3041.",
+            "<strong>Division of Student Services</strong>, which runs the bullying program: 305-995-7338. Its Crisis Management Program also takes calls at 305-995-CARE (2273).",
+            "<strong>Office of Civil Rights Compliance</strong> for bullying tied to a protected trait: 305-995-1580, crc@dadeschools.net.",
+            "All district offices and numbers: <a href=\"https://www.dadeschools.net/DistrictOffices/home\" rel=\"noopener\">M-DCPS department directory</a>."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written finding you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "District levels",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>School bullying finding</strong>",
+                "Letter of appeal to your Region Office or the Division of Student Services",
+                "15 workdays after the school's final determination",
+                "None set"
+              ],
+              [
+                "<strong>Discrimination or harassment complaint</strong> (protected trait)",
+                "Written complaint to the principal, your Region Office or the Office of Civil Rights Compliance (<a href=\"https://forms.dadeschools.net/webpdf/5199.pdf\" rel=\"noopener\">Form FM-5199</a>, 305-995-1580)",
+                "180 calendar days after the last incident",
+                "Routed in 3 workdays. Student-on-student cases are investigated at the school first. Written report 10 workdays after the finding"
+              ],
+              [
+                "<strong>School's civil rights finding you disagree with</strong>",
+                "Letter of appeal to your Region Office",
+                "15 workdays",
+                "15 workdays"
+              ],
+              [
+                "<strong>Civil Rights Compliance finding you disagree with</strong>",
+                "Letter of appeal to the Superintendent",
+                "15 workdays",
+                "15 workdays"
+              ],
+              [
+                "<strong>School Board</strong>",
+                "After the steps above, under <a href=\"https://go.neola.com/sbmd-fl/policy/policy-manual/po9130\" rel=\"noopener\">Policy 9130</a>, raise it with the Board (<a href=\"#step-6\">step 6</a>)",
+                "None",
+                "None"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "School Board · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>School Board of Miami-Dade County</strong> has nine members, each elected from a district for a four-year term. The Board sets the bullying policy and appoints the Superintendent."
+        },
+        {
+          "ul": [
+            "Find your member and their email on the <a href=\"https://www.dadeschools.net/SchoolBoard/members\" rel=\"noopener\">Board members page</a>, or call the Board offices at 305-995-1334.",
+            "Speak at a monthly Board meeting: email request4appearance@dadeschools.net by 4:30pm on the deadline in the <a href=\"https://www.dadeschools.net/SchoolBoard/information\" rel=\"noopener\">Board meeting schedule</a>, a few days before each meeting."
+          ]
+        },
+        {
+          "p": "Florida's bullying law and the Hope Scholarship law were passed by the Legislature. Find your <a href=\"https://www.flsenate.gov/Senators/Find\" rel=\"noopener\">state senator</a> and <a href=\"https://www.flhouse.gov/FindYourRepresentative\" rel=\"noopener\">state representative</a>."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. The Florida Department of Education's <a href=\"https://www.fldoe.org/schools/equal-edual-opportunity/\" rel=\"noopener\">Office of Equal Educational Opportunity</a> monitors district harassment policies: 850-245-0511, OEEO@fldoe.org.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.fldoe.org/academics/exceptional-student-edu/dispute-resolution/\" rel=\"noopener\">state special education complaint</a> with the Florida Department of Education within 1 year: BEESScomplaints@fldoe.org, 850-245-0475.",
+            "<strong>A staff member is involved.</strong> M-DCPS Office of Professional Standards: 305-995-7120. For a certified educator, the state <a href=\"https://www.fldoe.org/teaching/professional-practices/index.stml\" rel=\"noopener\">Office of Professional Practices Services</a>: 850-245-0438.",
+            "<strong>Threats or assault.</strong> Call 911. Miami-Dade Schools Police non-emergency: 305-995-2677 (COPS).",
+            "<strong>Anonymous safety tip.</strong> <a href=\"https://getfortifyfl.com/\" rel=\"noopener\">FortifyFL</a>, the state tip app."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Hope Scholarship",
+      "blocks": [
+        {
+          "p": "Florida's Hope Scholarship lets a student who reports bullying move to another public school or get a private school scholarship. No proof is needed."
+        },
+        {
+          "ul": [
+            "The principal must give you the Hope Scholarship Notification Form (<a href=\"https://forms.dadeschools.net/webpdf/7709.pdf\" rel=\"noopener\">FM-7709</a>) when the investigation ends or within 15 days of your report, whichever comes first.",
+            "For another M-DCPS school, submit a Hope Scholarship application to your Region Office. Only schools with space qualify. You get a written decision, and once approved you have 10 school days to enroll.",
+            "If the application is denied for lack of space, you can apply for another option under <a href=\"https://go.neola.com/sbmd-fl/policy/policy-manual/po5131\" rel=\"noopener\">Policy 5131</a>. School Choice and Parental Options: 305-995-1922.",
+            "For a private school, apply for a Family Empowerment or Florida Tax Credit scholarship through <a href=\"https://www.stepupforstudents.org/\" rel=\"noopener\">Step Up For Students</a> and tell the district when you withdraw."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/\" rel=\"noopener\">Florida Hope Scholarship page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "laws": [
+    "<a href=\"https://go.neola.com/sbmd-fl/policy/policy-manual/po5517.01\" rel=\"noopener\"><strong>M-DCPS Policy 5517.01</strong></a> and the <a href=\"https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf\" rel=\"noopener\"><strong>Policy Against Bullying and Harassment</strong></a>: the district's bullying rules, the deadlines in step 3 and the appeal in step 5.",
+    "<a href=\"https://go.neola.com/sbmd-fl/policy/policy-manual/po5517.02\" rel=\"noopener\"><strong>M-DCPS Policy 5517.02</strong></a>: the civil rights complaint and appeal process in step 5.",
+    "<a href=\"https://go.neola.com/sbmd-fl/policy/policy-manual/po5131\" rel=\"noopener\"><strong>M-DCPS Policy 5131</strong></a>, School Choice and Controlled Open Enrollment: the Hope Scholarship transfer in step 8.",
+    "<a href=\"https://www.flsenate.gov/Laws/Statutes/2026/1006.147\" rel=\"noopener\"><strong>Fla. Stat. § 1006.147</strong></a>, the Jeffrey Johnston Stand Up for All Students Act: bans bullying and harassment, covers some off-campus cyberbullying, and requires every district to investigate and notify parents.",
+    "<a href=\"https://www.flsenate.gov/Laws/Statutes/2026/1002.40\" rel=\"noopener\"><strong>Fla. Stat. § 1002.40</strong></a>, the Hope Scholarship Program: the 24-hour and 15-day deadlines and the transfer and scholarship options.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions M-DCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in M-DCPS anonymously?",
+      "a": "Yes, through the online form, the PDF form in the school's report box, or 305-995-CARE. The school must investigate it like any other report, but no student can be disciplined on an anonymous report alone. Give your name if you want updates, the outcome and the Hope form."
+    },
+    {
+      "q": "Who investigates, and will my child face the other student?",
+      "a": "The principal or a trained administrative designee investigates. Since 2022 M-DCPS rules bar the school counselor or other mental health staff from investigating. Your child and the accused student are interviewed separately and never together."
+    },
+    {
+      "q": "Does M-DCPS handle bullying that happens online or off campus?",
+      "a": "Often. Florida law covers cyberbullying on school networks and devices, and off-campus cyberbullying that substantially interferes with your child's education or disrupts the school. The M-DCPS report forms cover bullying on phones and online."
+    },
+    {
+      "q": "Will the school call the police?",
+      "a": "Sometimes. The principal can call police if danger is imminent. Bullying tied to a protected trait or a possible hate crime goes to police and the Office of Civil Rights Compliance. If the other student is charged with a crime, the school must tell you about your child's right to a safe-school transfer."
+    }
+  ],
+  "sources": "M-DCPS <a href=\"https://studentservices.dadeschools.net/#!/fullWidth/3709\" rel=\"noopener\">Bullying and Harassment page</a>, <a href=\"https://api.dadeschools.net/WMSFiles/94/pdfs/Bullying%20-%20Summary%20of%20Reporting%20Procedures.pdf\" rel=\"noopener\">Summary of Reporting Procedures</a>, the Policy Against Bullying and Harassment, Board Policies 5517.01, 5517.02, 5131 and 9130, the 2025-26 <a href=\"https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf\" rel=\"noopener\">Code of Student Conduct</a>, the department directory and the <a href=\"https://www.dadeschools.net/SchoolBoard/information\" rel=\"noopener\">School Board site</a>. Miami-Dade County <a href=\"https://www.miamidade.gov/elections/library/reports/elected-officials.pdf\" rel=\"noopener\">Supervisor of Elections</a>. Florida Statutes §§ 1006.147 and 1002.40. Florida Department of Education <a href=\"https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/\" rel=\"noopener\">Hope Scholarship page</a>. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "The bullying appeal (15 workdays to the Region Office or Division of Student Services) is in the 2022 incorporated policy document; Policy 5517.01 was given a technical correction on June 18, 2025, and no later version of the incorporated document was found.",
+    "Division of Student Services phone: the live district directory lists 305-995-7338 (fax 305-995-7337); a 2023 district parent guide lists 305-816-0436, and an older copy of the anonymous PDF form (Anonymous Reporting Form_2022_Updated.pdf) gives fax 305-816-0437. The page uses the directory and links the district forms-site copy of FM-7229, which gives 305-995-7337.",
+    "No official address lookup for School Board districts was found; the page sends parents to the Board members page and the Board office phone.",
+    "The M-DCPS Hope Scholarship application form itself was not found online; Policy 5131 says to submit it to the Region Office.",
+    "No Florida state civil-rights agency route for K-12 student harassment complaints was confirmed; the state Office of Equal Educational Opportunity page lists contacts but no complaint form.",
+    "The district's old civil rights web address (hrdadeschools.net/civilrights), still printed in the 2025-26 Code of Student Conduct, now serves an unrelated gambling site. It is not linked.",
+    "dadeschools.net, fldoe.org, ed.gov and flhealthcharts.gov pages block or break under scripts; the dadeschools.net, fldoe.org and ed.gov pages were opened and read in a browser on 2026-12-11. floridaschoolchoice.org returned 403 and is not linked.",
+    "No survey chart: the CDC YRBS series for Miami-Dade ends in 2017. The Florida Youth Tobacco Survey has no bullying item. The Florida Youth Substance Abuse Survey publishes county data (2024: 52.7% of Miami-Dade students vs 58.5% statewide said they had been taunted, teased, name-called or excluded in a mean way), but that item is not 'bullied at school', so it is not shown."
+  ],
+  "facts": [
+    {
+      "claim": "Bullying and Harassment page (checked 2026-12-11): Bullying/Harassment Reporting and Information Line 305-995-CARE (2273); Bullying and Harassment Online Reporting Form link (dadeschools.jotform.com/220216062832041).",
+      "url": "https://studentservices.dadeschools.net/#!/fullWidth/3709"
+    },
+    {
+      "claim": "A report must be addressed within 24 hours; may be filed in person or anonymously; anonymous reports via student and parent portals, mobile app or the JotForm link, received by District Crisis Management staff and forwarded to the principal; PDF form can be placed in the school's anonymous reporting box or faxed to Student Services at 305-995-7337; Crisis Management Helpline (305) 995-CARE (2273); School Police (305) 995-2677 (COPS).",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/Bullying%20-%20Summary%20of%20Reporting%20Procedures.pdf"
+    },
+    {
+      "claim": "Anonymous Reporting Form (PDF) and Anonymous Online Bullying Reporting Form linked from the School Resources page.",
+      "url": "https://studentservices.dadeschools.net/#!/fullWidth/3696"
+    },
+    {
+      "claim": "Bullying and Harassment Anonymous Reporting Form FM-7229: submit by report box, to a school administrator, or fax 305-995-7337; 'This report will be investigated within 24 hours'; options include incidents on an electronically transmitted device.",
+      "url": "https://forms.dadeschools.net/webpdf/7229.pdf"
+    },
+    {
+      "claim": "Anonymous reporting options in the Code of Student Conduct: form on the student and parent portal and app, the PDF form, or 305-995-CARE (2273); civil-rights harassment must be reported to the Office of Civil Rights Compliance at 305-995-1580.",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf"
+    },
+    {
+      "claim": "CRC contact: 155 NE 15th Street, Suite P104E, Miami 33132; 305-995-1580; crc@dadeschools.net (Rev. 06/2025).",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf"
+    },
+    {
+      "claim": "Code of Student Conduct: bullying reported to law enforcement and CRC consulted when it involves protected categories or is hate-crime related.",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf"
+    },
+    {
+      "claim": "Policy Against Bullying and Harassment (22-23): principal or designee receives complaints; written and oral reports are official reports; Bullying and Harassment Report Form available in each school's main office; anonymous reports investigated the same way but no formal discipline based solely on an anonymous report; each school has an anonymous reporting box.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "If the alleged offense is against the principal, the report should be filed with the Regional Center Superintendent.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Investigation by the principal's administrative designee trained in investigative procedures, initiated upon receiving notification of complaint; designee shall not be the accused, victim, school counselor or other school mental health service provider; victim and alleged perpetrator never interviewed together; written final report by the principal or designee.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Principal or designee reports the incident to the parents of all students involved on the same day an investigation has been initiated; parents notified of actions taken to protect the child, frequency depending on seriousness.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "If the perpetrator is charged with a crime, the principal informs the victim's parents by phone or first-class mail about the Unsafe School Choice Option; principal may involve law enforcement if danger is imminent.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Under Policy 5131, upon receipt of a report the principal gives a copy to the parent; within 24 hours to the alleged offender's parent and the superintendent; at conclusion of the investigation or within 15 days, whichever first, the district offers enrollment in another public school with capacity or a scholarship for an eligible private school.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Appeals Process: a student/parent who disagrees with the school's final determination may submit a letter of appeal within 15 workdays to the Region Office or Division of Student Services District Office.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Amendment adopted at the January 12, 2022 Board meeting: the school counselor or other school mental health services provider shall not investigate allegations of bullying/harassment.",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2022/Bd011222/agenda/c100.pdf"
+    },
+    {
+      "claim": "Policy 5517.01, Bullying and Harassment: adopts the incorporated Policy Against Bullying and Harassment; Revised 01.22.2022; Technical Correction 06.18.2025; FDOE Office of Equal Educational Opportunity reviews and monitors implementation of harassment policies.",
+      "url": "https://go.neola.com/sbmd-fl/policy/policy-manual/po5517.01"
+    },
+    {
+      "claim": "Policy 5517.02: complaints may be filed with the principal, Region Office or CRC; filed within 180 calendar days of the last act; CRC routes complaints within 3 workdays; CRC investigations may take 30 workdays; written report within 10 workdays of the final determination; appeal of school decision to Region Office within 15 workdays, Region addresses within 15 workdays; appeal of CRC decision to the Superintendent within 15 workdays, addressed within 15 workdays. Student-to-student complaints are first investigated at the school site; complaints made to the CRC are referred to the school for the initial investigation. Revised (technical change) May 19, 2026.",
+      "url": "https://go.neola.com/sbmd-fl/policy/policy-manual/po5517.02"
+    },
+    {
+      "claim": "Student/Parent Complaint Form FM-5199, Office of Civil Rights Compliance.",
+      "url": "https://forms.dadeschools.net/webpdf/5199.pdf"
+    },
+    {
+      "claim": "Policy 9130: parents go to teacher, principal, Region Superintendent, then central staff; a parent who has exhausted administrative channels may submit the issue to the Board.",
+      "url": "https://go.neola.com/sbmd-fl/policy/policy-manual/po9130"
+    },
+    {
+      "claim": "Directory: North Region Office 18305 NW 75 Place, Hialeah, 305-820-2222; Central Region Office 5005 NW 112 Ave, Doral, 305-499-5050; South Region Office 18180 SW 122 Avenue, Miami, 305-252-3041.",
+      "url": "https://www.dadeschools.net/DistrictOffices/home"
+    },
+    {
+      "claim": "Directory: Student Services, Annex 409, 305-995-7338, fax 305-995-7337; Crisis Management Program 305-995-CARE; Office of Civil Rights Compliance 305-995-1580; Office of Professional Standards 305-995-7120; School Choice and Parental Options 305-995-1922.",
+      "url": "https://www.dadeschools.net/DistrictOffices/home"
+    },
+    {
+      "claim": "School Board: nine members elected from single-member districts for four-year terms; sets policy and appoints the superintendent; Board members reached at (305) 995-1334.",
+      "url": "https://www.dadeschools.net/SchoolBoard/members"
+    },
+    {
+      "claim": "School Board Members Districts 01-09, 4-year terms (county elections office).",
+      "url": "https://www.miamidade.gov/elections/library/reports/elected-officials.pdf"
+    },
+    {
+      "claim": "Board meets about monthly; to speak, submit a written request to the Superintendent or email request4appearance@dadeschools.net no later than 4:30 p.m. on the speaker request deadline listed (e.g., December 14, 2026 for the December 16, 2026 meeting).",
+      "url": "https://www.dadeschools.net/SchoolBoard/information"
+    },
+    {
+      "claim": "Florida Senate Find Your Legislators lookup.",
+      "url": "https://www.flsenate.gov/Senators/Find"
+    },
+    {
+      "claim": "Florida House Find Your Representative lookup (street address and city); old myfloridahouse.gov/findyourrepresentative URL now redirects to the House homepage.",
+      "url": "https://www.flhouse.gov/FindYourRepresentative"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "FDOE Office of Equal Educational Opportunity: 850-245-0511, OEEO@fldoe.org.",
+      "url": "https://www.fldoe.org/schools/equal-edual-opportunity/"
+    },
+    {
+      "claim": "FDOE dispute resolution page lists state complaint forms.",
+      "url": "https://www.fldoe.org/academics/exceptional-student-edu/dispute-resolution/"
+    },
+    {
+      "claim": "State complaint must allege a violation not more than one year before receipt; email BEESScomplaints@fldoe.org, fax 850-245-0953, phone (850) 245-0475.",
+      "url": "https://cdn.fldoe.org/core/fileparse.php/7675/urlt/statecomplaint-beess.pdf"
+    },
+    {
+      "claim": "FDOE Office of Professional Practices Services investigates certified educators; phone 850-245-0438.",
+      "url": "https://www.fldoe.org/teaching/professional-practices/index.stml"
+    },
+    {
+      "claim": "Miami-Dade Schools Police: department phone 305-757-7708; non-emergency 305-995-2677 (COPS).",
+      "url": "https://www.mdspolice.com/"
+    },
+    {
+      "claim": "FortifyFL relays tips to law enforcement and school officials; anonymous or non-anonymous.",
+      "url": "https://getfortifyfl.com/"
+    },
+    {
+      "claim": "s. 1006.147: Jeffrey Johnston Stand Up for All Students Act; covers off-campus technology if bullying substantially interferes with the victim's education or disrupts school; policy must permit anonymous reports but no discipline solely on them; immediate notification of parents of victim and perpetrator.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/1006.147"
+    },
+    {
+      "claim": "s. 1002.40 (2026): incidents include bullying and harassment; principal gives the parent a copy of the report; within 24 hours to the alleged offender's parent and the superintendent; at conclusion of investigation or within 15 days, district offers another public school with capacity and notifies of eligibility for scholarships under ss. 1002.394 and 1002.395.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.40"
+    },
+    {
+      "claim": "SB 318 (2026), which would have renamed the program, died in messages; the 2026 statute still names the Hope Scholarship Program.",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/318"
+    },
+    {
+      "claim": "Policy 5131 (revised 06.18.2025): Hope Scholarship; principal provides Hope Scholarship Notification Form FM-7709; application submitted to the Region Office; parent notified in writing; enroll within 10 school days of approval; denial for capacity allows another placement option; private school intent and notify the district on withdrawal.",
+      "url": "https://go.neola.com/sbmd-fl/policy/policy-manual/po5131"
+    },
+    {
+      "claim": "Repeal and replacement of Policy 5131 adopted at final reading, effective June 18, 2025.",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2025/Bd061825/agenda/e51.pdf"
+    },
+    {
+      "claim": "Hope Scholarship Notification Form (FM-7709, Form IEPC-HS1).",
+      "url": "https://forms.dadeschools.net/webpdf/7709.pdf"
+    },
+    {
+      "claim": "FDOE: parent does not need to provide proof; district must offer transfer to a public school with space; private school via Family Empowerment or Florida Tax Credit Scholarship; contact Step Up For Students.",
+      "url": "https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/"
+    },
+    {
+      "claim": "FYSAS county indicators include 'taunted, teased, name-calling or excluded' (Miami-Dade 52.7% vs Florida 58.5% in 2024), not 'bullied at school'.",
+      "url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=SurveyData.FYSAS.Dataviewer"
+    },
+    {
+      "claim": "FYTS county indicators (Mental Health and Safety categories) include no bullying item.",
+      "url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=SurveyData.YTS.Dataviewer&cid=0032"
+    },
+    {
+      "claim": "Bullying and Harassment Anonymous Reporting Form FM-7229 Rev. (08-22) on the district forms site: print and place in bullying reporting box, give to a school administrator, or fax to 305-995-7337; 'This report will be investigated within 24 hours'.",
+      "url": "https://forms.dadeschools.net/webpdf/7229.pdf"
+    },
+    {
+      "claim": "Code of Student Conduct 2025-26 links the anonymous PDF form at forms.dadeschools.net/webpdf/7229.pdf.",
+      "url": "https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf"
+    },
+    {
+      "claim": "Policy Against Bullying and Harassment sets no deadline for finishing the investigation or for deciding a bullying appeal; the 24-hour response is in the Summary of Reporting Procedures (Revised November 2022) and on Form FM-7229.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/MDCPS_Policy%20Againgst%20Bullying%20and%20Harassment_22-23.pdf"
+    },
+    {
+      "claim": "Directory: Student Services and Crisis Management Program fax 305-995-7337; South Region Office 18180 SW 122 Avenue, Miami, FL 33177.",
+      "url": "https://www.dadeschools.net/DistrictOffices/home"
+    },
+    {
+      "claim": "School Board page: nine members, four-year terms, single-member districts; sets district policy and appoints a superintendent; Board Members reached at (305) 995-1334.",
+      "url": "https://www.dadeschools.net/SchoolBoard/members"
+    }
+  ]
+}

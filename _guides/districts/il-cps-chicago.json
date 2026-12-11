@@ -1,0 +1,616 @@
+{
+  "key": "cps-chicago",
+  "state_code": "il",
+  "state_name": "Illinois",
+  "slug": "cps-chicago",
+  "index_label": "CPS (Chicago Public Schools)",
+  "district_name": "Chicago Public Schools",
+  "alternate_names": [
+    "CPS",
+    "Chicago Board of Education",
+    "District 299"
+  ],
+  "locality": "Chicago",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Chicago Public Schools (CPS)",
+  "meta_description": "The CPS bullying report form, the deadlines the school must meet under Policy 705.5A, and eight steps to escalate if Chicago Public Schools doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The CPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Chicago parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Chicago Public Schools, Illinois. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The CPS bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "CPS (Chicago Public Schools)",
+  "crumb": "CPS",
+  "eyebrow": "Chicago Public Schools · Illinois",
+  "h1": "How to report bullying in Chicago Public Schools",
+  "quick": {
+    "heading": "Report CPS bullying to the principal, by email or by phone",
+    "body": "Anyone can report, and you can stay anonymous. The school has to tell you about the report within 24 hours, finish investigating within 10 school days, and tell you the outcome in writing.",
+    "buttons": [
+      {
+        "label": "Reporting form (PDF)",
+        "href": "https://www.cps.edu/contentassets/1b7c66e86c6a440a80da54bc33871e91/attachement_a.pdf"
+      },
+      {
+        "label": "Discrimination or bias: OSP form",
+        "href": "https://cps.guardianconduct.com/incident-reporting"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or email BullyingReport@cps.edu, or call the 24/7 CPS Student Safety Center at 773-553-3335 or the Parent Support Center at 773-553-3772. Details on the <a href=\"https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response\" rel=\"noopener\">CPS bullying page</a>."
+  },
+  "steps_heading": "The CPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Attachment A, email or phone → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Give the <a href=\"https://www.cps.edu/contentassets/1b7c66e86c6a440a80da54bc33871e91/attachement_a.pdf\" rel=\"noopener\">CPS bullying report form (Attachment A)</a> to the principal, email BullyingReport@cps.edu, or call the Parent Support Center at 773-553-3772.",
+            "If the bullying targets race, sex, gender identity, sexual orientation, disability, religion or another protected trait, also report it to the Office of Student Protections and Title IX (OSP): <a href=\"https://cps.guardianconduct.com/incident-reporting\" rel=\"noopener\">online form</a>, osp@cps.edu or 773-535-4400.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · CPS Policy 705.5A",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you about the report",
+                "24 hours (state law). CPS policy says 1 school day"
+              ],
+              [
+                "Log the report in the district's student information system",
+                "2 school days"
+              ],
+              [
+                "Start investigating",
+                "5 school days"
+              ],
+              [
+                "Finish investigating",
+                "10 school days, or 15 if the principal grants a written extension and tells you"
+              ],
+              [
+                "Tell you the outcome in writing",
+                "1 day after the decision"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "You can ask for a meeting with the principal about the findings and what was done. If your child has an IEP, the school must convene the IEP team. Bias-based cases go to OSP, which decides who investigates; when OSP hands a bias case to the school, the school aims to finish within 10 calendar days, and can extend that with notice."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (CPS Policy 705.5A) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under CPS Policy 705.5A. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. What is in place now to keep [NAME] safe, and the safety plan the policy requires.\n3. The date I will receive the written outcome. The investigation is due within 10 school days of my report.\n\nI would also like a meeting to discuss the findings once they are ready.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "10 school days pass with no written outcome, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Network office · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's Network Chief of Schools.</strong> CPS sends concerns about how a school handled a bullying investigation to the network office. <a href=\"https://www.cps.edu/schools/networks/\" rel=\"noopener\">Find your school's network and phone number</a>.",
+            "<strong>Office of Social and Emotional Learning</strong>, which manages the bullying policy: 773-553-1830, osel@cps.edu.",
+            "<strong>Office of Student Protections and Title IX</strong> for bias, discrimination, sexual harassment or abuse by staff: 773-535-4400, osp@cps.edu, 110 N. Paulina St.",
+            "<strong>CPS Student Safety Center</strong>, 24 hours: 773-553-3335."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written outcome you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "One district level",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>School bullying decision</strong>",
+                "Office of Social and Emotional Learning, Student Discipline Support Team: studentdiscipline@cps.edu, 773-553-2249. An older CPS policy PDF still says to appeal to OSP (773-535-4400), so copy osp@cps.edu too",
+                "15 calendar days after the principal's decision",
+                "None published. Its decision is final"
+              ],
+              [
+                "<strong>OSP Title IX decision</strong> (sex-based cases)",
+                "ospappeals@cps.edu, subject \"Appeal for [student name]\"",
+                "5 calendar days after the written decision",
+                "15 calendar days after the other side's response, or after the Notice of Appeal if there is none"
+              ],
+              [
+                "<strong>OSP bias or other non-Title IX decision</strong>",
+                "No appeal. OSP may reopen a case on new information",
+                "None",
+                "None"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The <a href=\"https://www.isbe.net/Pages/Bullying-Prevention.aspx\" rel=\"noopener\">state board's bullying page</a> names no state appeal. It sends parents to the principal, then the district superintendent, then the local board of education, then the regional superintendent of schools."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Chicago Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Chicago Board of Education</strong> has 21 members and sets the bullying policy. Until January 14, 2027, 10 are elected and 11, including the President, are appointed by the Mayor. From January 15, 2027, all 21 are elected: one from each of 20 subdistricts and a President elected citywide."
+        },
+        {
+          "ul": [
+            "<a href=\"https://chicagoelections.gov/districts-maps/legislative-maps\" rel=\"noopener\">Find your school board subdistrict</a> on the Chicago Board of Elections maps page. Board office: 773-553-1600.",
+            "<a href=\"https://www.cpsboe.org/office-hours\" rel=\"noopener\">Request office hours</a> with a Board member.",
+            "<a href=\"https://www.cpsboe.org/meetings\" rel=\"noopener\">Register to speak</a> at a monthly Board meeting (registration opens the Tuesday before at 10:30am, speakers chosen by lottery) or send a written comment."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://www.elections.il.gov/ElectionOperations/DistrictLocator/DistrictOfficialSearchByAddress.aspx\" rel=\"noopener\">state representative and senator</a> vote on the Illinois bullying law."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or the <a href=\"https://dhr.illinois.gov/rights/education-rights.html\" rel=\"noopener\">Illinois Department of Human Rights</a> within 2 years. Illinois law covers public K-12 schools that ignore severe or ongoing harassment.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.isbe.net/Pages/Special-Education-Complaint-Investigation-Process.aspx\" rel=\"noopener\">state special education complaint</a> with the Illinois State Board of Education within 1 year. Help with filing: statecomplaints@isbe.net.",
+            "<strong>A staff member is involved.</strong> Sexual misconduct by an adult: CPS Office of Inspector General, 773-483-7283, inspectorgeneral@cpsoig.org or the <a href=\"https://cpsoig.org/complaint-form.html\" rel=\"noopener\">complaint form</a>. Physical or verbal abuse or corporal punishment by staff: OSP, 773-535-4400.",
+            "<strong>Threats or assault.</strong> Call 911. Chicago police non-emergency: 311.",
+            "<strong>Anonymous tip.</strong> Safe2Help Illinois: 844-472-3345, or text SAFE2 (72332)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Safety transfer",
+      "blocks": [
+        {
+          "p": "Ask the principal or your Network Chief for a safety transfer."
+        },
+        {
+          "ul": [
+            "CPS Policy 702.1 allows one when staying at the school puts your child's safety or well-being at risk.",
+            "The Network Chief approves it and picks the receiving school, with your input. For sex-based cases the Title IX Coordinator makes the final call.",
+            "The policy sets no deadline for a decision.",
+            "Without a safety transfer, students in grades 10 to 12 ask other schools directly about open seats. Office of Access and Enrollment: 773-553-2060, gocps@cps.edu."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.cps.edu/sites/cps-policy-rules/policies/700/702/702-1/\" rel=\"noopener\">CPS enrollment and transfer policy ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in CPS getting better or worse?",
+    "verdict": "Slightly better, and well below the state and the country. About 1 in 9 Chicago high schoolers said they were bullied at school in 2025, down from 12.6% in 2023 and 12.8% in 2011.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↓ to 10.8%",
+        "detail": "of high schoolers say they were bullied at school, down from 12.8%. The peak was 15.2% in 2017"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 12.6%",
+        "detail": "to 10.8% in 2025. The 8.2% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Lowest shown",
+        "detail": "25.2% in Illinois, 19.7% nationally, 13.3% in Houston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Chicago and five comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Chicago has no 2015 survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 30,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Chicago was 12.8% in 2011, peaked at 15.2% in 2017, dipped to 8.2% in 2021, and was 12.6% in 2023 and 10.8% in 2025. Illinois rose to 25.2% in 2025 and the United States was 19.7%.",
+      "series": [
+        {
+          "k": "Chicago",
+          "me": 1,
+          "v": [
+            12.8,
+            13.0,
+            15.2,
+            12.0,
+            8.2,
+            12.6,
+            10.8
+          ]
+        },
+        {
+          "k": "Illinois",
+          "v": [
+            19.3,
+            22.2,
+            21.4,
+            19.9,
+            14.7,
+            19.4,
+            25.2
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            12.0,
+            13.4,
+            13.1,
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/\" rel=\"noopener\"><strong>CPS Policy 705.5A</strong></a>, Addressing Bullying and Bias-Based Behaviors: the deadlines in step 3 and the appeal in step 5. It is part of the <a href=\"https://www.cps.edu/about/policies/student-code-of-conduct-policy/\" rel=\"noopener\">Student Code of Conduct</a>.",
+    "<a href=\"https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/student-protections-and-title-ix/osp-title-ix-procedure-manual-sy27-final.pdf\" rel=\"noopener\"><strong>OSP Title IX Procedure Manual</strong></a>: how OSP investigates bias and sex-based cases, and its appeal rules.",
+    "<a href=\"https://www.cps.edu/sites/cps-policy-rules/policies/700/702/702-1/\" rel=\"noopener\"><strong>CPS Policy 702.1</strong></a>: safety transfers, in step 8.",
+    "<a href=\"https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm\" rel=\"noopener\"><strong>105 ILCS 5/22-110</strong></a> (formerly 5/27-23.7): the Illinois bullying law. It requires parent notice within 24 hours and all reasonable efforts to finish investigating within 10 school days, and covers some off-campus cyberbullying.",
+    "<a href=\"https://dhr.illinois.gov/rights/education-rights.html\" rel=\"noopener\"><strong>Illinois Human Rights Act</strong></a>: bans discrimination and harassment in public K-12 schools.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions CPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in CPS anonymously?",
+      "a": "Yes. The CPS report form says you may stay anonymous, but no student will be disciplined on an anonymous report alone. Safe2Help Illinois also takes anonymous tips at 844-472-3345."
+    },
+    {
+      "q": "The school wants a peace circle or an apology. Is that allowed?",
+      "a": "Not as a first response. Policy 705.5A tells schools not to ask for an apology, use peace circles, or use mediation that puts your child in contact with the student who bullied them. Restorative steps are allowed only after other interventions have balanced the power between the two students."
+    },
+    {
+      "q": "Does CPS handle bullying that happens online or off campus?",
+      "a": "Sometimes. Policy 705.5A covers messages sent at school, on CPS devices or on CPS buses, threats to be carried out at school, and serious off-campus behavior that disrupts a student's education. Illinois law also covers off-campus cyberbullying that substantially disrupts school once a teacher or administrator gets a report."
+    },
+    {
+      "q": "Can I find out how many bullying cases CPS has?",
+      "a": "Yes, for the district as a whole. Since 2024-25 every Illinois district reports verified bullying cases to the Illinois State Board of Education each year, and state law says the Board must give a parent the district's yearly number of bullying allegations and incidents on request. The data has no student names."
+    }
+  ],
+  "sources": "CPS <a href=\"https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response\" rel=\"noopener\">Bullying Prevention and Response page</a>, Policy 705.5A, Policy 702.1, the 2026-27 <a href=\"https://cdn.bfldr.com/MXCD21SV/at/fg749zpq43tnjk9m97mvxqs/OSEL_SSR_725938_Booklet_55x85_D_EN_05072026_V4.pdf\" rel=\"noopener\">Student Rights and Responsibilities handbook</a>, the <a href=\"https://www.cps.edu/about/policies/reporting-harassment-misconduct-or-abuse/\" rel=\"noopener\">OSP reporting page</a> and OSP Title IX Procedure Manual. <a href=\"https://www.cpsboe.org/about\" rel=\"noopener\">Chicago Board of Education</a>. Illinois School Code <a href=\"https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm\" rel=\"noopener\">§ 22-110</a> and <a href=\"https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K34-3.htm\" rel=\"noopener\">§ 34-3</a>. Illinois State Board of Education <a href=\"https://www.isbe.net/Pages/Bullying-Prevention.aspx\" rel=\"noopener\">bullying page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Policy 705.5A, the 2026-27 handbook and the CPS parent factsheet send bullying appeals to the Office of Social and Emotional Learning; the older policy PDF still linked from the CPS bullying page (section-4_addressing-bullying-and-bias-based-behavior-policy.pdf) says to appeal to OSP. The page names OSEL and tells parents to copy OSP.",
+    "OSEL's \"anti-bullying appeal guidelines\", which set its decision timeline, were not found online; the page says no deadline is published.",
+    "Parent notice: state law says 24 hours, CPS Policy 705.5A says one school day. Both confirmed; the page shows both."
+  ],
+  "facts": [
+    {
+      "claim": "Bullying reports can be made by emailing BullyingReport@cps.edu or calling the 24/7 CPS Student Safety Center hotline at 773-553-3335.",
+      "url": "https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response"
+    },
+    {
+      "claim": "Parents can report by completing Attachment A and submitting it to the principal, calling the Parent Support Center at (773) 553-3772, or emailing BullyingReport@cps.edu; anonymous reports are accepted but no discipline on the sole basis of an anonymous report.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Attachment A, Form for Reporting Bullying and Retaliation: the reporter may remain anonymous; submit to the principal or any staff member.",
+      "url": "https://www.cps.edu/contentassets/1b7c66e86c6a440a80da54bc33871e91/attachement_a.pdf"
+    },
+    {
+      "claim": "OSP online complaint form for students, parents and the public.",
+      "url": "https://www.cps.edu/about/policies/reporting-harassment-misconduct-or-abuse/"
+    },
+    {
+      "claim": "OSP contacts: 773-535-4400, osp@cps.edu, 110 N. Paulina St., Chicago 60612.",
+      "url": "https://www.cps.edu/about/policies/reporting-harassment-misconduct-or-abuse/"
+    },
+    {
+      "claim": "Bias-based behavior can be reported to OSP directly online, by email osp@cps.edu, by phone 773-535-4400 or in person/mail.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Principal must notify parents of all involved students within one school day of receipt of a bullying report.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Principal must document the allegation in the district student information system within two school days.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Investigation must be initiated within 5 school days and completed within 10 school days, unless the principal grants in writing an additional 5-day extension and notifies the parties.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Within one day of making a determination, the principal must notify parents in writing of the outcome; parents may request a personal conference.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "If the targeted student has a disability, the school shall convene the IEP Team.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "School-based bias investigations: good-faith effort to complete within ten calendar days after direction from OSP; OSP decides whether it investigates or the school does.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Schools must not solicit an apology, use peace circles, or mediation that puts the students in contact in an immediate attempt to resolve bullying; restorative measures only after the power differential is balanced.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Appeal to OSEL Student Discipline Support Team at (773) 553-2249, studentdiscipline@cps.edu, within 15 calendar days of notification of the principal's decision; OSEL's decision is final; timeline set by OSEL anti-bullying appeal guidelines.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Same appeal route and deadlines appear in the 2026-27 Student Rights and Responsibilities handbook.",
+      "url": "https://cdn.bfldr.com/MXCD21SV/at/fg749zpq43tnjk9m97mvxqs/OSEL_SSR_725938_Booklet_55x85_D_EN_05072026_V4.pdf"
+    },
+    {
+      "claim": "Parents can appeal the school's bullying determination by emailing studentdiscipline@cps.edu; Parent Support Centers (773) 553-3772; Student Safety Center 24/7 (773) 553-3335.",
+      "url": "https://cdn.bfldr.com/MXCD21SV/at/4vm5k82g7zv4n8v65tbqpbss/EDUC_StopBullying_748328_Onepager_FactsheetParent_85x11_D_EN_02242026_V5.pdf"
+    },
+    {
+      "claim": "Policy 705.5A scope: school property, buses, bus stops, CPS networks, electronic devices on school property, threats to be carried out in school, and off-campus Group 5 or 6 behavior that disrupts a student's education.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Policy 705.5A managed by OSEL: 773-553-1830, osel@cps.edu.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
+    },
+    {
+      "claim": "Parents with concerns about a school's bullying investigation may contact the Network Chief of Schools; network contact information at cps.edu/Networks.",
+      "url": "https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response"
+    },
+    {
+      "claim": "District-run schools are organized into 18 networks, each with a phone number listed.",
+      "url": "https://www.cps.edu/schools/networks/"
+    },
+    {
+      "claim": "Title IX appeal: written request to ospappeals@cps.edu within five calendar days; written determination within fifteen calendar days of the response or Notice of Appeal; final.",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/student-protections-and-title-ix/osp-title-ix-procedure-manual-sy27-final.pdf"
+    },
+    {
+      "claim": "Non-Title IX outcomes, including bias-based harm and school-based investigations, are generally final with no right to appeal; the district may re-open on new information.",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/student-protections-and-title-ix/osp-title-ix-procedure-manual-sy27-final.pdf"
+    },
+    {
+      "claim": "ISBE advises parents to go to the principal, district superintendent, local board of education, then regional superintendent; lists OCR complaint form and 1-800-421-3481.",
+      "url": "https://www.isbe.net/Pages/Bullying-Prevention.aspx"
+    },
+    {
+      "claim": "Illinois bullying policies must include notifying parents within 24 hours and all reasonable efforts to complete the investigation within 10 school days; parents may meet with the principal to discuss findings.",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm"
+    },
+    {
+      "claim": "Illinois law covers bullying through off-campus technology if it substantially disrupts school and a report is received by an administrator or teacher.",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm"
+    },
+    {
+      "claim": "Districts must submit verified-bullying data to ISBE annually starting 2024-25; ISBE must provide non-identifiable bullying data to a requesting parent.",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm"
+    },
+    {
+      "claim": "Board of 21 members; hybrid since Jan. 15, 2025 with 11 appointed by the mayor including the President and 10 elected; fully elected in 2027; current terms end Jan. 14, 2027.",
+      "url": "https://www.cpsboe.org/about"
+    },
+    {
+      "claim": "New term begins January 15, 2027.",
+      "url": "https://www.cpsboe.org/news/article/2101/information-regarding-new-term-beginning-january-15-2027"
+    },
+    {
+      "claim": "From January 15, 2027 each of 20 subdistricts is represented by a member elected in 2026; the President is elected at large for a 4-year term from January 15, 2027.",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K34-3.htm"
+    },
+    {
+      "claim": "Chicago Elected School Board subdistrict maps (1A to 10B) on the Chicago Board of Elections legislative maps page.",
+      "url": "https://chicagoelections.gov/districts-maps/legislative-maps"
+    },
+    {
+      "claim": "Board phone (773) 553-1600; office hours request page.",
+      "url": "https://www.cpsboe.org/office-hours"
+    },
+    {
+      "claim": "Speaker registration opens the Tuesday before Board meetings at 10:30 AM and closes Wednesday at 10:30 AM; speakers chosen by lottery; written comments form.",
+      "url": "https://www.cpsboe.org/meetings"
+    },
+    {
+      "claim": "Illinois State Board of Elections Find My Elected Officials lookup.",
+      "url": "https://www.elections.il.gov/ElectionOperations/DistrictLocator/DistrictOfficialSearchByAddress.aspx"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "IDHR: file within 2 years; Illinois Human Rights Act covers public K-12 schools including allowing severe or ongoing harassment after being informed.",
+      "url": "https://dhr.illinois.gov/rights/education-rights.html"
+    },
+    {
+      "claim": "State special education complaints must allege a violation not more than one year before receipt; help at statecomplaints@isbe.net.",
+      "url": "https://www.isbe.net/Pages/Special-Education-Complaint-Investigation-Process.aspx"
+    },
+    {
+      "claim": "CPS OIG contacts: inspectorgeneral@cpsoig.org, 773-483-7283.",
+      "url": "https://cpsoig.org/"
+    },
+    {
+      "claim": "OIG investigates adult-to-student sexual misconduct by CPS employees, vendors and volunteers; complaint form on this page.",
+      "url": "https://cpsoig.org/complaint-form.html"
+    },
+    {
+      "claim": "OSP takes reports of staff-to-student physical abuse or corporal punishment.",
+      "url": "https://www.cps.edu/about/policies/reporting-harassment-misconduct-or-abuse/"
+    },
+    {
+      "claim": "Chicago Police: emergencies 911, non-emergencies 311.",
+      "url": "https://www.chicago.gov/city/en/depts/cpd.html"
+    },
+    {
+      "claim": "Safe2Help Illinois takes confidential tips on bullying 24/7, linked by ISBE.",
+      "url": "https://www.isbe.net/Pages/Bullying-Prevention.aspx"
+    },
+    {
+      "claim": "Safe2Help Illinois: call 844-4-SAFEIL (723345), text SAFE2 (72332).",
+      "url": "https://www.safe2helpil.com/"
+    },
+    {
+      "claim": "Safety transfers allowed when a student's safety or well-being is jeopardized; approved by the Network Chief or Title IX Coordinator for Title IX matters; Network Chief identifies the receiving school with parent input; no timeline stated.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/702/702-1/"
+    },
+    {
+      "claim": "Students transferring in grades 10-12 do not apply through GoCPS and contact schools directly.",
+      "url": "https://www.cps.edu/gocps/"
+    },
+    {
+      "claim": "Office of Access and Enrollment: 773-553-2060, gocps@cps.edu.",
+      "url": "https://www.cps.edu/about/departments/access-and-enrollment-oae/"
+    },
+    {
+      "claim": "Older CPS bullying policy PDF linked from the CPS bullying page says appeals go to OSP (773-535-4400) within 15 calendar days.",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/policies/student-code-of-conduct/section-4_addressing-bullying-and-bias-based-behavior-policy.pdf"
+    },
+    {
+      "claim": "Protected categories include race, sex, gender identity, sexual orientation, religion, disability, national origin and others.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/100/102/102-8a/"
+    },
+    {
+      "claim": "Families can report discrimination directly to OSP by online report (cps.guardianconduct.com), 773-535-4400 or OSP@cps.edu.",
+      "url": "https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response"
+    },
+    {
+      "claim": "OSP handles non-Title IX physical abuse, verbal abuse and corporal punishment determinations.",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/student-protections-and-title-ix/osp-title-ix-procedure-manual-sy27-final.pdf"
+    },
+    {
+      "claim": "Title IX appeal decision due within 15 calendar days of any written response or of the Notice of Appeal if no response.",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/student-protections-and-title-ix/osp-title-ix-procedure-manual-sy27-final.pdf"
+    },
+    {
+      "claim": "ISBE bullying page: principal, then district superintendent, then local board, then regional superintendent of schools; no state appeal described.",
+      "url": "https://www.isbe.net/Pages/Bullying-Prevention.aspx"
+    },
+    {
+      "claim": "ISBE must give a requesting parent non-identifiable data on the number of bullying allegations and incidents in a given year in the school district.",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm"
+    },
+    {
+      "claim": "Board office hours request form (embedded Google Form): 15-minute time block with a Board member.",
+      "url": "https://www.cpsboe.org/office-hours"
+    },
+    {
+      "claim": "Policy 702.1 sets no timeline for a safety transfer decision.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/702/702-1/"
+    },
+    {
+      "claim": "IDHR education protections cover public and non-sectarian private K-12 schools.",
+      "url": "https://dhr.illinois.gov/rights/education-rights.html"
+    }
+  ]
+}

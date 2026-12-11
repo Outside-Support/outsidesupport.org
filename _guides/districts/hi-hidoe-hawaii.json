@@ -1,0 +1,597 @@
+{
+  "key": "hidoe",
+  "state_code": "hi",
+  "state_name": "Hawaii",
+  "slug": "hidoe-hawaii",
+  "index_label": "HIDOE (Hawaii public schools)",
+  "district_name": "Hawaiʻi State Department of Education",
+  "alternate_names": [
+    "HIDOE",
+    "Hawaii DOE",
+    "Hawaii public schools"
+  ],
+  "locality": "Hawaii",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Hawaii Public Schools (HIDOE)",
+  "meta_description": "The HIDOE Chapter 19 bullying complaint form, the deadlines the school must meet, and eight steps to escalate if a Hawaii public school doesn't act, up to the complex area superintendent, the Board of Education and the Governor.",
+  "og_description": "The HIDOE bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Hawaii parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Hawaii's statewide public school district, HIDOE. It lists eight escalation steps from the school to state officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The HIDOE Chapter 19 bullying complaint form, the deadlines the school must meet, and eight escalation steps, from the principal to the Governor-appointed Board of Education.",
+  "breadcrumb_name": "HIDOE (Hawaii public schools)",
+  "crumb": "HIDOE",
+  "eyebrow": "Hawaiʻi State Department of Education · Hawaii",
+  "h1": "How to report bullying in Hawaii public schools",
+  "quick": {
+    "heading": "Report HIDOE bullying on the Chapter 19 complaint form",
+    "body": "Students, parents and staff can file at any time, in writing or out loud. The principal must assign an investigator, tell you as early as possible, aim to finish within 5 school days, and give you the outcome in writing.",
+    "buttons": [
+      {
+        "label": "Chapter 19 complaint form (PDF)",
+        "href": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-Complaint-Form.pdf"
+      },
+      {
+        "label": "Anonymous: Speak Now HIDOE",
+        "href": "https://www.speaknowhidoe.com/Tip.html"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or give a written or spoken complaint to any teacher, the principal, a vice-principal, your complex area superintendent, or the Civil Rights Compliance Branch (808-784-6325, CRCB@k12.hi.us). Details on the <a href=\"https://hawaiipublicschools.org/student-programs/anti-bullying/\" rel=\"noopener\">HIDOE anti-bullying page</a>."
+  },
+  "steps_heading": "The HIDOE escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the complaint",
+      "toc": "File the complaint",
+      "who": "Chapter 19 form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Give the <a href=\"https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-Complaint-Form.pdf\" rel=\"noopener\">Chapter 19 complaint form</a> to the principal. Without the form, a letter or phone call counts if it names the student, the dates, what happened and any harm.",
+            "For an anonymous report, use the <a href=\"https://www.speaknowhidoe.com/Tip.html\" rel=\"noopener\">Speak Now HIDOE</a> app or website. It goes to school officials."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · HAR Chapter 8-19",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Take steps to stop the bullying",
+                "Immediately"
+              ],
+              [
+                "Start an investigation, or offer informal resolution if both families agree",
+                "When the complaint is filed"
+              ],
+              [
+                "Assign an impartial investigator and tell you",
+                "At the earliest point possible"
+              ],
+              [
+                "Record a Class A or B offense in the HIDOE database",
+                "5 school days"
+              ],
+              [
+                "Finish investigating",
+                "5 school days after the investigator is assigned, or tell you in writing why it's late and how much longer"
+              ],
+              [
+                "Tell you in writing whether it was substantiated, the outcome and any remedies",
+                "At the end of the investigation. No set day"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "You can ask the principal, a vice-principal, the complex area superintendent or the Civil Rights Compliance Branch for immediate interventions to keep your child safe. The school must provide an interpreter or writing help if you need it."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Chapter 19 bullying complaint filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed a complaint under Hawaii Administrative Rules Chapter 8-19 about bullying of my child, [NAME]. Please confirm by email:\n\n1. The name of the investigator assigned and the date they were assigned.\n2. The immediate interventions in place now to keep [NAME] safe.\n3. The date I will receive the written outcome. Section 8-19-31 sets 5 school days from the investigator's assignment, with written notice if it will take longer.\n\nSince my complaint: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "5 school days pass with no outcome or written delay notice, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Complex area superintendent · Civil Rights Compliance Branch",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your complex area superintendent (CAS).</strong> Chapter 19 lets you give your complaint to the CAS directly. <a href=\"https://hawaiipublicschools.org/contact/complex-area-directory/\" rel=\"noopener\">Find your school's CAS and phone number</a>.",
+            "<strong>Civil Rights Compliance Branch (CRCB)</strong>, which the principal must consult on remedies: 808-784-6325, CRCB@k12.hi.us. It investigates bullying based on race, sex, disability, sexual orientation, gender identity and other protected classes."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written outcome you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "No appeal in the rules for most cases",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Case",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Student-to-student bullying</strong> (Chapter 19)",
+                "Chapter 19 sets out no appeal for the bullied student's family. Its appeal right is for a disciplined student",
+                "None",
+                "None"
+              ],
+              [
+                "<strong>Bullying by an adult</strong> (Chapter 89)",
+                "CRCB investigates. Chapter 89 sets out no appeal",
+                "None",
+                "60 calendar days, then a status update every 30 days"
+              ],
+              [
+                "<strong>Sexual harassment</strong> (Title IX)",
+                "Written appeal to CRCB",
+                "7 calendar days after the written determination",
+                "21 calendar days after the 7-day response period"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "HIDOE is the state agency, so there is no separate state education appeal. Outside review comes from the agencies in step 7."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Governor · State Senate · State House",
+      "blocks": [
+        {
+          "p": "Hawaii voters do not elect the <strong>Board of Education</strong>. Its voting members are appointed by the <strong>Governor</strong> with the consent of the <strong>State Senate</strong>, and the Board appoints the superintendent and sets statewide policy."
+        },
+        {
+          "ul": [
+            "<strong>Board of Education.</strong> 808-586-3334, BOE.Hawaii@boe.hawaii.gov. <a href=\"https://boe.hawaii.gov/members/\" rel=\"noopener\">Members and their emails</a>. <a href=\"https://boe.hawaii.gov/submit-testimony/\" rel=\"noopener\">Submit testimony</a>; it must be about an item on the meeting agenda.",
+            "<strong>Governor.</strong> 808-586-0034 or the <a href=\"https://governor.hawaii.gov/contact-us/contact-the-governor/\" rel=\"noopener\">contact form</a>.",
+            "<strong>Your state senator and representative.</strong> Use Find Your Legislator on capitol.hawaii.gov (<a href=\"https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2026/01/2026-How-to-Find-Your-Legislators-A.pdf\" rel=\"noopener\">how-to guide</a>). The Public Access Room can help: 808-587-0478."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. For disability, the <a href=\"https://labor.hawaii.gov/hcrc/\" rel=\"noopener\">Hawaii Civil Rights Commission</a> also takes complaints about state agencies and state-funded programs, within 1 year: 808-586-8636.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://hawaiipublicschools.org/school-services/parent-rights/dispute-resolutions-and-mediations/\" rel=\"noopener\">special education state written complaint</a> within 1 year: specialedcomplaints@k12.hi.us, 808-307-3600. A decision is due in 60 days.",
+            "<strong>A staff member is involved.</strong> File the <a href=\"https://hawaiipublicschools.org/wp-content/uploads/Anti_HarassmentComplaintForm_305_10.pdf\" rel=\"noopener\">Policy 305-10 complaint form</a> with CRCB.",
+            "<strong>The department mishandled it.</strong> The state <a href=\"https://www.ombudsman.hawaii.gov/got-a-complaint/\" rel=\"noopener\">Ombudsman</a> investigates complaints against state agencies once you have tried the agency: 808-587-0770, complaints@ombudsman.hawaii.gov.",
+            "<strong>Threats or assault.</strong> Call 911. The principal must call police when there is danger the school can't handle."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Geographic exception",
+      "blocks": [
+        {
+          "p": "HIDOE has no separate safety transfer. Apply for a geographic exception (GE)."
+        },
+        {
+          "ul": [
+            "Fill in the <a href=\"https://hawaiipublicschools.org/wp-content/uploads/GERequestForm.pdf\" rel=\"noopener\">GE request form</a>, tick \"Other\" and describe the bullying, and give it to your child's current school.",
+            "Applications for next year go in between January 1 and March 1. Mid-year applications are accepted when unforeseen circumstances arise.",
+            "The receiving school's principal decides, based on space. Bullying is not one of the reasons given priority.",
+            "If denied, appeal to the receiving school's complex area superintendent within 10 school days on the <a href=\"https://hawaiipublicschools.org/wp-content/uploads/GE_ReviewofDenial.pdf\" rel=\"noopener\">review form</a>. The written decision is due within 10 school days and is final.",
+            "Public charter schools take applications directly, with no GE. Conversion charter schools still use the GE."
+          ]
+        },
+        {
+          "p": "<a href=\"https://hawaiipublicschools.org/enrolling-in-school/geographic-exceptions/\" rel=\"noopener\">HIDOE geographic exceptions page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in Hawaii public schools getting better or worse?",
+    "verdict": "Better, and below the country. About 1 in 8 Hawaii high schoolers said they were bullied at school in 2025, down from 15.5% in 2023 and 20.3% in 2011.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↓ to 12.8%",
+        "detail": "of high schoolers say they were bullied at school, down from 20.3%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 15.5%",
+        "detail": "to 12.8% in 2025. The 10.5% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Lowest shown",
+        "detail": "19.7% nationally, 16.9% in New York City, 16.0% in Los Angeles, 13.3% in Houston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Hawaii and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Hawaii's series is the statewide survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Hawaii fell from 20.3% in 2011 to 17.0% in 2019, dipped to 10.5% in 2021, and was 15.5% in 2023 and 12.8% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Los Angeles 16.0% and Houston 13.3%.",
+      "series": [
+        {
+          "k": "Hawaii",
+          "me": 1,
+          "v": [
+            20.3,
+            18.7,
+            18.6,
+            18.4,
+            17.0,
+            10.5,
+            15.5,
+            12.8
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            12.0,
+            13.4,
+            13.1,
+            13.1,
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf\" rel=\"noopener\"><strong>Hawaii Administrative Rules Chapter 8-19</strong></a>, Student Misconduct, Discipline: defines bullying and cyberbullying, and sets the complaint and investigation rules in step 3 (§§ 8-19-30 and 8-19-31).",
+    "<a href=\"https://hawaiipublicschools.org/wp-content/uploads/Chapter89.pdf\" rel=\"noopener\"><strong>Hawaii Administrative Rules Chapter 8-89</strong></a>: complaints by students against adults, investigated by CRCB within 60 days. Board <a href=\"http://boe.hawaii.gov/policies/Board%20Policies/Anti-Harassment%2c%20Anti-Bullying%2c%20and%20Anti-Discrimination%20Against%20Student%28s%29%20by%20Employees.pdf\" rel=\"noopener\">Policy 305-10</a> bans bullying of students by employees.",
+    "<a href=\"https://hawaiipublicschools.org/wp-content/uploads/TitleIXInterimGrievanceProceduresforSexualHarassment.pdf\" rel=\"noopener\"><strong>HIDOE Interim Grievance Procedures for Sexual Harassment</strong></a>: the Title IX appeal in step 5.",
+    "<a href=\"https://boe.hawaii.gov/wp-content/uploads/2024/07/13-Geographical-Exceptions.pdf\" rel=\"noopener\"><strong>Hawaii Administrative Rules Chapter 8-13</strong></a>, Geographical Exceptions: the school change and appeal in step 8.",
+    "<a href=\"https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0368/HRS_0368-0001_0005.htm\" rel=\"noopener\"><strong>HRS § 368-1.5</strong></a>: bans disability discrimination by state agencies and state-funded programs.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions Hawaii parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in a Hawaii public school anonymously?",
+      "a": "Yes. Speak Now HIDOE takes reports by app or website, and your name is optional. The report goes to school officials, and you can go back to your earlier tips to add information."
+    },
+    {
+      "q": "The school wants to settle it informally. Do I have to agree?",
+      "a": "No. Informal resolution is voluntary, and either side can stop it and move to a formal investigation at any time. It is not allowed when the bullying is severe, persistent or pervasive, when your child is at physical risk, when police are involved, or when there is an obvious power imbalance."
+    },
+    {
+      "q": "Can the student who bullied my child be suspended?",
+      "a": "Yes. Chapter 19 makes bullying, cyberbullying and harassment Class A offenses in grades 9 to 12 and Class B offenses in kindergarten to grade 8. Those are the two most serious offense classes."
+    },
+    {
+      "q": "Does HIDOE handle cyberbullying that happens off campus?",
+      "a": "Sometimes. HIDOE covers cyberbullying on campus, on school buses, at school events, through a department data system, and through an off-campus computer network when it affects the school environment."
+    }
+  ],
+  "sources": "HIDOE <a href=\"https://hawaiipublicschools.org/student-programs/anti-bullying/\" rel=\"noopener\">anti-bullying page</a>, <a href=\"https://hawaiipublicschools.org/wp-content/uploads/OSSS-Be-Kinda-Show-Aloha-English.pdf\" rel=\"noopener\">family bullying brochure</a>, Chapter 19 and Chapter 89, the <a href=\"https://hawaiipublicschools.org/useful-links/policies/nondiscrimination-policy/\" rel=\"noopener\">Civil Rights Compliance Branch page</a>, <a href=\"https://hawaiipublicschools.org/contact/complex-area-directory/\" rel=\"noopener\">complex area directory</a>, <a href=\"https://hawaiipublicschools.org/school-services/parent-rights/dispute-resolutions-and-mediations/\" rel=\"noopener\">special education dispute resolution page</a> and <a href=\"https://hawaiipublicschools.org/enrolling-in-school/geographic-exceptions/\" rel=\"noopener\">geographic exceptions page</a>. <a href=\"https://boe.hawaii.gov/members/\" rel=\"noopener\">Hawaii State Board of Education</a>. <a href=\"https://www.ombudsman.hawaii.gov/about-us/\" rel=\"noopener\">Office of the Ombudsman</a>. <a href=\"https://labor.hawaii.gov/hcrc/act-56-extension-of-statute-of-limitation-to-file-complaints/\" rel=\"noopener\">Hawaii Civil Rights Commission</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [],
+  "facts": [
+    {
+      "claim": "Parents may report by calling or emailing the principal, filing a Chapter 19 complaint using the form, or using the Speak Now anonymous reporting app; report criminal behavior to the county police.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/OSSS-Be-Kinda-Show-Aloha-English.pdf"
+    },
+    {
+      "claim": "Hawaii Administrative Rules Title 8, Chapter 19 Complaint Form (RS 20-0836, January 2020), received by the principal or designee.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-Complaint-Form.pdf"
+    },
+    {
+      "claim": "Speak Now HIDOE sends bullying reports to school officials; name and contact information optional; reporters can access previous tips and submit updates.",
+      "url": "https://www.speaknowhidoe.com/"
+    },
+    {
+      "claim": "Speak Now HIDOE online tip submission page.",
+      "url": "https://www.speaknowhidoe.com/Tip.html"
+    },
+    {
+      "claim": "§8-19-30(a),(b),(c): the department takes immediate and appropriate steps to stop bullying; parents may file complaints at any time on the Chapter 19 form or in writing or orally with the respondent, dates, description, injury and attachments.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-30(d): written or verbal complaints may be given to any teacher or staff, principal, vice-principal, complex area superintendent, or the Civil Rights Compliance Branch.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-30(f): principal immediately initiates an investigation or offers voluntary informal resolution; either party may end it; not appropriate where physical risk, criminal charge, police or CWS referral, severe/persistent/pervasive bullying, pending investigation, or obvious power imbalance.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-30(g): either party may request immediate interventions from the principal, any vice principal, the complex area superintendent or CRCB; CRCB ensures they are taken.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-31(a): principal assigns an impartial investigator and makes a good faith effort at the earliest point possible to inform the parents.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-31(c): principal, in consultation with CRCB, decides remedies; complainant/victim gets written notification of whether allegations were substantiated, the outcome, remedies and actions relating to them.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-31(d): investigator seeks to finish within five school days of assignment; if longer, notifies parties in writing with reasons and the additional time needed.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-31(b): disciplinary actions are subject to §§8-19-5 to 8-19-13 including the right to appeal (for the disciplined student).",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-33: the department must provide language or writing assistance and reasonable accommodation to anyone making a complaint.",
+      "url": "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-8-19-33"
+    },
+    {
+      "claim": "§8-19-6: bullying, cyberbullying and harassment are Class A offenses for grades 9-12 and Class B offenses for grades K-8. (checked on page 19-18 of the official scan)",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "§8-19-19: principal calls police whenever there is perceived danger the school cannot handle; records Class A/B incidents in the department database within five school days. (checked on page 19-31 of the official scan)",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter-19-2020.pdf"
+    },
+    {
+      "claim": "Chapter 19 subchapters list no appeal for complainants; subchapter 8 (§§8-19-30 to 8-19-35) covers complaints and investigation.",
+      "url": "https://www.law.cornell.edu/regulations/hawaii/title-8/subtitle-2/part-1/chapter-19"
+    },
+    {
+      "claim": "Cyberbullying covered on campus, department transportation, department events, through a department data system, or through an off-campus computer network if it impacts the educational environment.",
+      "url": "https://hawaiipublicschools.org/student-programs/anti-bullying/"
+    },
+    {
+      "claim": "CRCB: 808-784-6325, CRCB@k12.hi.us; investigates protected-class discrimination, harassment or bullying complaints from students and parents.",
+      "url": "https://hawaiipublicschools.org/useful-links/policies/nondiscrimination-policy/"
+    },
+    {
+      "claim": "Policy 305-10 complaint form, CRCB P.O. Box 2360 Honolulu 96804, phone 808-784-6325, crcb@k12.hi.us.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Anti_HarassmentComplaintForm_305_10.pdf"
+    },
+    {
+      "claim": "Board Policy 305-10 prohibits harassment, bullying and discrimination against students by employees.",
+      "url": "http://boe.hawaii.gov/policies/Board%20Policies/Anti-Harassment%2c%20Anti-Bullying%2c%20and%20Anti-Discrimination%20Against%20Student%28s%29%20by%20Employees.pdf"
+    },
+    {
+      "claim": "§8-89-6(c): complaints against adults may go to any teacher, principal, vice-principal, CAS or CRCB and must be forwarded to CRCB.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter89.pdf"
+    },
+    {
+      "claim": "§8-89-6(i): investigation completed within sixty calendar days unless CRCB needs more time, with written status updates every thirty calendar days.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter89.pdf"
+    },
+    {
+      "claim": "Chapter 89 sections 8-89-1 to 8-89-11 contain no appeal provision.",
+      "url": "https://www.law.cornell.edu/regulations/hawaii/title-8/subtitle-2/part-1/chapter-89"
+    },
+    {
+      "claim": "Title IX interim procedures: appeal request to CRCB within 7 calendar days of the written determination; parties have 7 calendar days to respond; decision-maker has 21 calendar days after that.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/TitleIXInterimGrievanceProceduresforSexualHarassment.pdf"
+    },
+    {
+      "claim": "15 complex areas, each with a Complex Area Superintendent; directory lists each CAS office phone.",
+      "url": "https://hawaiipublicschools.org/contact/complex-area-directory/"
+    },
+    {
+      "claim": "Board members are appointed by the Governor with the advice and consent of the Senate; member emails listed; seats at large and by county, Hawaiʻi County seat vacant.",
+      "url": "https://boe.hawaii.gov/members/"
+    },
+    {
+      "claim": "The Board formulates statewide educational policy and appoints the executive officers of the public school system.",
+      "url": "https://boe.hawaii.gov/"
+    },
+    {
+      "claim": "Board office: BOE.Hawaii@boe.hawaii.gov, (808) 586-3334.",
+      "url": "https://boe.hawaii.gov/connect/"
+    },
+    {
+      "claim": "Board testimony must be about an item on the agenda (Sunshine Law); written and oral testimony forms.",
+      "url": "https://boe.hawaii.gov/submit-testimony/"
+    },
+    {
+      "claim": "Office of the Governor phone (808) 586-0034.",
+      "url": "https://governor.hawaii.gov/contact-us/general-contact-information/"
+    },
+    {
+      "claim": "Find Your Legislator on capitol.hawaii.gov by street address; Public Access Room (808) 587-0478.",
+      "url": "https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2026/01/2026-How-to-Find-Your-Legislators-A.pdf"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "HRS §368-1.5 bars disability discrimination by state agencies or programs receiving state (including federal and state) financial assistance; amended 2021.",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0368/HRS_0368-0001_0005.htm"
+    },
+    {
+      "claim": "HCRC enforces access to state and state-funded services (HRS 368-1.5); phone (808) 586-8636.",
+      "url": "https://labor.hawaii.gov/hcrc/"
+    },
+    {
+      "claim": "Act 56 (2026), effective May 28, 2026, extends the deadline to file HCRC complaints to one year.",
+      "url": "https://labor.hawaii.gov/hcrc/act-56-extension-of-statute-of-limitation-to-file-complaints/"
+    },
+    {
+      "claim": "Special education state written complaint to specialedcomplaints@k12.hi.us; Monitoring and Compliance Branch 808-307-3600.",
+      "url": "https://hawaiipublicschools.org/school-services/parent-rights/dispute-resolutions-and-mediations/"
+    },
+    {
+      "claim": "Violation must have occurred within one year of receipt; written decision within 60 days.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/WrittenComplaintCoverLetter.pdf"
+    },
+    {
+      "claim": "Ombudsman investigates administrative actions of state and county agencies; try the agency first.",
+      "url": "https://www.ombudsman.hawaii.gov/about-us/"
+    },
+    {
+      "claim": "Ombudsman phone 808-587-0770, complaints@ombudsman.hawaii.gov.",
+      "url": "https://www.ombudsman.hawaii.gov/contact-us/"
+    },
+    {
+      "claim": "Ombudsman advises first trying to resolve the complaint with the agency.",
+      "url": "https://www.ombudsman.hawaii.gov/got-a-complaint/"
+    },
+    {
+      "claim": "GE request submitted to the current school; next-year applications Jan. 1 to March 1, other times for unforeseen circumstances; denial appeal to the receiving school's CAS within 10 school days, decision within 10 school days; charter schools apply directly.",
+      "url": "https://hawaiipublicschools.org/enrolling-in-school/geographic-exceptions/"
+    },
+    {
+      "claim": "GE form reasons: physical residence, sibling, child of staff, program of study, Other (describe); CAS decision on review is final.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/GERequestForm.pdf"
+    },
+    {
+      "claim": "§8-13-4 and 8-13-7: receiving school principal approves based on ability to accommodate; priority reasons listed; others considered after priority requests; §8-13-8 appeal decision final.",
+      "url": "https://boe.hawaii.gov/wp-content/uploads/2024/07/13-Geographical-Exceptions.pdf"
+    },
+    {
+      "claim": "Request for Review of Denial for GE form.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/GE_ReviewofDenial.pdf"
+    },
+    {
+      "claim": "Hawaii (state series) H23 bullied on school property: 2011 20.3, 2013 18.7, 2015 18.6, 2017 18.4, 2019 17.0, 2021 10.5, 2023 15.5, 2025 12.8; U.S., NYC, Los Angeles, Houston values from the same file.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Governor's contact page has an email form.",
+      "url": "https://governor.hawaii.gov/contact-us/contact-the-governor/"
+    },
+    {
+      "claim": "CRCB page lists the Interim Grievance Procedures for Sexual Harassment as HIDOE's current Title IX procedure.",
+      "url": "https://hawaiipublicschools.org/useful-links/policies/nondiscrimination-policy/"
+    },
+    {
+      "claim": "Chapter 89 sections list (8-89-1 to 8-89-11) has no appeal section; §8-89-6(f): CRCB assigns the investigator.",
+      "url": "https://hawaiipublicschools.org/wp-content/uploads/Chapter89.pdf"
+    },
+    {
+      "claim": "HCRC enforces access to state and state-funded services (H.R.S. section 368-1.5).",
+      "url": "https://labor.hawaii.gov/hcrc/"
+    },
+    {
+      "claim": "HRS §368-11(a): HCRC has jurisdiction over discriminatory practices made unlawful by chapter 368 (which includes §368-1.5), except claims within the scope of IDEA. (Compiled text still shows 180 days in (c); Act 56 (2026) extended it to one year.)",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0368/HRS_0368-0011.htm"
+    },
+    {
+      "claim": "Ombudsman annual reports include case summaries under Department of Education, so HIDOE is within its jurisdiction.",
+      "url": "https://www.ombudsman.hawaii.gov/annual-reports/report-no-34-fiscal-year-2002-2003/"
+    },
+    {
+      "claim": "capitol.hawaii.gov home page links FIND YOUR LEGISLATOR (/fyl/).",
+      "url": "https://capitol.hawaii.gov/"
+    },
+    {
+      "claim": "GE page: conversion charter schools use the GE process; public charter schools take applications directly.",
+      "url": "https://hawaiipublicschools.org/enrolling-in-school/geographic-exceptions/"
+    }
+  ]
+}

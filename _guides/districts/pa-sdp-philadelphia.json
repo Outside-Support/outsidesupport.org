@@ -1,0 +1,574 @@
+{
+  "key": "sdp",
+  "state_code": "pa",
+  "state_name": "Pennsylvania",
+  "slug": "sdp-philadelphia",
+  "index_label": "School District of Philadelphia",
+  "district_name": "The School District of Philadelphia",
+  "alternate_names": [
+    "SDP",
+    "Philadelphia public schools",
+    "Philly schools"
+  ],
+  "locality": "Philadelphia",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Philadelphia Schools",
+  "meta_description": "The School District of Philadelphia bullying report form, the 7-school-day deadline the school must meet under Policy 249, and eight steps to escalate if the school doesn't act.",
+  "og_description": "The Philadelphia schools bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Philadelphia parents.",
+  "search_summary": "A sample parent guide to reporting bullying in the School District of Philadelphia. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The School District of Philadelphia bullying form, the deadlines the school must meet, and eight escalation steps.",
+  "breadcrumb_name": "School District of Philadelphia (SDP)",
+  "crumb": "Philadelphia",
+  "eyebrow": "The School District of Philadelphia · Pennsylvania",
+  "h1": "How to report bullying in Philadelphia schools",
+  "quick": {
+    "heading": "Philadelphia schools take bullying reports through an online form",
+    "body": "Anyone can report, at any time, and you can do it anonymously. The investigation has to be finished within 7 school days, and you get the outcome in a written determination letter.",
+    "buttons": [
+      {
+        "label": "Report online",
+        "href": "https://sdp.guardianconduct.com/incident-reporting?incident_type=Report%20Student%20Bullying%2C%20Harassment%2FDiscrimination%2C%20Retaliation"
+      },
+      {
+        "label": "District bullying page",
+        "href": "https://www.philasd.org/studentrights/bhd/"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "By phone: the Bullying Hotline, 215-400-SAFE (7233). By email: antiharassment@philasd.org."
+  },
+  "steps_heading": "The Philadelphia schools escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · bullying designee",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the school's bullying designee (the staff member who takes and investigates reports) and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Online form → Director, Compliance Monitoring",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://sdp.guardianconduct.com/incident-reporting?incident_type=Report%20Student%20Bullying%2C%20Harassment%2FDiscrimination%2C%20Retaliation\" rel=\"noopener\">online Bullying, Harassment/Discrimination Reporting form</a>, call the Bullying Hotline at 215-400-SAFE (7233), or email antiharassment@philasd.org.",
+            "Every report goes to the district's Director, Compliance Monitoring, who assigns it to the school's bullying designee or to a central office investigator.",
+            "If the principal is the problem, report straight to antiharassment@philasd.org."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · bullying designee · Administrative Procedure A",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you about the complaint and take interim steps to stop the behavior",
+                "Before the investigation ends (no day count set)"
+              ],
+              [
+                "Finish the investigation",
+                "7 school days after the report"
+              ],
+              [
+                "Finish an extended investigation",
+                "A set extension, normally no more than 14 school days, only if the Director, Compliance Monitoring approves it and you are told"
+              ],
+              [
+                "Send you the findings in a written determination letter, with your appeal rights",
+                "When the investigation ends"
+              ],
+              [
+                "Convene your child's IEP or 504 team",
+                "When a complaint is founded and either student has a plan"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "If the complaint is founded, you must be told the specific steps the school will take and invited to help write a safety plan when appropriate, which goes into the district's student records system. Your child can't be required to meet face-to-face with the other student."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Policy 249) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under Board Policy 249. Please confirm by email:\n\n1. Who is investigating, and the report number.\n2. What is in place now to keep [NAME] safe while the investigation is pending.\n3. The date I will receive the written determination letter. Administrative Procedure A requires the investigation to be completed within 7 school days of the report, unless the Director, Compliance Monitoring approves an extension and tells me.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]\n\ncc: antiharassment@philasd.org"
+          }
+        }
+      ],
+      "move_on": "7 school days pass with no determination letter, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Compliance Monitoring · Family and Community Engagement · Learning network",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Central office bullying support.</strong> Procedure A tells parents to call 215-400-SAFE (7233) if the school didn't investigate, you got no outcome, or the bullying continued. Or email bullying@philasd.org and antiharassment@philasd.org.",
+            "<strong>Family Engagement Liaison</strong> for your school. <a href=\"https://www.philasd.org/face/gethelp/\" rel=\"noopener\">Find yours</a> (school days, 8am to 3:45pm), use the <a href=\"https://www.k12insight.com/Lets-Talk/Dialogue.aspx?k=PT7Y59D8K4GLT@WY3F6G4LT@DY7ZXB5LT\" rel=\"noopener\">online concern form</a>, or visit the Welcome Center, 440 N. Broad St., Suite 131. District main line: 215-400-4000.",
+            "<strong>Learning network leader</strong> for your school. <a href=\"https://www.philasd.org/leadership/\" rel=\"noopener\">Find your network and its contact link</a>. Under Policy 906 the district aims to resolve concerns within 15 school days."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you disagree with the finding."
+    },
+    {
+      "title": "Appeal the finding",
+      "toc": "Formal complaint and appeals",
+      "who": "Office of Student Rights and Responsibilities",
+      "blocks": [
+        {
+          "p": "The district has one appeal level for bullying and harassment findings. Its decision is final inside the district."
+        },
+        {
+          "table": {
+            "head": [
+              "Your deadline",
+              "How",
+              "Their timeline"
+            ],
+            "rows": [
+              [
+                "15 calendar days. Count from the date on the determination letter to be safe",
+                "Email the <a href=\"https://drive.google.com/file/d/18fTNH1sogOKY935L1XPzcWzz030IBijF/view\" rel=\"noopener\">appeal form</a> with the determination letter and all your evidence to appealsoffice@philasd.org, or bring it to 440 N. Broad St. Questions: 215-400-4830",
+                "A decision within 21 school days of receiving all documents. No hearing."
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Sexual harassment that meets the Title IX definition follows a separate grievance and appeal process run by the Title IX Coordinator (antiharassment@philasd.org)."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Mayor · City Council · State legislators",
+      "blocks": [
+        {
+          "p": "Philadelphia has no elected school board. The <strong>Mayor</strong> appoints all nine Board of Education members, City Council confirms them, and their terms run with the Mayor's."
+        },
+        {
+          "ul": [
+            "<strong>Mayor's office:</strong> 215-686-2181 or the <a href=\"https://www.phila.gov/departments/mayor/mayors-correspondence-form/\" rel=\"noopener\">online contact form</a>.",
+            "<strong>City Council.</strong> You have one district member and seven at-large members. <a href=\"https://phlcouncil.com/council-members/\" rel=\"noopener\">See all members</a>. The Council's <a href=\"https://phlcouncil.com/standing-committees/\" rel=\"noopener\">Education Committee</a> covers the public schools.",
+            "<strong>Board of Education.</strong> <a href=\"https://www.philasd.org/schoolboard/meetings/\" rel=\"noopener\">Register to speak</a> at an action meeting (the form and the line, 215-400-5959, open at 4pm the Monday before) or send written testimony. Board office: 215-400-4010.",
+            "<strong>State legislators.</strong> <a href=\"https://www.palegis.us/find-my-legislator\" rel=\"noopener\">Find your state senator and representative</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Office of Safe Schools Advocate</strong>, a state office only for Philadelphia schools. It advises families of students who were hurt, harassed or bullied, and can speak for them at hearings. 215-656-5381 or 1-877-730-6315, RA-OSSAPhiladelphia@pa.gov. <a href=\"https://www.pa.gov/services/pccd/submit-a-report-school-district-of-philadelphia-ossa\" rel=\"noopener\">OSSA page</a>.",
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or within 60 days after the district appeal ends. Or file with the <a href=\"https://www.pa.gov/services/phrc/file-an-education-discrimination-complaint-\" rel=\"noopener\">Pennsylvania Human Relations Commission</a> within 180 days (717-787-4410, phrc@pa.gov).",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/special-education/state-complaints-and-dispute-resolution\" rel=\"noopener\">state special education complaint</a> within one year of the violation (ra-pdespecialed@pa.gov). Free advice: ConsultLine, 1-800-879-2301.",
+            "<strong>A staff member is involved.</strong> File an <a href=\"https://www.pa.gov/agencies/education/programs-and-services/educators/educator-misconduct\" rel=\"noopener\">educator misconduct complaint</a> with the Pennsylvania Department of Education.",
+            "<strong>Threats or assault.</strong> Call 911. Anonymous tips: Safe2Say Something, 1-844-723-2729."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Violent crime transfer · School Selection",
+      "blocks": [
+        {
+          "p": "The district publishes no bullying transfer. Two routes exist."
+        },
+        {
+          "ul": [
+            "<strong>Victim of a violent crime at school.</strong> If it was reported to police, state rules give your child the right to transfer to a safe public school in the district. Apply within 30 calendar days of reporting it to the school. The district must transfer your child within 10 calendar days of the application.",
+            "<strong>School Selection.</strong> Apply to up to five district schools for the next school year. The application normally opens in October and closes in late November or December. Offers come in March and waitlist offers in April. Check the School Selection page for this year's dates.",
+            "For anything else, ask the Office of Student Enrollment and Placement (osep@philasd.org). Policy 206 allows exceptions for extenuating circumstances."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.philasd.org/studentplacement/school-selection/\" rel=\"noopener\">School Selection page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in Philadelphia schools getting better or worse?",
+    "verdict": "Worse lately. After a decade at about 12% to 14%, the share rose to 15.6% in 2025, the highest of any year since 2011, though still below the U.S. About 1 in 6 Philadelphia high schoolers say they were bullied at school in the past year.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↑ to 15.6%",
+        "detail": "of high schoolers say they were bullied at school, up from 13.8%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↑ 2.4 points",
+        "detail": "13.2% in 2023, 15.6% in 2025"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally, 18.2% in Pennsylvania, 16.9% in New York City"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Philadelphia and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Philadelphia has no 2021 result, so 2021 is left out.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Philadelphia stayed between 11.7% and 13.9% from 2011 to 2023, then rose to 15.6% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Los Angeles 16.0% and Boston 10.1%.",
+      "series": [
+        {
+          "k": "Philadelphia",
+          "me": 1,
+          "v": [
+            13.8,
+            13.3,
+            13.9,
+            11.7,
+            13.8,
+            13.2,
+            15.6
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "Boston",
+          "v": [
+            13.9,
+            12.8,
+            11.8,
+            10.6,
+            11.2,
+            9.7,
+            10.1
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/02/Policy-249.pdf\" rel=\"noopener\"><strong>Board Policy 249</strong></a> and <a href=\"https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf\" rel=\"noopener\"><strong>Administrative Procedure A</strong></a>: the district's bullying rules and the deadlines in step 3. <a href=\"https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/03/Policy_248_Harassment-and-Discrimination-Students.pdf\" rel=\"noopener\"><strong>Policy 248</strong></a> covers harassment and discrimination, with the same procedure.",
+    "<a href=\"https://drive.google.com/file/d/18fTNH1sogOKY935L1XPzcWzz030IBijF/view\" rel=\"noopener\"><strong>Appeals Process</strong></a> (Office of Student Rights and Responsibilities): the 15-day appeal in step 5.",
+    "<a href=\"https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/07/906_Addressing-Constituent-Concerns_Procedures_May.pdf\" rel=\"noopener\"><strong>Policy 906 procedures</strong></a>: the district's concern process and its 15-school-day target, in step 4.",
+    "<a href=\"https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter403/s403.6.html\" rel=\"noopener\"><strong>22 Pa. Code § 403.6</strong></a>: the transfer right for victims of a violent crime at school, in step 8.",
+    "<a href=\"https://www.pa.gov/services/phrc/file-an-education-discrimination-complaint-\" rel=\"noopener\"><strong>Pennsylvania Human Relations Act</strong></a>: bans discrimination in K-12 schools, including bullying based on race, sex, religion, national origin, ancestry or disability.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions Philadelphia parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in Philadelphia schools anonymously?",
+      "a": "Yes. The district accepts anonymous complaints, and Safe2Say Something (1-844-723-2729) takes anonymous tips. Give your name if you want the determination letter, since your 15-day appeal window runs from that decision."
+    },
+    {
+      "q": "My child goes to a charter school. Does this process apply?",
+      "a": "No. Don't use the district form. Complaints about a charter school go to that school's board of directors. You can also contact the district's Charter Schools Office at 215-400-4090 or charters@philasd.org."
+    },
+    {
+      "q": "Does the district handle bullying that happens online or off campus?",
+      "a": "Yes. The district's definition covers off-campus and social media conduct that has a continuing effect at school. Report it on the same form, with screenshots."
+    },
+    {
+      "q": "How many bullying complaints does the district find true?",
+      "a": "The district posts its numbers. In 2025–26 it logged 1,039 complaints. 273 bullying allegations were founded and 676 unfounded. A finding of \"unfounded\" can still be appealed, and the school must still address safety concerns."
+    }
+  ],
+  "sources": "School District of Philadelphia <a href=\"https://www.philasd.org/studentrights/bhd/\" rel=\"noopener\">Bullying, Harassment and Discrimination</a>, <a href=\"https://www.philasd.org/studentrights/\" rel=\"noopener\">Office of Student Rights and Responsibilities</a> and <a href=\"https://www.philasd.org/face/\" rel=\"noopener\">Family and Community Engagement</a> pages, <a href=\"https://www.philasd.org/schoolboard/policies/\" rel=\"noopener\">Board policies</a> 206, 248, 249 and 906 with Administrative Procedure A, the Appeals Process, and the <a href=\"https://www.philasd.org/studentplacement/school-selection/\" rel=\"noopener\">School Selection</a> page. Pennsylvania Commission on Crime and Delinquency <a href=\"https://www.pa.gov/services/pccd/submit-a-report-school-district-of-philadelphia-ossa\" rel=\"noopener\">Office of Safe Schools Advocate</a>. Pennsylvania Human Relations Commission. Pennsylvania Department of Education Bureau of Special Education. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Two online reporting systems are linked: the district bullying page (last modified September 30, 2026) uses the Guardian form, while the Student Rights page, Procedure A's footnote and the state OSSA page still point to the older HIBster form, which is still live. The page uses Guardian. The Guardian form loads by script, so its fields were not read.",
+    "Investigation deadline: Procedure A and the district FAQ say 7 school days; one paragraph on the same bullying page says 7 days. The page uses 7 school days.",
+    "Appeal deadline: Procedure A says 15 calendar days from notification of the decision, the appeals sheet says 15 days from receipt, and the appeal form says 15 calendar days from the decision date. The page tells parents to count from the date on the determination letter.",
+    "The appeals file is named 26-27 but its pages are dated 7/2024.",
+    "News reports (May 2026) say City Council is exploring an elected or hybrid school board; the district's Board page still says all nine members are appointed by the Mayor. Not on the page."
+  ],
+  "facts": [
+    {
+      "claim": "Online Bullying, Harassment/Discrimination Reporting form (Guardian) is the district's 'Report Now' link",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Bullying Hotline 215-400-SAFE (7233)",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Report by email to antiharassment@philasd.org",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Complaints may be made at any time and may be submitted anonymously",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Safe2Say Something 1-844-723-2729, run by the PA Office of Attorney General",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Charter school complaints go to the charter's board; Charter Schools Office 215-400-4090, charters@philasd.org",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Bullying definition covers off-campus and online/social media conduct with a continuing effect on campus",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Bullying designee is the school staff person who receives reports, investigates and determines if substantiated",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "2025-26: 1,039 complaints; bullying founded 273, unfounded 676",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "Outcomes shared with parents in writing via a determination letter; appeals to appealsoffice@philasd.org or in person at OSRR, 440 North Broad Street",
+      "url": "https://www.philasd.org/studentrights/bhd/"
+    },
+    {
+      "claim": "All reports reviewed by the Director, Compliance Monitoring, who assigns the school bullying designee or a central office investigator",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "If the principal is the subject, report directly to the Director, Compliance Monitoring",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Principal must notify parents of complainant and respondent of the complaint and take interim action before the investigation is complete",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Investigation completed within 7 school days of the report; extensions approved by Director, Compliance Monitoring, not exceeding 14 school days unless approved, and communicated to complainant",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Complainant shall not be required to meet face-to-face with the respondent",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "If founded and either student has an IEP or 504 plan, the team must be notified and convene",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Founded complaints: parents told specific steps, invited to develop a safety plan documented in Infinite Campus; parents notified of appeal process",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Appeal form must be received by OSRR within 15 calendar days of notification; decided by an impartial decision-maker; appeal form says within 15 calendar days from the decision date",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Central office support: call FACE at 215-400-SAFE if no investigation, no outcome, or conduct continues; or email bullying@philasd.org or antiharassment@philasd.org",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Title IX sexual harassment handled under Administrative Procedure B",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Policy 249 Bullying/Cyberbullying, revised January 30, 2025",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/02/Policy-249.pdf"
+    },
+    {
+      "claim": "Appeal decision within 21 school days after documents received, no hearing, appeal decision is final; questions 215-400-4830",
+      "url": "https://drive.google.com/file/d/18fTNH1sogOKY935L1XPzcWzz030IBijF/view"
+    },
+    {
+      "claim": "Appeals Process: email appeal form to appealsoffice@philasd.org with all documentation",
+      "url": "https://drive.google.com/file/d/18fTNH1sogOKY935L1XPzcWzz030IBijF/view"
+    },
+    {
+      "claim": "OSRR main line 215-400-4830; appeals to appealsoffice@philasd.org",
+      "url": "https://www.philasd.org/studentrights/"
+    },
+    {
+      "claim": "Family Engagement Liaisons available school days 8:00 AM to 3:45 PM; directory by school",
+      "url": "https://www.philasd.org/face/gethelp/"
+    },
+    {
+      "claim": "Welcome Center at 440 North Broad Street, Suite 131, helps with filing a bullying report; call center 215-400-4000; online Concern Contact Form",
+      "url": "https://www.philasd.org/face/"
+    },
+    {
+      "claim": "District attempts to resolve concerns within 15 school days; assistant superintendents work with FACE to resolve school-level concerns",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/07/906_Addressing-Constituent-Concerns_Procedures_May.pdf"
+    },
+    {
+      "claim": "Learning network leaders listed by network, each with a contact link and list of schools",
+      "url": "https://www.philasd.org/leadership/"
+    },
+    {
+      "claim": "Board of Education: nine members appointed by the Mayor and confirmed by City Council; four-year terms co-terminous with the Mayor's",
+      "url": "https://www.philasd.org/schoolboard/aboutus/"
+    },
+    {
+      "claim": "Board speaker registration by form or 215-400-5959, opens 4 p.m. the Monday before each action meeting; written testimony accepted",
+      "url": "https://www.philasd.org/schoolboard/meetings/"
+    },
+    {
+      "claim": "Board of Education office 215-400-4010",
+      "url": "https://www.philasd.org/schoolboard/contact/"
+    },
+    {
+      "claim": "Mayor's office phone (215) 686-2181 and correspondence form",
+      "url": "https://www.phila.gov/departments/mayor/"
+    },
+    {
+      "claim": "City Council has 10 district members and 7 at-large members",
+      "url": "https://phlcouncil.com/council-members/"
+    },
+    {
+      "claim": "Council Education Committee covers all matters relating to education in the public schools of Philadelphia",
+      "url": "https://phlcouncil.com/standing-committees/"
+    },
+    {
+      "claim": "Find My Legislator lookup by address",
+      "url": "https://www.palegis.us/find-my-legislator"
+    },
+    {
+      "claim": "OSSA helps students hurt, harassed or bullied in School District of Philadelphia; 215-656-5381, 1-877-730-6315, RA-OSSAPhiladelphia@pa.gov; appears at hearings and speaks on behalf of victims",
+      "url": "https://www.pa.gov/services/pccd/submit-a-report-school-district-of-philadelphia-ossa"
+    },
+    {
+      "claim": "OCR complaint within 180 days of the last act, or within 60 days after completion of an institutional grievance process",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "PHRC education complaints, including bullying, generally within 180 days; phrc@pa.gov; 717-787-4410",
+      "url": "https://www.pa.gov/services/phrc/file-an-education-discrimination-complaint-"
+    },
+    {
+      "claim": "Special education state complaint to BSE, ra-pdespecialed@pa.gov; ConsultLine 1-800-879-2301",
+      "url": "https://www.pa.gov/agencies/education/programs-and-services/instruction/elementary-and-secondary-education/special-education/state-complaints-and-dispute-resolution"
+    },
+    {
+      "claim": "Special education complaint must allege a violation not more than one year before it is received",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/special-education/compliance/english%20complaint%20packet%20and%20form.pdf"
+    },
+    {
+      "claim": "ConsultLine is for parents and advocacy organizations",
+      "url": "https://www.pa.gov/services/education/call-the-special-education-in-pa-consultline"
+    },
+    {
+      "claim": "PDE receives and investigates educator misconduct complaints",
+      "url": "https://www.pa.gov/agencies/education/programs-and-services/educators/educator-misconduct"
+    },
+    {
+      "claim": "Safe2Say 24/7 hotline 1-844-723-2729",
+      "url": "https://www.philasd.org/schoolsafety/"
+    },
+    {
+      "claim": "Victim of a violent criminal offense at school, reported to law enforcement, may apply to transfer within 30 calendar days; LEA must transfer within 10 calendar days of the application",
+      "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter403/s403.6.html"
+    },
+    {
+      "claim": "School Selection: up to five schools; 2027-28 application opened in October and closes December 16, 2026 (moved from November 24); offers in March, waitlist offers in April",
+      "url": "https://www.philasd.org/studentplacement/school-selection/"
+    },
+    {
+      "claim": "Office of Student Enrollment and Placement contact osep@philasd.org",
+      "url": "https://www.philasd.org/studentplacement/"
+    },
+    {
+      "claim": "Policy 206 allows assignment exceptions for extenuating circumstances approved through OSEP",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2021/08/Policy_206_Assignment-within-the-District-6.24.21.pdf"
+    },
+    {
+      "claim": "YRBS H23 Philadelphia (PH), U.S. (XX), NYC, Los Angeles and Boston values",
+      "url": "https://yrbs-explorer.services.cdc.gov/api/locations"
+    },
+    {
+      "claim": "Founded complaints: safety plan developed when appropriate",
+      "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2025/08/Procedure-A_103-248-249_Bullying-Harassment-and-Discrimination-Students-4.pdf"
+    },
+    {
+      "claim": "Concern Contact Form (k12insight Let's Talk) linked from FACE page",
+      "url": "https://www.philasd.org/face/"
+    },
+    {
+      "claim": "PHRA protects K-12 students from discrimination based on race, color, sex, religious creed, national origin, ancestry, disability; bullying can be education discrimination",
+      "url": "https://www.pa.gov/services/phrc/file-an-education-discrimination-complaint-"
+    }
+  ]
+}

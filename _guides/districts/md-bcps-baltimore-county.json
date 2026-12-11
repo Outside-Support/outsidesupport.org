@@ -1,0 +1,614 @@
+{
+  "key": "bcps-baltimore-county",
+  "state_code": "md",
+  "state_name": "Maryland",
+  "slug": "bcps-baltimore-county",
+  "index_label": "BCPS (Baltimore County Public Schools)",
+  "district_name": "Baltimore County Public Schools",
+  "alternate_names": [
+    "BCPS",
+    "Baltimore County Schools",
+    "Board of Education of Baltimore County"
+  ],
+  "locality": "Towson",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Baltimore County Public Schools (BCPS)",
+  "meta_description": "The BCPS bullying form (the BHI Reporting Form), the deadlines the school must meet under Rule 5580, and eight steps to escalate if Baltimore County Public Schools doesn't act, up to the Board of Education and the state.",
+  "og_description": "The BCPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Baltimore County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Baltimore County Public Schools, Maryland. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The BCPS bullying form, the deadlines the school must meet under Rule 5580, and eight escalation steps, from the principal to the Board of Education.",
+  "breadcrumb_name": "BCPS (Baltimore County Public Schools)",
+  "crumb": "BCPS",
+  "eyebrow": "Baltimore County Public Schools · Maryland",
+  "h1": "How to report bullying in Baltimore County Public Schools",
+  "quick": {
+    "heading": "The BCPS bullying form is the BHI Reporting Form",
+    "body": "Anyone can file it: a student, a parent, a close adult relative, a bystander. Once it's filed, the school has to start investigating within 2 business days and tell the target's parent within 3.",
+    "buttons": [
+      {
+        "label": "File the form online",
+        "href": "https://forms.office.com/r/KabALBAZz3"
+      },
+      {
+        "label": "PDF version",
+        "href": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/Bullying%20Reporting%20Form%20MSDE%202024-2025.pdf"
+      }
+    ],
+    "escalate_label": "Already filed? Escalate",
+    "note": "You can also file in the Focus parent portal. A Spanish online form is on the <a href=\"https://www.bcps.org/parents/bullying_information\" rel=\"noopener\">BCPS bullying page</a>."
+  },
+  "steps_heading": "The BCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or administrator and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the form",
+      "toc": "File the form",
+      "who": "BHI Reporting Form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://forms.office.com/r/KabALBAZz3\" rel=\"noopener\">online BHI form</a>, or submit it in the Focus parent portal. You can also email the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/Bullying%20Reporting%20Fillable%20Form%20MSDE%202024-2025.pdf\" rel=\"noopener\">fillable PDF</a> to a school administrator.",
+            "The school must enter every form into the student information system within 5 school days, whatever the investigation finds.",
+            "File a new form for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal or assistant principal · Rule 5580",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you, if your child is the target",
+                "3 business days after the report"
+              ],
+              [
+                "Start investigating",
+                "2 business days after the form"
+              ],
+              [
+                "Enter the report in the student information system",
+                "5 school days"
+              ],
+              [
+                "Complete the investigation form",
+                "14 business days after the form"
+              ],
+              [
+                "Tell you the resolution in writing",
+                "No set deadline"
+              ],
+              [
+                "Meet with your child to check the bullying stopped",
+                "Within 2 weeks of the investigation, then 4 weeks later"
+              ]
+            ]
+          }
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (BHI form, Rule 5580) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], on the BCPS Bullying, Harassment or Intimidation Reporting Form. Under Superintendent's Rule 5580, please confirm by email:\n\n1. The date the investigation began and who is conducting it. The rule requires it to start within 2 business days of the report.\n2. What is in place now to keep [NAME] safe.\n3. The date I will get the written resolution. The rule requires the investigation form to be completed within 14 business days.\n4. Who will hold the follow-up conferences with [NAME] at 2 weeks and 4 weeks.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 BUSINESS DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "14 business days pass with no written resolution, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "BCPS central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your principal's executive director.</strong> The <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/System/DOS%20-%20Zone%20Chart.pdf\" rel=\"noopener\">zone chart</a> lists the executive director over each school, with phone numbers. Chief of Schools office: 443-809-3172.",
+            "<strong>Department of School Safety</strong>, named in Rule 5580 as the contact for parents' questions about investigations: 443-809-4360.",
+            "<strong>Title IX Coordinator</strong>, for bullying of a sexual nature: 443-809-7619, titlenine@bcps.org."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "Get a written decision, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Superintendent · county Board · State Board",
+      "blocks": [
+        {
+          "p": "No BCPS page sets out an appeal of a bullying finding. Under Policy 8340, the county Board hears appeals only from a decision of the Superintendent or a designee. One way to get one is to ask the Chief of Schools office in writing for a decision on your complaint. That is a suggestion based on Policy 8340, not a published BCPS procedure."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Superintendent or designee</strong>",
+                "Written request. Suggested: the Chief of Schools office, 443-809-3172",
+                "None",
+                "None set. A written decision is mailed within 3 business days after it is completed"
+              ],
+              [
+                "<strong>Board of Education of Baltimore County</strong>",
+                "Written appeal under <a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/dea6434f-35df-43a4-9976-9339c4b8a8b2\" rel=\"noopener\">Policy 8340</a>, delivered or sent by tracked mail to 6901 N. Charles St., Towson, MD 21204",
+                "30 calendar days",
+                "None set. A hearing examiner recommends within 30 days of the transcript"
+              ],
+              [
+                "<strong>Maryland State Board of Education</strong>",
+                "stateboardappeals.msde@maryland.gov, <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">filing rules</a>",
+                "30 calendar days",
+                "None set. The county Board answers in 20 days"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "The county Board overturns the Superintendent only if you prove the decision was arbitrary, unreasonable or illegal. You don't need a lawyer."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Board of Education of Baltimore County</strong> sets the bullying policy and hires the Superintendent. Seven members are elected, one from each district. Four are appointed by the Governor, and there is one student member."
+        },
+        {
+          "ul": [
+            "See <a href=\"https://www.bcps.org/board_of_education/board_members\" rel=\"noopener\">members and their districts</a>. Email the Board at boe@bcps.org or call the Board office at 443-809-4177.",
+            "<a href=\"https://forms.cloud.microsoft/r/ULGRQUuG0M\" rel=\"noopener\">Register to speak</a> at a Board meeting. The form opens a week before and closes at 3 p.m. the day before. You get 3 minutes."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://mgaleg.maryland.gov/mgawebsite/Members/District\" rel=\"noopener\">state delegates and senator</a> wrote Maryland's bullying law and oversee the state education department."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days.",
+            "<strong>Discrimination by the school.</strong> Complain to the State Superintendent within 60 days under the <a href=\"https://msde.maryland.gov/nondiscrimination-education-procedure\" rel=\"noopener\">state procedure</a>. It covers race, religion, sex, sexual orientation, gender identity, disability and other traits.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern\" rel=\"noopener\">state special education complaint</a> within 1 year.",
+            "<strong>Threats, assault or online harassment.</strong> Baltimore County Police non-emergency: 410-887-2222. Electronic harassment of a minor is a crime under Grace's Law. For a peace order against another student, the act must be within 30 days of the complaint to juvenile intake.",
+            "<strong>Anonymous tip.</strong> Maryland Center for School Safety tip line: 1-833-632-7233, call or text, 24 hours."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · A last resort for most families",
+      "blocks": [
+        {
+          "p": "Apply for a Special Permission Transfer for physical or behavioral health (Rule 5140, Form B). Email it to SPT@BCPS.ORG."
+        },
+        {
+          "ul": [
+            "Bullying isn't a listed reason. Attach detailed documentation from a doctor, psychologist, social worker or counselor showing the home school can't meet your child's needs.",
+            "The district picks the new school. Overcrowding doesn't block approval, but you provide transportation.",
+            "BCPS aims to decide within 15 business days.",
+            "If denied, appeal to the Chief of Schools at PPSAPPEALS@BCPS.ORG within 10 business days, then to the Superintendent within 10 business days, then to the Board within 30 days."
+          ]
+        },
+        {
+          "p": "<a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab\" rel=\"noopener\">BCPS Rule 5140 and forms ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in BCPS getting better or worse?",
+    "verdict": "Better than in 2013. Up a little since the 2021-22 low, though the state rates the latest rise as not significant. About 1 in 7 Baltimore County high schoolers say they were bullied at school in the past year, fewer than statewide.",
+    "tiles": [
+      {
+        "label": "Last two years",
+        "value": "↑ to 13.7%",
+        "detail": "of high schoolers say they were bullied at school, up from 12.5%, a change the state rates as not significant. The 10.7% in 2021-22 was a pandemic-year low"
+      },
+      {
+        "label": "Last ten years",
+        "value": "↓ by over a quarter",
+        "detail": "from 19.2% in 2013"
+      },
+      {
+        "label": "Compared with Maryland",
+        "value": "Lower",
+        "detail": "13.7% in Baltimore County, 15.9% statewide"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Baltimore County and Maryland, 2013 to 2024–25",
+    "chart_source": "Source: Maryland Youth Risk Behavior Survey, Maryland Department of Health. The 2021–22 survey was given during the pandemic.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2021.5,
+        2022.5,
+        2024.5
+      ],
+      "labels": [
+        "2013",
+        "2014",
+        "2016",
+        "2018",
+        "2021–22",
+        "2022–23",
+        "2024–25"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Baltimore County was 19.2% in 2013 and 19.0% in 2016, fell to 10.7% in 2021-22, then rose to 12.5% in 2022-23 and 13.7% in 2024-25. Maryland fell from 19.6% to 13.7%, then rose to 15.9%.",
+      "series": [
+        {
+          "k": "Baltimore County",
+          "me": 1,
+          "v": [
+            19.2,
+            17.4,
+            19.0,
+            16.1,
+            10.7,
+            12.5,
+            13.7
+          ]
+        },
+        {
+          "k": "Maryland",
+          "v": [
+            19.6,
+            17.7,
+            18.2,
+            16.7,
+            13.7,
+            14.2,
+            15.9
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/69537b1a-eb73-4195-ae55-50d3542429ba\" rel=\"noopener\"><strong>BCPS Policy 5580</strong></a> and <a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e\" rel=\"noopener\"><strong>Superintendent's Rule 5580</strong></a>: the bullying rules and the deadlines in step 3.",
+    "<a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/dea6434f-35df-43a4-9976-9339c4b8a8b2\" rel=\"noopener\"><strong>BCPS Policy 8340</strong></a> and the <a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/6a4a75b2-8810-4bd3-9308-47894504b862\" rel=\"noopener\"><strong>Questions and Answers on Appeals and Hearings</strong></a>: how to appeal to the county Board in step 5.",
+    "<a href=\"https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab\" rel=\"noopener\"><strong>Superintendent's Rule 5140</strong></a>: special permission transfers, in step 8.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf\" rel=\"noopener\"><strong>Md. Education § 7-424.1</strong></a> and <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf\" rel=\"noopener\"><strong>§ 4-205(c)</strong></a>: parent notice within 3 business days, no retaliation, and appeals to the county and State Boards.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/26-704.pdf\" rel=\"noopener\"><strong>Md. Education § 26-704</strong></a>: bans discrimination in Maryland public schools and allows a complaint to the State Superintendent.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf\" rel=\"noopener\"><strong>Grace's Law</strong></a> (Md. Criminal Law § 3-805): electronic harassment of a minor, up to 3 years and a $10,000 fine."
+  ],
+  "faq_heading": "Questions BCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in BCPS anonymously?",
+      "a": "Yes. Every school must set aside a place where students can turn in the form anonymously. The state tip line, 1-833-632-7233, also takes anonymous tips."
+    },
+    {
+      "q": "Will the report go in my child's school record?",
+      "a": "No. Under Rule 5580 the reporting form is confidential and may not be made part of a student's permanent educational record."
+    },
+    {
+      "q": "Does BCPS handle bullying that happens online or off campus?",
+      "a": "Yes, when it is linked to school. Rule 5580 covers buses, the trip to and from school, school events, virtual classes, and off-campus conduct with a link to school. Attach screenshots, and see <a href=\"#step-7\">step 7</a> for police."
+    },
+    {
+      "q": "Will the school tell me how the other student was disciplined?",
+      "a": "No. The school must tell you in writing whether bullying was found and whether corrective action was taken, but federal and state privacy law bar it from telling you the specific discipline."
+    }
+  ],
+  "sources": "BCPS <a href=\"https://www.bcps.org/parents/bullying_information\" rel=\"noopener\">bullying page</a>, Policy 5580, Rule 5580, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI-Flowchart.pdf\" rel=\"noopener\">BHI flowchart</a>, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI%20Pamphlet%202024-2025.pdf\" rel=\"noopener\">2024-25 BHI pamphlet</a>, Policy 8340, the Questions and Answers on Appeals and Hearings, Rule 5140, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/System/DOS%20-%20Zone%20Chart.pdf\" rel=\"noopener\">2026-27 zone chart</a>, the <a href=\"https://www.bcps.org/students/safety\" rel=\"noopener\">school safety page</a>, the <a href=\"https://www.bcps.org/dos/department_of_school_safety/title_i_x/\" rel=\"noopener\">Title IX page</a>, the <a href=\"https://www.bcps.org/board_of_education/board_members\" rel=\"noopener\">Board members</a> and <a href=\"https://www.bcps.org/board_of_education/participation_by_the_public\" rel=\"noopener\">public participation</a> pages, and the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/Students/StudentHandbook/StudentHandbook.pdf\" rel=\"noopener\">2026-27 Student Handbook</a>. Md. Education <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/3-2B-01.pdf\" rel=\"noopener\">§ 3-2B-01</a>. Maryland State Board of Education <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">appeals page</a>. MSDE <a href=\"https://msde.maryland.gov/nondiscrimination-education-procedure\" rel=\"noopener\">Nondiscrimination in Education Procedure</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Investigation start: Rule 5580 (effective 2022) says 2 business days; the BCPS flowchart (July 2022) and the 2024-25 pamphlet say 5. The page uses the rule.",
+    "No BCPS page describes how a parent gets an appealable decision on a bullying complaint. Policy 8340 and § 4-205(c) require a Superintendent or designee decision; asking the Chief of Schools for one is the page's own suggestion and is worded as such.",
+    "No official lookup for Board of Education districts was found. The County Council moved to nine districts in 2026 while the Board still has seven, so the council map is not used.",
+    "Chart labels 2021-22 and 2022-23: the MDH workbook columns say 2021 and 2022; the school-year spans were not confirmed on an MDH page."
+  ],
+  "facts": [
+    {
+      "claim": "BHI reporting options: online BHI form (forms.office.com/r/KabALBAZz3), Spanish online form, electronic submission through Focus, printable and fillable PDF forms; email a completed form to the school administrator.",
+      "url": "https://www.bcps.org/parents/bullying_information"
+    },
+    {
+      "claim": "Same reporting options and form links on the Department of School Safety BHI page; contact 443.809.4554, 6901 N. Charles St., Towson. The fillable or scanned form is emailed to the appropriate school administrator.",
+      "url": "https://www.bcps.org/dos/department_of_school_safety/bullying__harassment__or_intimidation/"
+    },
+    {
+      "claim": "Online form opens as 'Bullying, Harassment, and Intimidation Reporting Form' (loaded in a browser, not filled in or submitted); same form ID as the Spanish link on the BCPS page.",
+      "url": "https://forms.office.com/r/KabALBAZz3"
+    },
+    {
+      "claim": "Printable BHI reporting form (MSDE 2024-2025).",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/Bullying%20Reporting%20Form%20MSDE%202024-2025.pdf"
+    },
+    {
+      "claim": "Fillable BHI reporting form (MSDE 2024-2025).",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/Bullying%20Reporting%20Fillable%20Form%20MSDE%202024-2025.pdf"
+    },
+    {
+      "claim": "Rule 5580 Form A: a student, parent/guardian/caregiver, close adult relative, staff member or bystander may complete the form and return it to the principal.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 VIII.C: forms may be submitted to a school administrator by a student, parent, close adult relative or bystander.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 VIII.D: the school administrator will designate a location where students may anonymously complete and submit a form.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 VIII.E: the administrator must enter each form into the BCPS Student Information System within five school days regardless of outcome.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 IX: parent of the alleged target notified within 3 business days; parent of the alleged offender within 5 business days.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.A: investigation begins promptly but no later than two business days after receipt of a reporting form or notice of a complaint.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.D: investigation form completed no later than 14 business days after receipt of the reporting form.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.E: parents notified in writing of the resolution, including whether corrective action was taken; specific discipline may not be disclosed.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.F: parents may contact the executive director of the Department of School Safety with questions about reporting and investigation procedures.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.G: if the act is a delinquent act, the administrator shall report it to the Baltimore County Police Department.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 X.I: follow-up conferences with the target and offender within two weeks after the investigation, and with the target four weeks after the initial follow-up.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 III.A: applies at school-sponsored activities, on buses and on the way to and from school, during virtual instruction, and off school grounds where a nexus exists.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 XII: the reporting form is confidential and may not be made part of a student's permanent educational record.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 V.B: bullying that meets the Title IX definition of sexual harassment is reported to the Title IX Coordinator.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Rule 5580 revised 05/17/22, effective 08/06/22.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/337ba7bd-4d34-455f-afc5-328f193b2e6e"
+    },
+    {
+      "claim": "Policy 5580 prohibits bullying, cyberbullying, harassment or intimidation and reprisal or retaliation against reporters.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/69537b1a-eb73-4195-ae55-50d3542429ba"
+    },
+    {
+      "claim": "BHI flowchart (July 2022): begin investigation not later than 5 business days after notice; investigation report in Focus within 14 business days; check-ins at 2 and 4 weeks.",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI-Flowchart.pdf"
+    },
+    {
+      "claim": "BHI pamphlet 2024-2025: letter within 3 school days to the target's parent; investigation begins within 5 school days; written outcome letter; Office of School Climate and Culture (443) 809-7656; reports can be made in Focus.",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI%20Pamphlet%202024-2025.pdf"
+    },
+    {
+      "claim": "2026-27 Student Handbook: students report BHI using the reporting form in the Focus student portal; alternate forms on the BHI webpage.",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/Students/StudentHandbook/StudentHandbook.pdf"
+    },
+    {
+      "claim": "SY 2026-27 zone chart lists the executive director over each school; Chief of Schools office, Greenwood Bldg. A, (443) 809-3172.",
+      "url": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/System/DOS%20-%20Zone%20Chart.pdf"
+    },
+    {
+      "claim": "Department of School Safety: 443-809-4360, 9600 Pulaski Park Drive, Suite 118; Maryland Center for School Safety tip line 1-833-632-7233, phone or text, monitored 24/7.",
+      "url": "https://www.bcps.org/students/safety"
+    },
+    {
+      "claim": "Title IX Coordinator, Department of School Safety: 443.809.7619, titlenine@bcps.org (the page shows the address through Cloudflare email protection; decoded).",
+      "url": "https://www.bcps.org/dos/department_of_school_safety/title_i_x/"
+    },
+    {
+      "claim": "Policy 8340: appeals to the Board are from a decision of the Superintendent/designee; written notice of appeal within 30 calendar days; decision mailed within 3 business days after the written decision is completed; filed means delivered to the Board office or sent by tracked mail.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/dea6434f-35df-43a4-9976-9339c4b8a8b2"
+    },
+    {
+      "claim": "Policy 8340 VIII.A: the Board will not substitute its judgment unless the decision is arbitrary, illegal or unreasonable; IX: Board decisions may be appealed to the State Board.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/dea6434f-35df-43a4-9976-9339c4b8a8b2"
+    },
+    {
+      "claim": "Q&A on Appeals: appellant has the burden of proof in 4-205 appeals; you may represent yourself; hearing examiner issues recommendation within 30 calendar days of the transcript; Board address 6901 Charles Street, Towson, MD 21204; 4-205 appeals include special permission transfer disputes.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/6a4a75b2-8810-4bd3-9308-47894504b862"
+    },
+    {
+      "claim": "Md. Education § 4-205(c)(3): a superintendent's decision may be appealed to the county board within 30 days, then to the State Board within 30 days.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf"
+    },
+    {
+      "claim": "State Board appeals: file within 30 calendar days; email stateboardappeals.msde@maryland.gov; local board has 20 days to respond.",
+      "url": "https://msde.maryland.gov/stateboard/pages/appeals.aspx"
+    },
+    {
+      "claim": "Md. Education § 3-2B-01: seven members elected from councilmanic districts, four appointed by the Governor, one student member.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/3-2B-01.pdf"
+    },
+    {
+      "claim": "Md. Education § 4-201: the county board appoints the county superintendent.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-201.pdf"
+    },
+    {
+      "claim": "Board of Education page: Board of Education of Baltimore County office 443-809-4177 (443-809-4554 is directory assistance); boe@bcps.org.",
+      "url": "https://www.bcps.org/board_of_education"
+    },
+    {
+      "claim": "Board members page lists seven district members, four at-large appointed members and a student member.",
+      "url": "https://www.bcps.org/board_of_education/board_members"
+    },
+    {
+      "claim": "Public comment: register online; form opens one week before and closes at 3 p.m. the day before; 3 minutes per speaker; written comments to boe@bcps.org.",
+      "url": "https://www.bcps.org/board_of_education/participation_by_the_public"
+    },
+    {
+      "claim": "Public comment registration form loads (titled for the next Board meeting; not filled in).",
+      "url": "https://forms.cloud.microsoft/r/ULGRQUuG0M"
+    },
+    {
+      "claim": "Maryland General Assembly legislator lookup by district.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination (opened in a browser).",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "MSDE Nondiscrimination in Education Procedure: complaint in writing to the State Superintendent by email, filed within 60 days; county board has 30 days to respond.",
+      "url": "https://msde.maryland.gov/nondiscrimination-education-procedure"
+    },
+    {
+      "claim": "Md. Education § 26-704 bans discrimination by county boards and public schools based on race, ethnicity, color, religion, sex, age, national origin, marital status, sexual orientation, gender identity or disability.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/26-704.pdf"
+    },
+    {
+      "claim": "Md. Education § 26-705: complaint to the State Superintendent; 30-day response; mediation; decision.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/26-705.pdf"
+    },
+    {
+      "claim": "Policy 0600: a person alleging discrimination under § 26-704 may file a complaint with the State Superintendent.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/a134707b-28d9-433b-8448-7eb30daf5870"
+    },
+    {
+      "claim": "MSDE special education state complaint process page: IDEA State complaint process (IEP-related; Section 504 is not covered).",
+      "url": "https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern"
+    },
+    {
+      "claim": "MSDE state complaint procedures: violation must have occurred not more than one year before MSDE receives the complaint.",
+      "url": "https://msde.maryland.gov/media/22827"
+    },
+    {
+      "claim": "Baltimore County Police non-emergency: 410-887-2222.",
+      "url": "https://www.baltimorecountymd.gov/departments/police"
+    },
+    {
+      "claim": "Md. Criminal Law § 3-805 (electronic harassment of a minor): up to 3 years or $10,000 fine.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf"
+    },
+    {
+      "claim": "Courts and Judicial Proceedings § 3-8A-19.1: an intake officer may file a peace order request if the act occurred within 30 days before the complaint.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcj/3-8A-19.1.pdf"
+    },
+    {
+      "claim": "Md. Education § 7-424.1: parent of the alleged victim notified within 3 business days, alleged perpetrator within 5; policies must prohibit reprisal or retaliation.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf"
+    },
+    {
+      "claim": "Rule 5140 III.H and IV.B: Form B transfers for physical or behavioral health, submitted to SPT@BCPS.ORG with detailed independent documentation; director picks placement; overcrowding does not preclude approval.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Rule 5140 V.B: Form B decisions within 15 business days of a complete request (every effort).",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Rule 5140 VII.D: parents provide transportation to the receiving school unless existing bus routes serve the student.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Rule 5140 X: appeal to the Chief of Schools within 10 business days (PPSAPPEALS@BCPS.ORG); then to the Superintendent within 10 business days; then to the Board within 30 calendar days.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Form B requires documentation from the student's medical or behavioral health provider (physicians, psychologists, social workers, counselors).",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Baltimore County high school students bullied on school property, 2013: 19.2% (Total row, BULLY sheet).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2014: 17.4%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2016: 19.0%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2018: 16.1%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2021 (2021-22 survey): 10.7%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2022 (2022-23 survey): 12.5%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Baltimore County, 2024 (2024-25 survey): 13.7%; trend 2013-2024 Decrease; difference 2022-2024 No Change (not significant).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCounty_HS_2024%20TrendRpts/BaltimoreCounty_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Maryland high school students bullied on school property: 19.6, 17.7, 18.2, 16.7, 13.7, 14.2, 15.9 (2013 to 2024).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx"
+    },
+    {
+      "claim": "Rule 5140 IV.A.3: the April 1 to June 1 application window applies to Form A; Form B has no stated window.",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Rule 5140 X.A.5: in transfer appeals the Chief of Schools or designee issues a written decision (supports the Chief of Schools as a designee-level decision maker).",
+      "url": "https://bcps.community.diligentoneplatform.com/home/policies/policydoc/5c810e78-76c7-4aa5-a8a0-4aa9312b60ab"
+    },
+    {
+      "claim": "Maryland YRBS 2024-25 data page (jurisdiction and state workbooks).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx"
+    }
+  ]
+}

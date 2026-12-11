@@ -1,0 +1,525 @@
+{
+  "key": "mcps",
+  "state_code": "md",
+  "state_name": "Maryland",
+  "slug": "mcps-montgomery-county",
+  "index_label": "MCPS",
+  "district_name": "Montgomery County Public Schools",
+  "alternate_names": [
+    "MCPS"
+  ],
+  "locality": "Rockville",
+  "updated": "2026-12-10",
+  "title": "How to Report Bullying in MCPS",
+  "meta_description": "The MCPS bullying form (Form 230-35), the deadlines the school must meet, and eight steps to escalate if Montgomery County Public Schools doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The MCPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Montgomery County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Montgomery County Public Schools, Maryland. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The MCPS bullying form (Form 230-35), the deadlines the school must meet, and eight escalation steps, from the classroom to the elected Board.",
+  "breadcrumb_name": "MCPS (Montgomery County Public Schools)",
+  "crumb": "MCPS",
+  "eyebrow": "Montgomery County Public Schools · Maryland",
+  "h1": "How to report bullying in MCPS",
+  "quick": {
+    "heading": "The MCPS bullying form is Form 230-35",
+    "body": "Anyone can file it: a student, a parent, a relative, a bystander. Once it's filed, the principal has to start investigating within two days and, under Board policy, contact you within 48 hours.",
+    "buttons": [
+      {
+        "label": "File the form online",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSerLEN1O5vLbPZPiUN6VXVWFwEFVveSKPD_cODXYrkcsIPMwQ/viewform"
+      },
+      {
+        "label": "PDF version",
+        "href": "https://ww2.montgomeryschoolsmd.org/departments/forms/pdf/230-35.pdf"
+      }
+    ],
+    "escalate_label": "Already filed? Escalate",
+    "note": "Also in Spanish, French, Vietnamese, Chinese, Korean, Amharic and Portuguese on the <a href=\"https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=230-35&amp;catID=1&amp;subCatId=44\" rel=\"noopener\">MCPS form page</a>."
+  },
+  "steps_heading": "The MCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or administrator and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the form",
+      "toc": "File the form",
+      "who": "Form 230-35 → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSerLEN1O5vLbPZPiUN6VXVWFwEFVveSKPD_cODXYrkcsIPMwQ/viewform\" rel=\"noopener\">online form</a>. It copies the principal, the counselor and two central offices.",
+            "File a new form for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal or assistant principal",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Start investigating",
+                "2 days after the form"
+              ],
+              [
+                "Contact you",
+                "48 hours after the form (Policy JHF; the older Regulation JHF-RA says 3 days)"
+              ],
+              [
+                "Tell you the outcome",
+                "24 hours after the investigation ends"
+              ],
+              [
+                "Check in with your child",
+                "2 weeks and 4 weeks later"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Neither Policy JHF nor Regulation JHF-RA sets a date for finishing the investigation or requires the outcome in writing. Ask for both by email. Also ask for a Supportive Measures Plan (<a href=\"https://www.montgomeryschoolsmd.org/departments/forms/pdf/201-4.pdf\" rel=\"noopener\">Form 201-4</a>): a written safety plan that names one adult your child can go to."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Form 230-35) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed MCPS Form 230-35 reporting bullying of my child, [NAME]. Please confirm by email:\n\n1. The date the investigation began and who is conducting it.\n2. What is in place now to keep [NAME] safe, and whether a Supportive Measures Plan (Form 201-4) will be completed.\n3. The date I can expect the findings and outcome, in writing.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two school days pass with no reply, or the bullying continues after the school says it's handled."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "MCPS central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Student Welfare and Compliance</strong> gets a copy of every online bullying form. <a href=\"tel:+12407403215\">240-740-3215</a>, <a href=\"mailto:SWC@mcpsmd.org\">SWC@mcpsmd.org</a>",
+            "<strong>Your principal's supervisor.</strong> <a href=\"https://www.montgomeryschoolsmd.org/departments/DSLI/\" rel=\"noopener\">Find the director for your school</a>.",
+            "<strong>Board of Education Ombudsperson</strong>, a neutral go-between. <a href=\"tel:+12407403030\">240-740-3030</a>, <a href=\"mailto:BOE_Ombuds@mcpsmd.org\">BOE_Ombuds@mcpsmd.org</a>. Call even if you plan to go formal: the Chief of Staff's office logs a formal complaint only after you have asked the Ombudsperson for help."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "File a formal complaint, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Four levels",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Complaint from the Public</strong>",
+                "<a href=\"https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=270-8&amp;catID=3&amp;subCatId=14\" rel=\"noopener\">Form 270-8</a> or a letter, through the Chief of Staff's office, <a href=\"tel:+12407403015\">240-740-3015</a>",
+                "None",
+                "Meeting in 10 work days, written decision 10 work days later"
+              ],
+              [
+                "<strong>MCPS Division of Appeals</strong>",
+                "<a href=\"mailto:DivisionofAppeals@mcpsmd.org\">DivisionofAppeals@mcpsmd.org</a>",
+                "15 calendar days",
+                "45 work days"
+              ],
+              [
+                "<strong>County Board of Education</strong>",
+                "<a href=\"mailto:BOEappeals@mcpsmd.org\">BOEappeals@mcpsmd.org</a>",
+                "30 calendar days",
+                "None set"
+              ],
+              [
+                "<strong>Maryland State Board of Education</strong>",
+                "<a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">Filing rules</a>",
+                "30 calendar days",
+                "None set"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Appeals are slow. In one recent MCPS bullying case the parents reported in spring 2024, got the county Board's ruling in February 2025, and lost at every level."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · County Council · State legislators",
+      "blocks": [
+        {
+          "p": "The seven members of the <strong>Board of Education</strong> are elected by county voters. They hire the Superintendent and set the bullying policy."
+        },
+        {
+          "ul": [
+            "Email your district member and the two at-large members. <a href=\"https://www.montgomeryschoolsmd.org/boe/about/redistricting/\" rel=\"noopener\">Find who represents you</a>, see <a href=\"https://www.montgomeryschoolsmd.org/boe/members/\" rel=\"noopener\">all members' emails</a>, or call <a href=\"tel:+12407403030\">240-740-3030</a>.",
+            "<a href=\"https://www.montgomeryschoolsmd.org/boe/community/participation/\" rel=\"noopener\">Sign up for public comment</a> at a Board meeting."
+          ]
+        },
+        {
+          "p": "The <a href=\"https://www.montgomerycountymd.gov/government/legislative-branch/county-council\" rel=\"noopener\">County Council</a> votes on MCPS funding each year. Your <a href=\"https://mgaleg.maryland.gov/mgawebsite/Members/District\" rel=\"noopener\">state delegates and senator</a> make Maryland's education laws, including the bullying law."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability</strong> may be unlawful harassment. File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. Inside MCPS, use hate-bias <a href=\"https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formID=3714&amp;formNumber=226-5\" rel=\"noopener\">Form 226-5</a> or the Title IX Coordinator (<a href=\"mailto:TitleIX@mcpsmd.org\">TitleIX@mcpsmd.org</a>).",
+            "<strong>Your child has an IEP or 504 plan.</strong> Ask in writing for a team meeting; MCPS rules require one when bullying may be affecting a student's education. If the school refuses, file a <a href=\"https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern\" rel=\"noopener\">state special education complaint</a> within 1 year.",
+            "<strong>Threats, assault or online harassment.</strong> Montgomery County Police non-emergency: <a href=\"tel:+13012798000\">301-279-8000</a>. Electronic harassment of a minor is a crime under Maryland's Grace's Law. For a peace order against another student, file with Department of Juvenile Services intake within 30 days of the act.",
+            "<strong>Anonymous tip.</strong> Safe Schools Maryland: <a href=\"tel:+18336327233\">1-833-632-7233</a> or the <a href=\"https://www.p3campus.com/tipform.aspx?ID=5008\" rel=\"noopener\">web form</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · A last resort for most families",
+      "blocks": [
+        {
+          "p": "Request a Change of School Assignment (COSA) in ParentVUE."
+        },
+        {
+          "ul": [
+            "The window runs from early February to early April for the next school year. Later requests need an emergency that couldn't have been foreseen.",
+            "Bullying isn't a listed reason. Apply under \"unique hardship\" and attach a letter from your child's doctor or therapist. \"Perceived safety\" alone does not count as a hardship.",
+            "Schools 10% or more over capacity are closed to transfers, and you provide transportation.",
+            "If denied, appeal to the Division of Appeals within 15 days."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.montgomeryschoolsmd.org/info/transfers/index/\" rel=\"noopener\">MCPS transfer page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in MCPS getting better or worse?",
+    "verdict": "Up a little in the latest survey, though the state does not count that change as significant, and down by a third since 2013. About 1 in 8 MCPS high schoolers say they were bullied at school in the past year.",
+    "tiles": [
+      {
+        "label": "Last two years",
+        "value": "↑ to 12.7%",
+        "detail": "of high schoolers say they were bullied at school, up from 10.9% in 2022–23 (not a significant change, says the state)"
+      },
+      {
+        "label": "Since 2013",
+        "value": "↓ by a third",
+        "detail": "from 18.9% in 2013"
+      },
+      {
+        "label": "Compared with Maryland",
+        "value": "Lower",
+        "detail": "12.7% in MCPS, 15.9% statewide"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, MCPS and Maryland, 2013 to 2024–25",
+    "chart_source": "Source: Maryland Youth Risk Behavior Survey, Maryland Department of Health.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2021.5,
+        2022.5,
+        2024.5
+      ],
+      "labels": [
+        "2013",
+        "2014",
+        "2016",
+        "2018",
+        "2021–22",
+        "2022–23",
+        "2024–25"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. MCPS fell from 18.9% in 2013 to 10.9% in 2022-23, then rose to 12.7% in 2024-25. Maryland fell from 19.6% to 13.7%, then rose to 15.9%.",
+      "series": [
+        {
+          "k": "MCPS",
+          "me": 1,
+          "v": [
+            18.9,
+            17.5,
+            16.3,
+            14.3,
+            11.7,
+            10.9,
+            12.7
+          ]
+        },
+        {
+          "k": "Maryland",
+          "v": [
+            19.6,
+            17.7,
+            18.2,
+            16.7,
+            13.7,
+            14.2,
+            15.9
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/jhf.pdf\" rel=\"noopener\"><strong>MCPS Policy JHF</strong></a> and <a href=\"https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/jhfra.pdf\" rel=\"noopener\"><strong>Regulation JHF-RA</strong></a>: the district's bullying rules and the deadlines in step 3.",
+    "<a href=\"https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/klara.pdf\" rel=\"noopener\"><strong>MCPS Regulation KLA-RA</strong></a>: the complaint and appeal process in step 5.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.pdf\" rel=\"noopener\"><strong>Md. Education § 7-424</strong></a> and <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf\" rel=\"noopener\"><strong>§ 7-424.1</strong></a>: define bullying, give parents the right to report, ban retaliation, and require every district to investigate promptly.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf\" rel=\"noopener\"><strong>Md. Education § 4-205(c)</strong></a>: your right to appeal to the county Board and then the State Board.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf\" rel=\"noopener\"><strong>Grace's Law</strong></a> (Md. Criminal Law § 3-805): electronic harassment of a minor, up to 3 years and a $10,000 fine.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions MCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in MCPS anonymously?",
+      "a": "The online form asks for your name and email. It is confidential and stays out of your child's cumulative file, but it isn't anonymous. For an anonymous report use the Safe Schools Maryland tip line, 1-833-632-7233. Use the named form when you can: the deadlines in step 3 run from it."
+    },
+    {
+      "q": "The school says it's \"conflict\", not bullying. Now what?",
+      "a": "File a new form for each incident so the pattern is on record, describe the effect on your child (missed school, grades, sleep, a doctor's visit), and ask the principal to tell you in writing which finding was recorded and why. That written answer is what you take to <a href=\"#step-5\">step 5</a>."
+    },
+    {
+      "q": "Does MCPS handle bullying that happens online or off campus?",
+      "a": "Yes, when it has a connection back to school. Form 230-35 covers bullying through a phone on or off school property when it creates a risk of harm at school or interferes with learning. Report it with screenshots, and see <a href=\"#step-7\">step 7</a> for when to involve police."
+    },
+    {
+      "q": "Do I need a lawyer?",
+      "a": "No. Consider an advocate or lawyer if your child has a disability, the bullying targets a protected trait, your child was injured, or you are appealing to the State Board. Free help: <a href=\"https://www.ppmd.org\" rel=\"noopener\">Parents' Place of Maryland</a> (800-394-5694), <a href=\"https://disabilityrightsmd.org\" rel=\"noopener\">Disability Rights Maryland</a> (800-233-7201), and <a href=\"https://www.mdlab.org\" rel=\"noopener\">Maryland Legal Aid</a> in Rockville (240-314-0373)."
+    }
+  ],
+  "sources": "MCPS <a href=\"https://www.montgomeryschoolsmd.org/info/bullying/index.aspx\" rel=\"noopener\">bullying page</a>, Policy JHF, Regulations JHF-RA and KLA-RA, Policy BLB, the <a href=\"https://www.montgomeryschoolsmd.org/siteassets/district/compliance/fy27-student-bullying-quick-reference.pdf\" rel=\"noopener\">FY27 bullying quick reference</a>, <a href=\"https://www.montgomeryschoolsmd.org/departments/appeals\" rel=\"noopener\">Division of Appeals</a> and the 2026–27 COSA booklet. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. State Board of Education <a href=\"https://msde.maryland.gov/stateboard/Documents/legalopinions/2025/05/E.CandM.K.-I-.Op.No.25-21-A.pdf\" rel=\"noopener\">Opinion No. 25-21</a>. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Parent-contact deadline: Policy JHF (2022) says 48 hours, Regulation JHF-RA (2018) says three days. The page shows both and leads with 48 hours."
+  ],
+  "facts": [
+    {
+      "claim": "MCPS bullying form is Form 230-35; online Google form linked from MCPS bullying page",
+      "url": "https://www.montgomeryschoolsmd.org/info/bullying/"
+    },
+    {
+      "claim": "Online form URL (MCPS Form 230-35G, Student Welfare and Compliance); requires name and email",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSerLEN1O5vLbPZPiUN6VXVWFwEFVveSKPD_cODXYrkcsIPMwQ/viewform"
+    },
+    {
+      "claim": "Form 230-35 PDF; may be filed by a student, parent/guardian, close adult relative, staff or bystander",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/forms/pdf/230-35.pdf"
+    },
+    {
+      "claim": "Form 230-35 also in Spanish, French, Vietnamese, Chinese, Korean, Amharic and Portuguese",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=230-35&catID=1&subCatId=44"
+    },
+    {
+      "claim": "Online form copies principal/designee, counselor, Student Welfare and Compliance and OSFSE",
+      "url": "https://www.montgomeryschoolsmd.org/siteassets/district/compliance/fy27-student-bullying-quick-reference.pdf"
+    },
+    {
+      "claim": "Principal must start investigation within two days of receiving Form 230-35",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/jhfra.pdf"
+    },
+    {
+      "claim": "JHF-RA: parents contacted within three days of receiving the form; outcome contact within 24 hours of completing investigation; follow-ups at two and four weeks; forms kept out of cumulative file; IEP/504 meeting when bullying may affect FAPE",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/jhfra.pdf"
+    },
+    {
+      "claim": "Policy JHF (amended 2022): principal contacts parents within 48 hours of receiving the report; Board bullying policy",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/jhf.pdf"
+    },
+    {
+      "claim": "Supportive Measures Plan is MCPS Form 201-4 and names a Primary Staff Contact",
+      "url": "https://www.montgomeryschoolsmd.org/departments/forms/pdf/201-4.pdf"
+    },
+    {
+      "claim": "MCPS policy does not require a formal written follow-up; JHF-RA does not require an explicit bullying finding (Opinion No. 25-21)",
+      "url": "https://msde.maryland.gov/stateboard/Documents/legalopinions/2025/05/E.CandM.K.-I-.Op.No.25-21-A.pdf"
+    },
+    {
+      "claim": "Opinion 25-21: forms filed April 2024, local board decision February 5, 2025, State Board declined to overturn",
+      "url": "https://msde.maryland.gov/stateboard/Documents/legalopinions/2025/05/E.CandM.K.-I-.Op.No.25-21-A.pdf"
+    },
+    {
+      "claim": "Student Welfare and Compliance 240-740-3215, SWC@mcpsmd.org, TitleIX@mcpsmd.org; hate-bias Form 226-5",
+      "url": "https://www.montgomeryschoolsmd.org/compliance/"
+    },
+    {
+      "claim": "Hate-Bias Incident Reporting Form is Form 226-5",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formID=3714&formNumber=226-5"
+    },
+    {
+      "claim": "Directors for each school cluster listed by DSLI",
+      "url": "https://www.montgomeryschoolsmd.org/departments/DSLI/"
+    },
+    {
+      "claim": "Board Ombudsperson 240-740-3030, BOE_Ombuds@mcpsmd.org, neutral and confidential",
+      "url": "https://www.montgomeryschoolsmd.org/boe/about/ombudsman/"
+    },
+    {
+      "claim": "KLA-RA: Chief of Staff 240-740-3015; Form 270-8 or written complaint; complaint logged only after seeking ombudsperson; meeting within 10 work days, decision letter within 10 work days of meeting; Division of Appeals appeal within 15 calendar days, decision within 45 work days",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/klara.pdf"
+    },
+    {
+      "claim": "Form 270-8 is Complaint from the Public",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=270-8&catID=3&subCatId=14"
+    },
+    {
+      "claim": "CFP page: ombudsperson 240-740-3030; Chief of Staff 240-740-3015; DivisionofAppeals@mcpsmd.org within 15 days; BOEappeals@mcpsmd.org within 30 days; State Board within 30 days",
+      "url": "https://www.montgomeryschoolsmd.org/departments/appeals/complaint-from-the-public-cfp/"
+    },
+    {
+      "claim": "Division of Appeals contact DivisionofAppeals@mcpsmd.org",
+      "url": "https://www.montgomeryschoolsmd.org/departments/appeals"
+    },
+    {
+      "claim": "Policy BLB: appeal to the Board within 30 calendar days; no Board decision deadline set",
+      "url": "https://ww2.montgomeryschoolsmd.org/departments/policy/pdf/blb.pdf"
+    },
+    {
+      "claim": "State Board appeal within 30 calendar days of local board decision",
+      "url": "https://msde.maryland.gov/about/our-organization/state-board/appeals"
+    },
+    {
+      "claim": "Board has seven elected members plus a student member, district and at-large; phone 240-740-3030; member emails",
+      "url": "https://www.montgomeryschoolsmd.org/boe/members/"
+    },
+    {
+      "claim": "Five Board districts and two at-large members; district lookup by school",
+      "url": "https://www.montgomeryschoolsmd.org/boe/about/redistricting/"
+    },
+    {
+      "claim": "Board hires and evaluates the superintendent and sets policy",
+      "url": "https://www.montgomeryschoolsmd.org/boe/about/aboutus/"
+    },
+    {
+      "claim": "Public comment sign-up at Board meetings",
+      "url": "https://www.montgomeryschoolsmd.org/boe/community/participation/"
+    },
+    {
+      "claim": "County Council votes on MCPS funding each year",
+      "url": "https://www.montgomerycountymd.gov/government/legislative-branch/county-council/resources/operating-capital-budget-updates"
+    },
+    {
+      "claim": "State legislator lookup (Find My Representatives)",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+    },
+    {
+      "claim": "OCR complaint ordinarily within 180 days of the last act",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Special education state complaint must allege a violation within one year",
+      "url": "https://msde.maryland.gov/media/22827"
+    },
+    {
+      "claim": "State special education complaint page",
+      "url": "https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern"
+    },
+    {
+      "claim": "Montgomery County Police non-emergency 301-279-8000",
+      "url": "https://www.montgomerycountymd.gov/montgomery-county-police-department/contact-us"
+    },
+    {
+      "claim": "Juvenile peace order: intake officer files if act occurred within 30 days before the complaint",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcj/3-8A-19.1.pdf"
+    },
+    {
+      "claim": "Grace's Law (Crim. Law 3-805): electronic harassment of a minor, up to 3 years and $10,000",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf"
+    },
+    {
+      "claim": "Name Grace's Law 2.0 for SB 103 (2019)",
+      "url": "https://mgaleg.maryland.gov/2019RS/fnotes/bil_0003/sb0103.pdf"
+    },
+    {
+      "claim": "Safe Schools Maryland 1-833-632-7233 and web form p3campus ID 5008",
+      "url": "https://schoolsafety.maryland.gov/Pages/Tipline.aspx"
+    },
+    {
+      "claim": "Md. Educ. 7-424: definition incl. electronic communication; parent/relative may report",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.pdf"
+    },
+    {
+      "claim": "Md. Educ. 7-424.1: county policy must bar retaliation and provide prompt investigation",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf"
+    },
+    {
+      "claim": "Md. Educ. 4-205(c): appeal to county board then State Board within 30 days each",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf"
+    },
+    {
+      "claim": "COSA in ParentVUE; window first school day of February to first school day of April; later only for new residents or unforeseeable emergency; unique hardship with health-care provider documentation; perceived safety not a hardship; parent provides transportation; appeal within 15 calendar days",
+      "url": "https://www.montgomeryschoolsmd.org/siteassets/district/info/transfers/2026-2027/0701.26ggk_studentsupport_cosa-booklet-web.pdf"
+    },
+    {
+      "claim": "Schools 10% or more over capacity closed to COSA requests",
+      "url": "https://www.montgomeryschoolsmd.org/info/transfers/index/"
+    },
+    {
+      "claim": "COSA denial appeal to Division of Appeals within 15 days",
+      "url": "https://www.montgomeryschoolsmd.org/departments/appeals/student-transfers/"
+    },
+    {
+      "claim": "MCPS bullied on school property: 18.9, 17.5, 16.3, 14.3, 11.7, 10.9, 12.7 (2013-2024); 2022-2024 'No Change'",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/Montgomery_HS_2024%20TrendRpts/Montgomery_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Maryland bullied on school property: 19.6, 17.7, 18.2, 16.7, 13.7, 14.2, 15.9 (2013-2024)",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx"
+    },
+    {
+      "claim": "Parents' Place of Maryland 1-800-394-5694",
+      "url": "https://www.ppmd.org/contact/"
+    },
+    {
+      "claim": "Disability Rights Maryland 800-233-7201",
+      "url": "https://disabilityrightsmd.org"
+    },
+    {
+      "claim": "Maryland Legal Aid Montgomery County office, Rockville, 240-314-0373",
+      "url": "https://www.mdlab.org/contact-us/"
+    }
+  ]
+}

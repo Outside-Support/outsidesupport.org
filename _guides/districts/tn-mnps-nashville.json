@@ -1,0 +1,522 @@
+{
+  "key": "mnps",
+  "state_code": "tn",
+  "state_name": "Tennessee",
+  "slug": "mnps-nashville",
+  "index_label": "MNPS (Metro Nashville Public Schools)",
+  "district_name": "Metro Nashville Public Schools",
+  "alternate_names": [
+    "MNPS",
+    "Metropolitan Nashville Public Schools",
+    "Nashville Public Schools",
+    "Metro Schools"
+  ],
+  "locality": "Nashville",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Metro Nashville Public Schools (MNPS)",
+  "meta_description": "The MNPS online bullying report form, the deadlines the school must meet under Policy 6.304, and eight steps to escalate if Metro Nashville Public Schools doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The MNPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Nashville parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Metro Nashville Public Schools, Tennessee. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The MNPS online bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "MNPS (Metro Nashville Public Schools)",
+  "crumb": "MNPS",
+  "eyebrow": "Metro Nashville Public Schools · Tennessee",
+  "h1": "How to report bullying in Metro Nashville Public Schools",
+  "quick": {
+    "heading": "Report MNPS bullying on the online Incident Reporting Form",
+    "body": "Choose the report type \"Student Discrimination/Harassment/Bullying\". You can stay anonymous. The principal has to start investigating within 48 hours and finish within 20 calendar days.",
+    "buttons": [
+      {
+        "label": "Incident Reporting Form",
+        "href": "https://mnps.guardianconduct.com/incident-reporting"
+      },
+      {
+        "label": "MNPS reporting procedure (PDF)",
+        "href": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or tell the principal. Questions: Family Information Center, 615-259-4636, familyinfo@mnps.org. Emergencies: 911 or MNPS School Security, 615-259-8747."
+  },
+  "steps_heading": "The MNPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. Any MNPS staff member who hears about bullying must pass it to the principal. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Online Incident Reporting Form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://mnps.guardianconduct.com/incident-reporting\" rel=\"noopener\">MNPS Incident Reporting Form</a> and pick \"Student Discrimination/Harassment/Bullying\". Upload screenshots and messages. Or report to the principal, who must make sure the form is completed.",
+            "For sexual harassment, pick \"Student Title IX Sexual Harassment\" instead."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · MNPS Policy 6.304",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you your child is involved",
+                "Immediately (state law and Policy 6.304)"
+              ],
+              [
+                "Start investigating",
+                "48 hours after the report. If not, the principal must explain why in writing to the Director of Schools"
+              ],
+              [
+                "Interview the other student and witnesses",
+                "2 school days"
+              ],
+              [
+                "Finish investigating and act",
+                "20 calendar days after the report. If not, the principal must explain why in writing to the Director of Schools"
+              ],
+              [
+                "Give you a written report",
+                "When the investigation ends"
+              ],
+              [
+                "Send sex-based cases to the Title IX coordinator",
+                "24 hours"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The MNPS procedure lists a safety plan for the bullied student as one possible outcome. The principal must also tell you about district counseling and support services."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (MNPS Policy 6.304) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under MNPS Policy 6.304. Please confirm by email:\n\n1. The date the investigation started and who is conducting it. Policy 6.304 requires it to start within 48 hours of the report.\n2. What is in place now to keep [NAME] safe, and whether a safety plan will be written.\n3. The date I will receive the written report. The investigation is due within 20 calendar days of my report.\n4. The counseling and support services available to [NAME].\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "48 hours pass with no sign of an investigation, or 20 calendar days pass with no written report."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "MNPS central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Family Information Center</strong> takes concerns and formal complaints: 615-259-4636 or 615-259-8400, familyinfo@mnps.org, 2601 Bransford Ave. If a deadline was missed, ask it to confirm the principal sent the Director of Schools the written explanation Policy 6.304 requires.",
+            "<strong>MNPS civil rights team</strong> for bullying based on race, color, national origin or sex, or when the principal is involved: 615-259-8634, civilrightscomplaints@mnps.org.",
+            "<strong>District Section 504 coordinator</strong> for bullying based on disability: 615-259-8781, or civilrightscomplaints@mnps.org."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written outcome you disagree with."
+    },
+    {
+      "title": "File a formal complaint",
+      "toc": "Formal complaint and appeals",
+      "who": "District complaint · Disability grievance",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Formal complaint</strong> (Policy 6.305)",
+                "Family Information Center, 615-259-4636, after raising it with the teacher and principal",
+                "None published",
+                "None published"
+              ],
+              [
+                "<strong>Disability-based bullying</strong> (Section 504 grievance)",
+                "District 504 coordinator, 615-259-8781, in writing or by phone",
+                "None",
+                "Written response in 20 days"
+              ],
+              [
+                "<strong>504 appeal</strong>",
+                "Signed statement of appeal to the Executive Officer of Support Services",
+                "10 days after the coordinator's response",
+                "Meeting and written decision in 15 days"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Policy 6.304 lets a disciplined student appeal under the discipline rules but sets out no appeal for the family that reported. The <a href=\"https://www.tn.gov/education/districts/health-and-safety/school-safety/bullying-and-harassment.html\" rel=\"noopener\">state education department's bullying page</a> sends parents who are not satisfied to the district office to file a grievance, and to the Office for Civil Rights for harassment."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · Metro Council · State legislators",
+      "blocks": [
+        {
+          "p": "The nine members of the <strong>Metropolitan Nashville Board of Public Education</strong> are each elected by the voters of one district. They set the bullying policy and hire the Director of Schools. Districts 2, 4, 6 and 8 were on the August 6, 2026 ballot."
+        },
+        {
+          "ul": [
+            "Find your district on the <a href=\"https://experience.arcgis.com/experience/127bdbcd92744f1387cfb37f73fdc890\" rel=\"noopener\">MNPS map of schools and board districts</a>, then email your member from the <a href=\"https://www.mnps.org/about/board-of-education\" rel=\"noopener\">Board of Education page</a>.",
+            "<a href=\"https://www.mnps.org/about/board-of-education/board-meetings/speak-at-the-board-of-education-meeting\" rel=\"noopener\">Sign up to speak</a> at a regular meeting (second and fourth Tuesdays, 5 p.m.). Sign-up opens the Thursday before and closes at noon on the Monday before. Questions: 615-259-8487."
+          ]
+        },
+        {
+          "p": "The <a href=\"https://www.nashville.gov/departments/council\" rel=\"noopener\">Metro Council</a> approves the MNPS operating and capital budgets. Use the <a href=\"https://nashville.maps.arcgis.com/apps/instant/lookup/index.html?appid=d4f2569a11ae474da897e31e09e056a6\" rel=\"noopener\">council district lookup</a>. Your <a href=\"https://wapp.capitol.tn.gov/apps/fml/search\" rel=\"noopener\">state representative and senator</a> wrote Tennessee's bullying law."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. You can file at any time before or during an MNPS grievance.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.tn.gov/content/dam/tn/education/forms/AdministrativeComplaintformEnglish.pdf\" rel=\"noopener\">state special education complaint</a> with the Tennessee Department of Education within 1 calendar year: dispute.resolution@tn.gov.",
+            "<strong>Threats or assault.</strong> Call 911. Metro Nashville Police non-emergency: 615-862-8600. MNPS School Security: 615-259-8747.",
+            "<strong>A staff member is involved.</strong> Abuse of a child: Tennessee Child Abuse Hotline, 1-877-237-0004, 24 hours. Other complaints about an employee: the Incident Reporting Form, report type \"Employee Incident/Complaint\"."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Emergency hardship transfer",
+      "blocks": [
+        {
+          "p": "Request an Emergency Hardship Transfer in the <a href=\"https://mnps.schoolmint.com/login\" rel=\"noopener\">online transfer portal</a>, or take the <a href=\"https://www.mnps.org/fs/resource-manager/view/8dfeeb0a-9795-419c-8784-65ada36fefb3\" rel=\"noopener\">paper form</a> to the Family Information Center."
+        },
+        {
+          "ul": [
+            "For 2026-27, the event must have happened between July 6, 2026 and April 2, 2027.",
+            "A documented threat to your child's safety can qualify, with proof such as a police report, a restraining order or MNPS staff records of threats. So can a psychological condition verified by your child's therapist or doctor.",
+            "Your child keeps attending the current school during review. No decision deadline is published. You provide transportation.",
+            "If denied, appeal in writing within 10 days through the portal or by letter to the Office of School Options, 2601 Bransford Ave., Nashville, TN 37204.",
+            "A student who is the victim of a violent crime at school can move to another MNPS school with district transportation."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.mnps.org/students-families/register-for-school/transfer-requests\" rel=\"noopener\">MNPS transfer requests page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in MNPS getting better or worse?",
+    "verdict": "Better, and about half the national rate. About 1 in 10 Nashville high schoolers said they were bullied at school in 2025, down from 12.3% in 2023 and 17.8% in 2019.",
+    "tiles": [
+      {
+        "label": "Since 2019",
+        "value": "↓ to 10.1%",
+        "detail": "of high schoolers say they were bullied at school, down from 17.8%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 12.3%",
+        "detail": "to 10.1% in 2025. The 9.8% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with the U.S.",
+        "value": "About half",
+        "detail": "10.1% in Nashville, 19.7% nationally, 16.9% in New York City"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Nashville and four comparisons, 2019 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Nashville's results start in 2019. Tennessee has no 2025 result and is not shown. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 300,
+      "xs": [
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Nashville was 17.8% in 2019, dipped to 9.8% in 2021, and was 12.3% in 2023 and 10.1% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Los Angeles 16.0% and Chicago 10.8%.",
+      "series": [
+        {
+          "k": "Nashville",
+          "me": 1,
+          "v": [
+            17.8,
+            9.8,
+            12.3,
+            10.1
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "Chicago",
+          "v": [
+            12.0,
+            8.2,
+            12.6,
+            10.8
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf\" rel=\"noopener\"><strong>MNPS Board Policy 6.304</strong></a>, Student Discrimination, Harassment, Bullying, Cyber-bullying, and Intimidation: the 48-hour and 20-day deadlines in step 3. Text from the October 13, 2020 Board agenda.",
+    "<a href=\"https://mnpsutilities.mnps.org/Public/Procedures/Download/200\" rel=\"noopener\"><strong>MNPS Procedure 6.304.1p</strong></a>: how schools and district coordinators report and investigate bullying.",
+    "<a href=\"https://www.tn.gov/content/dam/tn/education/safety/bully_harass_educator_guide_complaints.pdf\" rel=\"noopener\"><strong>Tenn. Code §§ 49-6-4502 to 4506</strong></a>: Tennessee's bullying law: anonymous reports, no retaliation, and immediate notice to parents.",
+    "<a href=\"https://www.mnps.org/students-families/handbook/policies-and-procedures\" rel=\"noopener\"><strong>MNPS Section 504 and ADA grievance procedure</strong></a>: the disability complaint and appeal in step 5.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions MNPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in MNPS anonymously?",
+      "a": "Yes. The online Incident Reporting Form has a \"Remain Anonymous\" option, and Tennessee law requires every district to accept anonymous reports. A student can't be formally disciplined on an anonymous report alone."
+    },
+    {
+      "q": "Does MNPS handle bullying that happens online or off campus?",
+      "a": "Sometimes. Policy 6.304 covers texts, social media, videos and fake profiles. Off-campus conduct is covered when it is aimed at a student and creates a hostile environment or seriously disrupts learning."
+    },
+    {
+      "q": "Who hears about it if my child was hurt or threatened?",
+      "a": "In middle and high schools, when a complaint involves physical harm or a threat of it, the principal must report the findings and any discipline to the Director of Schools and the Chair of the Board of Education. You can write to the Chair as well as your own member (<a href=\"#step-6\">step 6</a>)."
+    },
+    {
+      "q": "How many bullying cases does MNPS report?",
+      "a": "In 2024-25 MNPS reported 280 bullying cases to the state, and found that bullying occurred in 144. The figures are in the Tennessee Department of Education's yearly <a href=\"https://www.tn.gov/education/legal-services/civil-rights/civil-rights-bullying-compliance-report.html\" rel=\"noopener\">bullying compliance report</a>."
+    }
+  ],
+  "sources": "MNPS <a href=\"https://www.mnps.org/students-families/handbook/policies-and-procedures\" rel=\"noopener\">Student-Parent Handbook</a>, Board Policy 6.304, Procedure 6.304.1p, the <a href=\"https://www.mnps.org/departments/legal/non-discrimination-statement\" rel=\"noopener\">civil rights page</a> and the 2026-27 Emergency Hardship Transfer form. Davidson County Election Commission <a href=\"https://www.nashville.gov/departments/elections/260806\" rel=\"noopener\">August 6, 2026 results</a>. Tennessee Department of Education bullying page and compliance report. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "The MNPS policy manual (hosted by the Tennessee School Boards Association at tsba.net) timed out again on 2026-12-11, and the handbook's link to Policy 6.304 has been removed. The page uses the Policy 6.304 text in the October 13, 2020 Board agenda. A later revision may exist.",
+    "Investigation deadline: Policy 6.304 (2020) says 20 calendar days from the report; Procedure 6.304.1p (2019) says 20 school days. The page uses the policy.",
+    "District 504 coordinator phone: the current handbook gives 615-259-8781; Procedure 6.304.1p (2019) gives 615-259-8486. The page uses the handbook and adds civilrightscomplaints@mnps.org, which the procedure lists for disability bullying.",
+    "The text of Policy 6.305 (Student Concerns, Complaints, and Grievances) and Policy 1.404 (appeals to the Board) could not be read, so the page lists no deadlines or Board appeal for the formal complaint. Only the handbook summary was used.",
+    "No state civil-rights agency is listed. The old Tennessee Human Rights Commission address (tn.gov/humanrights.html) now redirects to the Attorney General's Civil Rights Enforcement Division; whether it takes complaints about school districts was not checked.",
+    "MNPS publishes no contacts for the administrators who supervise principals, so step 4 uses the Family Information Center."
+  ],
+  "facts": [
+    {
+      "claim": "Any students with knowledge of bullying or harassment should report to the principal or online using the Online Incident Report (mnps.guardianconduct.com/incident-reporting); bullying reported to any staff member must be reported to the principal.",
+      "url": "https://www.mnps.org/students-families/handbook/policies-and-procedures"
+    },
+    {
+      "claim": "Incident Reporting Form: report types include Student Discrimination/Harassment/Bullying, Student Title IX Sexual Harassment and Employee Incident/Complaint; Remain Anonymous option; supporting documentation upload.",
+      "url": "https://mnps.guardianconduct.com/incident-reporting"
+    },
+    {
+      "claim": "The form is not a 911 or emergency service; emergencies: MNPS School Security 615-259-8747, Police 615-862-8600 or 911.",
+      "url": "https://mnps.guardianconduct.com/incident-reporting"
+    },
+    {
+      "claim": "Family Information Center: 615-259-INFO or 615-259-8400, familyinfo@mnps.org, 2601 Bransford Avenue, entrance on Berry Road; handles concerns.",
+      "url": "https://www.mnps.org/students-families/family-information-center"
+    },
+    {
+      "claim": "Complaints: parents should contact the teacher and principal before filing a formal complaint with the Family Information Center, 615-259-4636 (Policy 6.305).",
+      "url": "https://www.mnps.org/students-families/handbook/policies-and-procedures"
+    },
+    {
+      "claim": "Staff must report incidents to the principal; the principal/designee ensures the Incident Report Form is completed; if the principal is involved or the person is uncomfortable reporting to the principal, report to the civil rights coordinator or Customer Service Center.",
+      "url": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
+    },
+    {
+      "claim": "Title VI and Title IX complaints: civil rights team, civilrightscomplaints@mnps.org, 615-259-8634, 2601 Bransford Avenue.",
+      "url": "https://www.mnps.org/departments/legal/non-discrimination-statement"
+    },
+    {
+      "claim": "Policy 6.304: principal/designee shall initiate an investigation within 48 hours of receipt of the report or document reasons to the Director of Schools; shall immediately notify parents; shall provide information on district counseling and support services.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Policy 6.304: investigations completed and intervention taken within 20 calendar days from receipt of the initial report, or documentation to the Director of Schools; written report delivered to all involved parties and the Director of Schools.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Policy 6.304: sex-based bullying follows Policy 6.3041 and the Title IX coordinator is notified within 24 hours.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Policy 6.304 covers electronic devices, text messaging, social networking sites, videos and fake profiles, and off-campus conduct directed at a student that creates a hostile educational environment or substantial disruption.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Policy 6.304: when physical harm or the threat of physical harm is alleged, the principal of each middle, junior high or high school reports findings and disciplinary actions to the Director of Schools and the Chair of the Board.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Procedure 6.304.1p: initial interviews of alleged perpetrators and witnesses within 2 school days; outcome no later than 20 school days; remedies may include behavioral contract, IEP team meeting, safety plan for the victim; written notice to parents; packet to civil rights coordinator within 24 hours when a protected-class finding is made.",
+      "url": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
+    },
+    {
+      "claim": "504 coordinator 615-259-8781; complaints oral or written to the district coordinator, written response within 20 days; appeal by signed statement to the Executive Officer of Support Services within 10 days, response within 15 days; OCR complaint may be filed any time before or during grievance.",
+      "url": "https://www.mnps.org/students-families/handbook/policies-and-procedures"
+    },
+    {
+      "claim": "Tennessee Department of Education bullying page: when not satisfied with the school's response, contact the school district office to file a grievance; for harassment, contact the Office of Civil Rights.",
+      "url": "https://www.tn.gov/education/districts/health-and-safety/school-safety/bullying-and-harassment.html"
+    },
+    {
+      "claim": "Tenn. Code 49-6-4503 requires anonymous reporting (no formal discipline solely on an anonymous report), bans retaliation, and requires the principal to immediately inform parents and report findings to the director of schools and board chair.",
+      "url": "https://www.tn.gov/content/dam/tn/education/safety/bully_harass_educator_guide_complaints.pdf"
+    },
+    {
+      "claim": "Board of Education: nine districts; regular meetings at 5 p.m. on the second and fourth Tuesdays at 2601 Bransford Avenue; speakers limited to two minutes; board member emails and district map.",
+      "url": "https://www.mnps.org/about/board-of-education"
+    },
+    {
+      "claim": "Online map of schools and board districts linked from each board district page.",
+      "url": "https://www.mnps.org/about/board-of-education/district-5"
+    },
+    {
+      "claim": "School Board Member Districts 2, 4, 6 and 8 were elected on August 6, 2026.",
+      "url": "https://www.nashville.gov/departments/elections/260806"
+    },
+    {
+      "claim": "Board speaker sign-ups begin the Thursday prior to each meeting and close at noon on the Monday prior; online form.",
+      "url": "https://www.mnps.org/about/board-of-education/board-meetings/speak-at-the-board-of-education-meeting"
+    },
+    {
+      "claim": "Board hires the director of schools and develops policies; Metro Council approves operating and capital budgets; questions about appearing before the Board: 615-259-8487.",
+      "url": "https://www.mnps.org/students-families/handbook/policies-and-procedures"
+    },
+    {
+      "claim": "Metro Council District Lookup.",
+      "url": "https://www.nashville.gov/departments/council"
+    },
+    {
+      "claim": "Tennessee General Assembly Find My Legislator.",
+      "url": "https://wapp.capitol.tn.gov/apps/fml/search"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "TDOE special education administrative complaint: email completed forms to dispute.resolution@tn.gov; violation must have occurred not more than one calendar year before receipt.",
+      "url": "https://www.tn.gov/content/dam/tn/education/forms/AdministrativeComplaintformEnglish.pdf"
+    },
+    {
+      "claim": "Metro Nashville Police non-emergency: 615-862-8600.",
+      "url": "https://www.nashville.gov/departments/police"
+    },
+    {
+      "claim": "Tennessee Child Abuse Hotline 1-877-237-0004, 24 hours a day.",
+      "url": "https://www.tn.gov/dcs/program-areas/child-safety/report-child-abuse.html"
+    },
+    {
+      "claim": "Emergency Hardship Transfers can be requested online (mnps.schoolmint.com) or on a paper form; denied requests can be appealed in writing within 10 days through the portal or by letter to the Office of School Options, 2601 Bransford Avenue.",
+      "url": "https://www.mnps.org/students-families/register-for-school/transfer-requests"
+    },
+    {
+      "claim": "2026-27 Emergency Hardship form: event between July 6, 2026 and April 2, 2027; documented threat to safety (police report, restraining order, MNPS staff documentation) or psychological condition verified by a mental health professional; parent provides transportation; student must keep attending the current school during review.",
+      "url": "https://resources.finalsite.net/images/v1783010770/mnpsorg/rjcxbw4t5a7cpiyotjhn/EmergencyHardshipform_2026_2027_English.pdf"
+    },
+    {
+      "claim": "Students who are victims of a violent crime on school grounds must be offered a different MNPS school, with district transportation.",
+      "url": "https://www.mnps.org/students-families/handbook/policies-and-procedures"
+    },
+    {
+      "claim": "2024-25: Metro Nashville Public Schools reported 280 bullying cases, 144 indicating bullying occurred.",
+      "url": "https://www.tn.gov/content/dam/tn/education/safety/safe_sch/Appendix-2024-25_Bullying_and_Harassment_LEA_Data.pdf"
+    },
+    {
+      "claim": "Yearly bullying compliance reports and LEA data appendices are published by TDOE.",
+      "url": "https://www.tn.gov/education/legal-services/civil-rights/civil-rights-bullying-compliance-report.html"
+    },
+    {
+      "claim": "CDC YRBS H23 (bullied on school property), Nashville: 17.8% (2019), 9.8% (2021), 12.3% (2023), 10.1% (2025); U.S. 19.7% in 2025; Tennessee has no 2025 value.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Procedure 6.304.1p lists civilrightscomplaints@mnps.org for bullying/harassment based on disability (and race, color, national origin, sex); if the principal is involved, report to the civil rights coordinator or Customer Service Center.",
+      "url": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
+    },
+    {
+      "claim": "Policy 6.304: a substantiated charge against a student may be appealed under disciplinary policies; no appeal is described for the complainant.",
+      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+    },
+    {
+      "claim": "Transfer Requests page links the paper Emergency Hardship form (resource-manager link), which opens the 2026-2027 form, and the online portal mnps.schoolmint.com/login.",
+      "url": "https://www.mnps.org/students-families/register-for-school/transfer-requests"
+    },
+    {
+      "claim": "Board of Education page lists nine member districts, each with its own member page.",
+      "url": "https://www.mnps.org/about/board-of-education"
+    },
+    {
+      "claim": "Metro Council page links the Council District Lookup (nashville.maps.arcgis.com, appid d4f2569a11ae474da897e31e09e056a6).",
+      "url": "https://www.nashville.gov/departments/council"
+    },
+    {
+      "claim": "Policy 6.304 (and Tenn. Code 49-6-4503(d)(2)): principal shall immediately notify/inform the parent of a student involved.",
+      "url": "https://www.tn.gov/content/dam/tn/education/safety/bully_harass_educator_guide_complaints.pdf"
+    }
+  ]
+}

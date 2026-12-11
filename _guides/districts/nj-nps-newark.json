@@ -1,0 +1,532 @@
+{
+  "key": "nps-newark",
+  "state_code": "nj",
+  "state_name": "New Jersey",
+  "slug": "nps-newark",
+  "index_label": "Newark Public Schools (NPS)",
+  "district_name": "Newark Public Schools",
+  "alternate_names": [
+    "NPS",
+    "Newark Board of Education",
+    "NBOE"
+  ],
+  "locality": "Newark",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Newark Public Schools (NPS)",
+  "meta_description": "The Newark Public Schools HIB 338 bullying form, the deadlines the school must meet under New Jersey's Anti-Bullying Bill of Rights and NPS Policy 5131.1, and eight steps to escalate if the school doesn't act.",
+  "og_description": "The Newark schools HIB form, the deadlines the school must meet, and every step above the principal. Independent guide for Newark parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Newark Public Schools, New Jersey. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The Newark Public Schools HIB form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected Board of Education and the Commissioner of Education.",
+  "breadcrumb_name": "Newark Public Schools (NPS)",
+  "crumb": "Newark",
+  "eyebrow": "Newark Public Schools · New Jersey",
+  "h1": "How to report bullying in Newark Public Schools",
+  "quick": {
+    "heading": "Report Newark bullying on the state HIB 338 form",
+    "body": "Give the form to your school's anti-bullying specialist or the principal. The school must start investigating within 1 school day and finish within 10 school days, and you get the results in writing.",
+    "buttons": [
+      {
+        "label": "HIB 338 form (PDF)",
+        "href": "https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf"
+      },
+      {
+        "label": "Find your school's specialist",
+        "href": "https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "The form is in Spanish, Portuguese, Haitian Creole, Arabic and other languages on the <a href=\"https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml\" rel=\"noopener\">state HIB page for families</a>. NPS harassment, intimidation and bullying office: 862-810-8180."
+  },
+  "steps_heading": "The Newark Public Schools escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · anti-bullying specialist",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, the principal or your school's anti-bullying specialist and ask what will change. Every Newark school has one; <a href=\"https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/\" rel=\"noopener\">find yours</a>. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "HIB 338 form → anti-bullying specialist or principal",
+      "blocks": [
+        {
+          "ul": [
+            "Give the state <a href=\"https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf\" rel=\"noopener\">HIB 338 Form for Families</a> to the anti-bullying specialist or the principal. Keep a copy.",
+            "You can report anonymously, but no student can be disciplined on an anonymous report alone.",
+            "If the bullying is sex-based, also tell the NPS Title IX office: StudentTitleIX@nps.k12.nj.us, 862-810-8180 ext. 8633.",
+            "File a new form for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · N.J.S.A. 18A:37-15 · NPS Policy 5131.1",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you about the report",
+                "No set deadline. The principal must keep a written record of when and how you were told"
+              ],
+              [
+                "Start the investigation, led by the anti-bullying specialist",
+                "1 school day after the report"
+              ],
+              [
+                "Finish the investigation",
+                "10 school days after the written report"
+              ],
+              [
+                "Send the results to the Superintendent",
+                "2 school days after it finishes"
+              ],
+              [
+                "Report the results to the Board of Education",
+                "The next Board meeting"
+              ],
+              [
+                "Tell you the results in writing: what was investigated, whether it was found to be HIB, and any discipline or services",
+                "5 school days after the Board gets the report"
+              ],
+              [
+                "Board decision to affirm, reject or change the Superintendent's decision, in writing",
+                "The next Board meeting after it gets the report"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "If the principal decides early on that the report is not HIB, the Superintendent can still order an investigation. Policy 5131.1 lists schedule changes, extra supervision and counseling as supports the school can put in place."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: HIB report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL] and [ANTI-BULLYING SPECIALIST],\n\nOn [DATE] I reported harassment, intimidation and bullying of my child, [NAME], on the HIB 338 form. Under N.J.S.A. 18A:37-15 and Board Policy 5131.1, please confirm by email:\n\n1. The date the investigation started and who is leading it.\n2. Whether anyone decided this is not HIB without investigating.\n3. What is in place now to keep [NAME] safe.\n4. The Board meeting date at which the results will be reported.\n\nThe investigation is due within 10 school days of my written report.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "10 school days pass with no word, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "District HIB office · Ombudsman · County Office of Education",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>NPS harassment, intimidation and bullying office</strong>, run by the District Anti-Bullying Coordinator, 765 Broad Street: 862-810-8180.",
+            "<strong>Office of the Ombudsman</strong>, confidential and neutral, reports to the Superintendent: 973-733-6167 ext. 8244. It helps resolve problems but does not investigate.",
+            "<strong>Essex County Office of Education</strong> (state Department of Education), 60 Nelson Place, Newark: 973-621-2750. Takes written complaints that the school broke the bullying law.",
+            "<strong>State School Climate Coordinator</strong> for questions about the law: HIB@doe.nj.gov, 609-376-9109."
+          ]
+        }
+      ],
+      "move_on": "you get written results you disagree with, or the school misses its deadlines."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "Board of Education · Commissioner · Appellate Division",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Newark Board of Education hearing</strong>",
+                "Written request to the Board Secretary, 765 Broad Street. Held in closed session",
+                "60 calendar days after you get the written results",
+                "Hearing within 10 days of your request (the state rule says 10 business days). Written decision at the next Board meeting"
+              ],
+              [
+                "<strong>Commissioner of Education</strong>",
+                "<a href=\"https://www.nj.gov/education/cd/forms/\" rel=\"noopener\">Pro se petition of appeal</a> to the Office of Controversies and Disputes: ControversiesDisputesFilings@doe.nj.gov, questions 609-376-9079",
+                "90 days after the Board's decision",
+                "None set. Contested cases go to a hearing at the Office of Administrative Law"
+              ],
+              [
+                "<strong>Appellate Division of the Superior Court</strong>",
+                "Clerk's office: 609-292-4822",
+                "45 days after you receive the Commissioner's decision",
+                "None set"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A principal's early decision that a report is not HIB can also be appealed to the Board and then the Commissioner."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Newark Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The nine members of the <strong>Newark Board of Education</strong> are elected by Newark voters for three-year terms, with elections every April. The Board sets the bullying policy and hears bullying appeals."
+        },
+        {
+          "ul": [
+            "<a href=\"https://www.nps.k12.nj.us/board-of-education/members/\" rel=\"noopener\">See all Board members</a>. Board meeting notices: npsboardrelations@nps.k12.nj.us.",
+            "<a href=\"https://www.nps.k12.nj.us/board-of-education/meetings/public-participation-request/\" rel=\"noopener\">Register to speak</a> at a monthly Board meeting at least 5 calendar days before. Speakers get 3 minutes and may not name district employees."
+          ]
+        },
+        {
+          "p": "Newark is split between legislative <a href=\"https://www.njleg.state.nj.us/districts/28\" rel=\"noopener\">District 28</a> and <a href=\"https://www.njleg.state.nj.us/districts/29\" rel=\"noopener\">District 29</a>. <a href=\"https://www.njleg.state.nj.us/district-map\" rel=\"noopener\">Find your district by address</a>. Their senators and Assembly members oversee the state Department of Education."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex, disability or another protected trait.</strong> File with the <a href=\"https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/learn-how-to-file-a-complaint/\" rel=\"noopener\">New Jersey Division on Civil Rights</a> within 180 days (833-653-2748), or in Superior Court within 2 years. You can also file with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.nj.gov/education/specialed/policy/disputeresolution/\" rel=\"noopener\">state special education complaint</a> within 1 year: specialeducationcomplaints@doe.nj.gov. Decision due in 60 days.",
+            "<strong>A staff member hurt or abused your child.</strong> State child abuse hotline, 24 hours: 1-877-652-2873 (1-877-NJ ABUSE). Sex-based misconduct by staff: EmployeeTitleIX@nps.k12.nj.us, 973-733-6950.",
+            "<strong>Threats or assault.</strong> Call 911."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Newark Enrolls transfer",
+      "blocks": [
+        {
+          "p": "Newark Enrolls takes transfer requests for safety concerns."
+        },
+        {
+          "ul": [
+            "Submit it in <a href=\"https://newarkenrolls.schoolmint.net/signin\" rel=\"noopener\">SchoolMint</a>; your current school can help.",
+            "An Assistant Superintendent decides. Transfers are not guaranteed, and no decision deadline is published.",
+            "Questions: NewarkEnrolls@nps.k12.nj.us or 973-733-7333."
+          ]
+        },
+        {
+          "p": "<a href=\"https://newarkenrolls.org/faqs/\" rel=\"noopener\">Newark Enrolls transfer FAQ ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in Newark schools getting better or worse?",
+    "verdict": "Better than before the pandemic, and well below the country. About 1 in 8 Newark high schoolers said they were bullied at school in 2025, down from 15.5% in 2019.",
+    "tiles": [
+      {
+        "label": "Since 2019",
+        "value": "↓ to 11.8%",
+        "detail": "of high schoolers say they were bullied at school, down from 15.5%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "About level",
+        "detail": "12.4% in 2023, 11.8% in 2025. The 9.0% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally, 16.9% in New York City, 10.8% in Chicago, 10.1% in Boston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Newark and four comparisons, 2019 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Newark's series starts in 2019, and New Jersey has no state figure after 2019. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Newark was 15.5% in 2019, dipped to 9.0% in 2021, and was 12.4% in 2023 and 11.8% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Chicago 10.8% and Boston 10.1%.",
+      "series": [
+        {
+          "k": "Newark",
+          "me": 1,
+          "v": [
+            15.5,
+            9.0,
+            12.4,
+            11.8
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Chicago",
+          "v": [
+            12.0,
+            8.2,
+            12.6,
+            10.8
+          ]
+        },
+        {
+          "k": "Boston",
+          "v": [
+            11.2,
+            6.0,
+            9.7,
+            10.1
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.nps.k12.nj.us/wp-content/uploads/2020/08/5131-1-Harassment-Intimidation-and-Bullying.pdf\" rel=\"noopener\"><strong>Newark Board Policy 5131.1</strong></a>, Harassment, Intimidation and Bullying: the deadlines in step 3 and the Board hearing in step 5.",
+    "<a href=\"https://pub.njleg.state.nj.us/Bills/2020/PL21/338_.PDF\" rel=\"noopener\"><strong>Anti-Bullying Bill of Rights Act, N.J.S.A. 18A:37-13 to 37-17</strong></a> (as amended in 2022): the state law behind every Newark deadline, the Board hearing and the 90-day appeal to the Commissioner.",
+    "<a href=\"https://www.nj.gov/education/code/current/title6a/chap16.pdf\" rel=\"noopener\"><strong>N.J.A.C. 6A:16-7.7</strong></a>: the state rule that sets the 60-day window to ask for a Board hearing.",
+    "<a href=\"https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/\" rel=\"noopener\"><strong>New Jersey Law Against Discrimination</strong></a>: covers bias-based bullying in public schools, enforced by the Division on Civil Rights.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions Newark parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in Newark schools anonymously?",
+      "a": "Yes. Policy 5131.1 allows anonymous reports, but no student can be formally disciplined on an anonymous report alone, and the school can't send you the results."
+    },
+    {
+      "q": "The school says it isn't bullying and won't investigate. What can I do?",
+      "a": "A principal can decide early that a report falls outside the HIB definition, but the HIB 338 form must still be sent to the Superintendent, who can order an investigation. You can appeal that decision to the Board and then the Commissioner."
+    },
+    {
+      "q": "Does the school have to act on bullying online or off campus?",
+      "a": "Yes, when it substantially disrupts the school or other students' rights. The state definition and Policy 5131.1 cover electronic communication and off-campus acts that a school employee learns about."
+    },
+    {
+      "q": "Is Newark still under state control?",
+      "a": "No. The State Board of Education returned full local control on July 1, 2020, 25 years after the 1995 state takeover. The elected Board now runs the district and decides bullying appeals."
+    }
+  ],
+  "sources": "Newark Public Schools <a href=\"https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/\" rel=\"noopener\">HIB page</a>, <a href=\"https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/\" rel=\"noopener\">anti-bullying specialists</a>, Board Policy 5131.1, <a href=\"https://www.nps.k12.nj.us/title-ix/\" rel=\"noopener\">Title IX</a>, <a href=\"https://www.nps.k12.nj.us/departments/office-ombudsman/\" rel=\"noopener\">Ombudsman</a> and <a href=\"https://www.nps.k12.nj.us/board-of-education/\" rel=\"noopener\">Board of Education</a> pages. <a href=\"https://newarkenrolls.org/faqs/\" rel=\"noopener\">Newark Enrolls</a>. New Jersey Department of Education <a href=\"https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml\" rel=\"noopener\">HIB information for families</a>, <a href=\"https://www.nj.gov/education/cd/\" rel=\"noopener\">Office of Controversies and Disputes</a> and <a href=\"https://www.nj.gov/education/about/counties/\" rel=\"noopener\">County Offices of Education</a>. P.L. 2021, c. 338 and N.J.A.C. 6A:16. New Jersey <a href=\"https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/learn-how-to-file-a-complaint/\" rel=\"noopener\">Division on Civil Rights</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Board hearing timing: state law and Policy 5131.1 say the hearing is held within 10 days of the request; N.J.A.C. 6A:16-7.7 says 10 business days. The page shows both.",
+    "State law requires each district to offer an online version of the HIB 338 form for parents. No NPS online form was found; the district's HIB page links only the state PDFs.",
+    "No direct phone or email for the Board Secretary was found; the page gives the central office address for hearing requests.",
+    "Whether Newark Board members are elected citywide (at-large) was not confirmed on an official page, so the page does not say."
+  ],
+  "facts": [
+    {
+      "claim": "NPS HIB page: department at 765 Broad Street, Newark; department phone 862-810-8180; links Policy 5131.1 and the NJDOE HIB 338 Form for Families in several languages; parents should file the HIB complaint form with the Anti-Bullying Specialist.",
+      "url": "https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/"
+    },
+    {
+      "claim": "NPS lists a District Anti-Bullying Coordinator and the HIB specialists for each school.",
+      "url": "https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/"
+    },
+    {
+      "claim": "HIB 338 Form for Families/Caregivers is available in English, Arabic, Chinese, Gujarati, Haitian Creole, Korean, Polish, Portuguese, Russian, Spanish and Vietnamese; completed forms go to the school.",
+      "url": "https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml"
+    },
+    {
+      "claim": "HIB 338 Form for Families (English).",
+      "url": "https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf"
+    },
+    {
+      "claim": "Policy 5131.1: reports may be anonymous but no formal discipline solely on an anonymous report; School Anti-Bullying Specialist leads investigations.",
+      "url": "https://www.nps.k12.nj.us/wp-content/uploads/2020/08/5131-1-Harassment-Intimidation-and-Bullying.pdf"
+    },
+    {
+      "claim": "Policy 5131.1: investigation initiated within one school day, completed within 10 school days of the written report; results to Superintendent within two school days; to the Board by the next regular meeting; parents told in writing within 5 school days after results are reported to the Board.",
+      "url": "https://www.nps.k12.nj.us/wp-content/uploads/2020/08/5131-1-Harassment-Intimidation-and-Bullying.pdf"
+    },
+    {
+      "claim": "Policy 5131.1: parent may request a Board hearing, filed with the board secretary within 60 calendar days of receiving the written information; hearing within 10 days; executive session; Board decision at next meeting; appeal to the Commissioner within 90 days.",
+      "url": "https://www.nps.k12.nj.us/wp-content/uploads/2020/08/5131-1-Harassment-Intimidation-and-Bullying.pdf"
+    },
+    {
+      "claim": "Policy 5131.1 remedial measures include modifications of schedules, supervision and counseling; covers off-grounds incidents when a school employee is made aware; adopted by the Board May 28, 2019. The posted policy has no provision on preliminary determinations or an online parent form.",
+      "url": "https://www.nps.k12.nj.us/wp-content/uploads/2020/08/5131-1-Harassment-Intimidation-and-Bullying.pdf"
+    },
+    {
+      "claim": "N.J.S.A. 18A:37-15 as amended: principal must inform parents and keep a written record of the date, time and manner of notification; written report on a numbered DOE form; district must provide an online form for parents; superintendent may require investigation after a preliminary 'outside the definition' determination.",
+      "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/338_.PDF"
+    },
+    {
+      "claim": "N.J.S.A. 18A:37-15 as amended: investigation within one school day, completed within 10 school days; results to superintendent within two school days; to board by next meeting; written information to parents within 5 school days; hearing within 10 days of request; board decision at next meeting; appeal to Commissioner within 90 days; DCR complaint within 180 days.",
+      "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/338_.PDF"
+    },
+    {
+      "claim": "N.J.A.C. 6A:16-7.7: Board hearing request filed with the board secretary within 60 calendar days; hearing within 10 business days; preliminary 'outside scope' determinations may be appealed to the board and then the Commissioner.",
+      "url": "https://www.nj.gov/education/code/current/title6a/chap16.pdf"
+    },
+    {
+      "claim": "NJDOE: County Office of Education can be contacted to file a written complaint when a school has not complied with the ABR; complaint should state issues, actions taken and expected resolution.",
+      "url": "https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml"
+    },
+    {
+      "claim": "NJDOE School Climate State Coordinator: HIB@doe.nj.gov, (609) 376-9109.",
+      "url": "https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml"
+    },
+    {
+      "claim": "NJDOE appeal steps: Board hearing, Commissioner within 90 days, then Appellate Division; Appellate Division Clerk's Office (609) 292-4822; bias-based HIB complaint to DCR within 180 days or Superior Court alternative.",
+      "url": "https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml"
+    },
+    {
+      "claim": "Essex County Office of Education, 60 Nelson Place, 1st floor South, Newark; phone (973) 621-2750.",
+      "url": "https://www.nj.gov/education/about/counties/"
+    },
+    {
+      "claim": "Office of Controversies and Disputes: 609-376-9079; ControversiesDisputesFilings@doe.nj.gov for electronic filings; hearings arranged at the Office of Administrative Law.",
+      "url": "https://www.nj.gov/education/cd/"
+    },
+    {
+      "claim": "Pro Se Petition of Appeal form.",
+      "url": "https://www.nj.gov/education/cd/forms/"
+    },
+    {
+      "claim": "NPS Office of the Ombudsman: 765 Broad Street, 973-733-6167 x 8244; confidential, neutral, reports to the Superintendent; does not conduct formal investigations.",
+      "url": "https://www.nps.k12.nj.us/departments/office-ombudsman/"
+    },
+    {
+      "claim": "NPS Title IX: TitleIX@nps.k12.nj.us and EmployeeTitleIX@nps.k12.nj.us, 973-733-6950; student-to-student StudentTitleIX@nps.k12.nj.us, 862-810-8180 ext. 8633.",
+      "url": "https://www.nps.k12.nj.us/title-ix/"
+    },
+    {
+      "claim": "NPS contact: (973) 733-7333, hello@nps.k12.nj.us; central office 765 Broad Street.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/"
+    },
+    {
+      "claim": "Board of Education: nine elected members; elections once a year in April; three-year terms; register to speak five calendar days before; three-minute limit; naming district employees may be grounds to be asked to leave.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/"
+    },
+    {
+      "claim": "Board meeting notices: npsboardrelations@nps.k12.nj.us; speaker sign-up link.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/meetings/"
+    },
+    {
+      "claim": "List of current Board members.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/members/"
+    },
+    {
+      "claim": "State Board of Education returned full local control to Newark on July 1, 2020; state took control July 5, 1995; two-year transition plan began in 2018.",
+      "url": "https://www.nj.gov/education/news/2020/Murphy%20Administration%20Announces%20Newark%20School%20District%20Return%20to%20Full%20Local%20Control.pdf"
+    },
+    {
+      "claim": "NJ Legislature district list: Newark is in Districts 28 (Essex and Union) and 29 (Essex and Hudson).",
+      "url": "https://www.njleg.state.nj.us/api/districts"
+    },
+    {
+      "claim": "District 29 page lists one senator and two Assembly members with Newark offices.",
+      "url": "https://www.njleg.state.nj.us/districts/29"
+    },
+    {
+      "claim": "DCR: 1-833-NJDCR4U (833-653-2748); complaints must allege a LAD violation within the past 180 days; Superior Court within the 2-year statute of limitations.",
+      "url": "https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/learn-how-to-file-a-complaint/"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Special education complaint investigation requests emailed to specialeducationcomplaints@doe.nj.gov.",
+      "url": "https://www.nj.gov/education/specialed/policy/disputeresolution/"
+    },
+    {
+      "claim": "State special education complaint must allege a violation not more than one year before OSE receives it; decision within 60 calendar days.",
+      "url": "https://www.nj.gov/education/specialed/policy/disputeresolution/Files%20(docs%20and%20images)/SpecialEducationComplaintInvestigationPamphlet.pdf"
+    },
+    {
+      "claim": "Child Abuse/Neglect Hotline 1-877-NJ ABUSE (652-2873), 24/7.",
+      "url": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/"
+    },
+    {
+      "claim": "IAIU investigates allegations of child abuse and neglect in settings including schools.",
+      "url": "https://www.nj.gov/dcf/divisions-offices/iaiu/"
+    },
+    {
+      "claim": "Transfer applications available for safety concerns; submit in SchoolMint with help from current school; not guaranteed; school clerk notifies; final decision by the Assistant Superintendent.",
+      "url": "https://newarkenrolls.org/faqs/"
+    },
+    {
+      "claim": "Newark Enrolls contact: (973) 733-7333, NewarkEnrolls@nps.k12.nj.us.",
+      "url": "https://newarkenrolls.org/contact/"
+    },
+    {
+      "claim": "CDC YRBS H23 Newark (NW): 15.5 (2019), 9.0 (2021), 12.4 (2023), 11.8 (2025); New Jersey has only 2019 among these years.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Appellate Division: state agency appeals must be filed within 45 days after notice of the agency's decision is received.",
+      "url": "https://www.njcourts.gov/self-help/appeals/guide"
+    },
+    {
+      "claim": "NJ Legislature district map: find your district by entering your address.",
+      "url": "https://www.njleg.state.nj.us/district-map"
+    },
+    {
+      "claim": "NPS HIB department head is the District Anti-Bullying Coordinator (same person on both pages); department phone 862-810-8180, 765 Broad Street.",
+      "url": "https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/"
+    },
+    {
+      "claim": "Board meetings are held monthly; speakers register five calendar days before; three-minute limit.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/"
+    },
+    {
+      "claim": "Newark Enrolls FAQ links SchoolMint at newarkenrolls.schoolmint.net/signin; transfer requests for safety concerns submitted in SchoolMint.",
+      "url": "https://newarkenrolls.org/faqs/"
+    },
+    {
+      "claim": "HIB 338 Form for Families: investigation completed not later than 10 school days from the written report.",
+      "url": "https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf"
+    }
+  ]
+}

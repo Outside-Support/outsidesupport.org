@@ -1,0 +1,604 @@
+{
+  "key": "sps-seattle",
+  "state_code": "wa",
+  "state_name": "Washington",
+  "slug": "sps-seattle",
+  "index_label": "SPS (Seattle Public Schools)",
+  "district_name": "Seattle Public Schools",
+  "alternate_names": [
+    "SPS",
+    "Seattle School District No. 1",
+    "Seattle School Board"
+  ],
+  "locality": "Seattle",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Seattle Public Schools (SPS)",
+  "meta_description": "The SPS HIB Incident Reporting Form, the deadlines the school must meet under Procedure 3207SP, and eight steps to escalate if Seattle Public Schools doesn't act, up to the elected School Board and the state.",
+  "og_description": "The SPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Seattle parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Seattle Public Schools, Washington. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The SPS HIB reporting form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected School Board.",
+  "breadcrumb_name": "SPS (Seattle Public Schools)",
+  "crumb": "SPS",
+  "eyebrow": "Seattle Public Schools · Washington",
+  "h1": "How to report bullying in Seattle Public Schools",
+  "quick": {
+    "heading": "Report SPS bullying to the principal and the Office of Student Civil Rights",
+    "body": "Anyone can report, verbally or in writing, and you can stay anonymous. The school has to tell families within 2 school days, generally finish investigating within 5 school days, and give you the result within 2 school days after that.",
+    "buttons": [
+      {
+        "label": "HIB reporting form (PDF)",
+        "href": "https://www.seattleschools.org/wp-content/uploads/2023/02/HIB-Incident-Reporting-English-ADA.pdf"
+      },
+      {
+        "label": "Discrimination complaint",
+        "href": "https://www.seattleschools.org/resources/discrimination-complaint/"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or email oscr@seattleschools.org or call the HIB Compliance Officer at 206-252-0306. The form comes in 10 languages on the <a href=\"https://www.seattleschools.org/departments/student-civil-rights/hib/\" rel=\"noopener\">SPS HIB page</a>."
+  },
+  "steps_heading": "The SPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal or assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, the principal or an assistant principal and ask what will change. SPS staff must try to resolve it right away. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or the school's attempt to fix it doesn't work."
+    },
+    {
+      "title": "File the HIB form",
+      "toc": "File the HIB form",
+      "who": "HIB Incident Reporting Form → principal and OSCR",
+      "blocks": [
+        {
+          "ul": [
+            "Fill in the <a href=\"https://www.seattleschools.org/wp-content/uploads/2023/02/HIB-Incident-Reporting-English-ADA.pdf\" rel=\"noopener\">SPS HIB Incident Reporting Form</a> and give it to the principal and to the Office of Student Civil Rights (OSCR): oscr@seattleschools.org, 206-252-0306. A written form starts the official HIB investigation.",
+            "If the bullying targets race, sex, disability, sexual orientation, gender identity or another protected class, say so. OSCR then also runs a discrimination investigation. Sexual harassment: Title IX Office, title.ix@seattleschools.org, 206-252-0367.",
+            "File a new form for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Superintendent Procedure 3207SP",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell the families involved that a complaint was received",
+                "2 school days after the form"
+              ],
+              [
+                "Keep the students apart and put a safety plan in place if needed",
+                "While the investigation runs"
+              ],
+              [
+                "Finish investigating",
+                "Generally 5 school days from the report. If longer, weekly updates to you"
+              ],
+              [
+                "Tell you the result and how to appeal",
+                "2 school days after the investigation is done"
+              ],
+              [
+                "Start corrective measures for the student who bullied",
+                "5 school days after families are told the outcome"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "If the bullying threatens your child's health and safety, the HIB Compliance Officer must meet with you to build a safety plan. If your child has an IEP or 504 plan and the bullying is proven, the school must convene that team."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: HIB report (SPS Procedure 3207SP) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed an HIB Incident Reporting Form about my child, [NAME], under Superintendent Procedure 3207SP. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. What is in place now to keep [NAME] away from the student(s) involved, and the safety plan.\n3. The date I will receive the result. The investigation is due generally within 5 school days of my report, and the result within 2 school days after that, with weekly updates if it takes longer.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]\n\ncc: Office of Student Civil Rights, oscr@seattleschools.org"
+          }
+        }
+      ],
+      "move_on": "5 school days pass with no result or update, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Office of Student Civil Rights · Ombudsperson",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Office of Student Civil Rights (HIB Compliance Officer).</strong> It gets every HIB form, oversees school investigations and steps in when a school can't resolve a case: 206-252-0306, oscr@seattleschools.org.",
+            "<strong>SPS Office of the Ombudsperson</strong>, a neutral office for problems you've already raised with the school: 206-252-0529, Ombudsman@seattleschools.org. <a href=\"https://www.seattleschools.org/departments/ombudsperson/\" rel=\"noopener\">Ombuds office page</a>.",
+            "<strong>SaferWatch tip line</strong> for threats, anonymous, 24 hours: call or text 206-222-4357. <a href=\"https://www.seattleschools.org/departments/safety-security/student-and-school-safety/\" rel=\"noopener\">Tip line page</a>."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a result you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "Two district levels · State complaint after that",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>1. HIB Compliance Officer</strong>",
+                "Written notice to OSCR. An independent hearing examiner decides if the Compliance Officer helped investigate",
+                "5 school days after the written decision",
+                "5 school days"
+              ],
+              [
+                "<strong>2. Superintendent or designee</strong>",
+                "Written notice filed with OSCR. Decided on the record",
+                "5 school days after the level 1 decision",
+                "Review within 10 school days, then a written decision within 5. Final for the district"
+              ],
+              [
+                "<strong>Discrimination complaint</strong> (protected class)",
+                "To OSCR or any principal, on the <a href=\"https://www.seattleschools.org/wp-content/uploads/2025/01/Discrimination-Complaint-Form.pdf\" rel=\"noopener\">SPS complaint form</a> or by email",
+                "1 year after the incident",
+                "30 calendar days"
+              ],
+              [
+                "<strong>Discrimination appeal</strong>",
+                "To the School Board, in writing to the Superintendent's Office. A hearing examiner holds a hearing; the Board decides",
+                "10 calendar days after the district's response",
+                "30 calendar days"
+              ],
+              [
+                "<strong>OSPI discrimination complaint</strong>",
+                "OSPI Equity and Civil Rights Office: Equity@k12.wa.us",
+                "20 calendar days after the appeal decision",
+                "None published"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "You can appeal whether bullying happened, not the other student's discipline. The SPS notice to families also mentions a School Board appeal after the Superintendent, so ask OSCR in writing whether one is open to you. OSPI does not investigate bullying that is not discrimination. If the superintendent or School Board willfully ignored the state bullying law, you can file a <a href=\"https://ospi.k12.wa.us/educator-support/educator-conduct/state-law-noncompliance-complaints\" rel=\"noopener\">state-law noncompliance complaint</a> with OSPI (OLA@k12.wa.us) within 30 calendar days of the district's final decision."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Seattle School Board · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Seattle School Board</strong> has seven directors elected citywide for four-year terms, each living in one of seven director districts. It adopts Policy 3207 and hires the Superintendent."
+        },
+        {
+          "ul": [
+            "<a href=\"https://www.seattleschools.org/about/school-board/meet-the-board/\" rel=\"noopener\">Find your director</a>. Email all directors at schoolboard@seattleschools.org and name your director district or school.",
+            "<a href=\"https://www.seattleschools.org/about/school-board/public-testimony/\" rel=\"noopener\">Sign up to testify</a> at a regular Board meeting. Sign-up usually opens 8 a.m. the Monday before; the first 25 get 2 minutes each."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://app.leg.wa.gov/districtfinder\" rel=\"noopener\">state representatives and senator</a> wrote the Washington bullying law and oversee OSPI."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days (Seattle office: 206-607-1600), or the <a href=\"https://www.hum.wa.gov/public-accommodation-pa\" rel=\"noopener\">Washington State Human Rights Commission</a> within 6 months (800-233-3247).",
+            "<strong>Your child has an IEP.</strong> Mail or fax a <a href=\"https://ospi.k12.wa.us/student-success/special-education/dispute-resolution/file-community-complaint\" rel=\"noopener\">special education community complaint</a> to OSPI within 1 year. OSPI decides within 60 days.",
+            "<strong>Free state help.</strong> Education Ombuds: 1-866-297-2597, oeoinfo@gov.wa.gov or the <a href=\"https://ofmwa.servicenowservices.com/oeo\" rel=\"noopener\">online form</a>.",
+            "<strong>A certified educator is involved.</strong> Put the complaint in writing to SPS. OSPI's Office of Professional Practices can act on the educator's certificate: 360-725-6130, OPP@k12.wa.us.",
+            "<strong>Threats or assault.</strong> Call 911. Seattle Police non-emergency: 206-625-5011."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Transfer appeal",
+      "blocks": [
+        {
+          "p": "Outside the yearly school choice window, a bullied student moves through a transfer appeal."
+        },
+        {
+          "ul": [
+            "Meet the principal. A complete appeal has your written statement, the online Transfer Appeal Form and the Principal Review Form, which goes to transferappeal@seattleschools.org.",
+            "A panel meets weekly. Bullying or safety appeals may take two weeks or more, then about a week to move.",
+            "No placement in full or waitlisted schools; bus service isn't guaranteed. Keep your child attending meanwhile. Enrollment: 206-252-0760."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.seattleschools.org/enroll/forms/\" rel=\"noopener\">SPS transfer appeal process and forms ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in SPS getting better or worse?",
+    "verdict": "About the same as in 2011, and below the country. About 1 in 7 Seattle high schoolers said they were bullied at school in 2025 (14.0%), down from 15.1% in 2023 and close to 14.2% in 2011.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "About the same",
+        "detail": "14.0% of high schoolers say they were bullied at school, against 14.2% in 2011. The high was 15.1% in 2023"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 15.1%",
+        "detail": "to 14.0% in 2025. The 8.4% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally and 16.0% in Los Angeles; 10.2% in San Francisco"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Seattle and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Seattle has no 2015 or 2017 survey, and the survey has no Washington state figure. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Seattle was 14.2% in 2011, 12.4% in 2013, 14.6% in 2019, dipped to 8.4% in 2021, and was 15.1% in 2023 and 14.0% in 2025. The United States was 19.7% in 2025, Los Angeles 16.0%, Chicago 10.8% and San Francisco 10.2%.",
+      "series": [
+        {
+          "k": "Seattle",
+          "me": 1,
+          "v": [
+            14.2,
+            12.4,
+            14.6,
+            8.4,
+            15.1,
+            14.0
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "San Francisco",
+          "v": [
+            10.6,
+            13.0,
+            14.3,
+            8.6,
+            11.0,
+            10.2
+          ]
+        },
+        {
+          "k": "Chicago",
+          "v": [
+            12.8,
+            13.0,
+            12.0,
+            8.2,
+            12.6,
+            10.8
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092\" rel=\"noopener\"><strong>SPS Procedure 3207SP</strong></a> and <a href=\"https://www.seattleschools.org/wp-content/uploads/2026/08/3207.pdf?ver=1786124518\" rel=\"noopener\">Policy 3207</a>: the deadlines in step 3 and the appeals in step 5.",
+    "<a href=\"https://www.seattleschools.org/wp-content/uploads/2026/07/discrimination_complaint_procedures_english.pdf\" rel=\"noopener\"><strong>SPS Discrimination Complaint Procedure</strong></a> and <a href=\"https://www.seattleschools.org/wp-content/uploads/2021/08/3210SP.pdf\" rel=\"noopener\">Superintendent Procedure 3210SP</a>: the protected-class complaint and appeals.",
+    "<a href=\"https://app.leg.wa.gov/RCW/default.aspx?cite=28A.600.477\" rel=\"noopener\"><strong>RCW 28A.600.477</strong></a>: the Washington bullying law.",
+    "<a href=\"https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1296-S.SL.pdf\" rel=\"noopener\"><strong>ESHB 1296 (2025)</strong></a>: the OSPI complaint against a superintendent or board that willfully ignores the bullying law.",
+    "<strong>Title VI, Title IX, Section 504</strong> and the <strong>Washington Law Against Discrimination</strong>: harassment based on protected traits."
+  ],
+  "faq_heading": "Questions SPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in SPS anonymously?",
+      "a": "Yes. You can report anonymously, or confidentially so your name is kept from the other students. No student can be disciplined on that report alone, but the school can increase supervision."
+    },
+    {
+      "q": "Will SPS tell me how the other student was disciplined?",
+      "a": "Usually not. Student records are confidential, so the principal may only tell you about a directive your child needs to know, such as a no-contact order."
+    },
+    {
+      "q": "Is there a deadline to file an HIB complaint?",
+      "a": "Yes, one year from the incident, unless SPS told you the problem was fixed when it wasn't or withheld information the law required."
+    },
+    {
+      "q": "What if a teacher or another adult is bullying my child?",
+      "a": "The SPS bullying procedure covers only student-to-student bullying. Reports about staff go to the district's Human Resources Department, and sexual harassment by staff to the Title IX Office at 206-252-0367."
+    }
+  ],
+  "sources": "SPS <a href=\"https://www.seattleschools.org/departments/student-civil-rights/hib/\" rel=\"noopener\">HIB page</a>, <a href=\"https://www.seattleschools.org/about/our-schools-protect-students-from-hib/\" rel=\"noopener\">HIB notice to families</a>, Policy 3207 and Procedure 3207SP, <a href=\"https://www.seattleschools.org/resources/discrimination-complaint/\" rel=\"noopener\">discrimination complaint page</a>, <a href=\"https://www.seattleschools.org/enroll/find-your-school/school-assignment/\" rel=\"noopener\">school assignment page</a> and <a href=\"https://www.seattleschools.org/about/school-board/\" rel=\"noopener\">School Board</a> pages. OSPI <a href=\"https://ospi.k12.wa.us/student-success/health-safety/school-safety-center/harassment-intimidation-and-bullying-hib\" rel=\"noopener\">HIB page</a> and <a href=\"https://ospi.k12.wa.us/policy-funding/equity-and-civil-rights/complaints-and-concerns-about-discrimination\" rel=\"noopener\">discrimination complaint page</a>. <a href=\"https://app.leg.wa.gov/RCW/default.aspx?cite=28A.600.477\" rel=\"noopener\">RCW 28A.600.477</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "SPS pages disagree on the second HIB appeal. Procedure 3207SP (revised April 2024, the version linked from the SPS policy page) sends it to the Superintendent or designee through OSCR and makes that decision final. The SPS HIB department page says the second appeal goes to a \"Disciplinary Appeal Council\", and the HIB notice to families says the superintendent and then the school board. OSPI's HIB page describes the state model, which ends with a school board appeal. The table follows 3207SP and the text tells parents to ask OSCR about a Board appeal.",
+    "SPS discrimination sources differ on who decides the appeal. Superintendent Procedure 3210SP (revised November 2025) sends it to the School Board, filed with the Superintendent as Board secretary, with a hearing examiner and a Board decision in 30 calendar days. The July 2026 SPS complaint procedure sheet calls it an appeal to the Superintendent. The HIB notice says the process will be updated for 2026-27 under ESHB 1296; no newer procedure was found. The page follows 3210SP; deadlines are the same in both.",
+    "The Human Rights Commission 6-month deadline is from its public accommodation page, which lists schools as covered; it does not say how it applies to public school students."
+  ],
+  "facts": [
+    {
+      "claim": "Reports can be made to any staff member, verbally or in writing, using the district reporting form; reports can be anonymous or confidential; no discipline based solely on an anonymous or confidential report.",
+      "url": "https://www.seattleschools.org/about/our-schools-protect-students-from-hib/"
+    },
+    {
+      "claim": "HIB Incident Reporting Form: return to the school principal and the Office of Student Civil Rights by email OSCR@seattleschools.org or mail to PO Box 34165 / MS 33-157, Seattle, WA 98124; questions (206) 252-0306.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2023/02/HIB-Incident-Reporting-English-ADA.pdf"
+    },
+    {
+      "claim": "HIB Incident Reporting Form available in English, Amharic, Arabic, Chinese, Oromo, Somali, Spanish, Tagalog, Tigrigna and Vietnamese; HIB Compliance Officer 206-252-0306, oscr@seattleschools.org, MS 33-157, P.O. Box 34165, Seattle, WA 98124-1165.",
+      "url": "https://www.seattleschools.org/departments/student-civil-rights/hib/"
+    },
+    {
+      "claim": "Report HIB to the school's building leader (principal, assistant principal); if unresolved, file a formal complaint by submitting the HIB form to the principal or OSCR.",
+      "url": "https://www.seattleschools.org/departments/student-civil-rights/hib/"
+    },
+    {
+      "claim": "Staff who first receive a report will attempt to resolve it immediately; if parties are not satisfied, they are given the HIB form, which starts the official HIB investigation.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Within 2 school days after receiving the Incident Reporting Form, the principal or designee notifies the families of the students involved and directs them to the policy and procedure.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "During the investigation staff take reasonable measures to prevent further incidents between the students and implement safety plans if necessary.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Investigation completed generally no later than 5 school days from the initial complaint; if more time is needed, weekly updates to the parent.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "No later than 2 school days after the investigation is completed, the principal responds in writing or verbally with the results and the appeal process.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Corrective measures instituted no more than 5 school days after the families are contacted about the outcome.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Where HIB threatens a targeted student's health and safety, the Compliance Officer facilitates a meeting with the parents to develop a safety plan.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "If allegations are proven that a student with an IEP or 504 plan was the target, the school convenes the IEP or 504 team, regardless of whether the HIB was based on disability.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "If an HIB investigation reveals a potential violation of nondiscrimination Policy 3210, the complaint proceeds under both procedures and the discrimination timeline applies.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Discrimination complaints: district must respond in writing within 30 calendar days; complaints within one year; appeal to the Superintendent within 10 calendar days, neutral hearing examiner, decision within 30 calendar days; OSPI complaint within 20 calendar days by Equity@k12.wa.us, fax (360) 664-2967.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/07/discrimination_complaint_procedures_english.pdf"
+    },
+    {
+      "claim": "SPS Discrimination Complaint Form; complaints can also be emailed to oscr@seattleschools.org or any school principal.",
+      "url": "https://www.seattleschools.org/resources/discrimination-complaint/"
+    },
+    {
+      "claim": "Title IX Coordinator: 206-252-0367, title.ix@seattleschools.org.",
+      "url": "https://www.seattleschools.org/about/our-schools-protect-students-from-hib/"
+    },
+    {
+      "claim": "HIB Compliance Officer receives copies of all forms, oversees investigations; if the incident cannot be resolved at the school level, the principal requests the Compliance Officer's assistance.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Office of the Ombudsperson is a neutral, confidential alternative dispute resolution office for families who have already contacted the school or department.",
+      "url": "https://www.seattleschools.org/departments/ombudsperson/"
+    },
+    {
+      "claim": "Ombuds Office phone 206-252-0529.",
+      "url": "https://www.seattleschools.org/departments/ombudsperson/contact/"
+    },
+    {
+      "claim": "SPS Ombudsperson email Ombudsman@seattleschools.org.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/07/discrimination_complaint_procedures_english.pdf"
+    },
+    {
+      "claim": "SaferWatch anonymous tip line: submit online or text or call 206-222-HELP (4357), 24/7.",
+      "url": "https://www.seattleschools.org/departments/safety-security/student-and-school-safety/"
+    },
+    {
+      "claim": "Targeted student may appeal to the HIB Compliance Officer within 5 school days of the written decision; independent hearing examiner if the Compliance Officer supported the investigation; decision within 5 school days; no appeal of another student's discipline.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Second appeal to the Superintendent or designee, filed with OSCR on or before the 5th school day after the first appeal decision; review by the 10th school day; written decision within 5 school days of review; final district decision.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "OSPI states that state guidance does not enable it to investigate non-discriminatory HIB concerns.",
+      "url": "https://ospi.k12.wa.us/student-success/health-safety/school-safety-center/harassment-intimidation-and-bullying-hib"
+    },
+    {
+      "claim": "OSPI state-law noncompliance complaints: parents of enrolled students may file after exhausting district procedures; email OLA@k12.wa.us; within 30 calendar days of a final decision.",
+      "url": "https://ospi.k12.wa.us/educator-support/educator-conduct/state-law-noncompliance-complaints"
+    },
+    {
+      "claim": "ESHB 1296: by July 1, 2026 OSPI must establish a process for complaints of willful noncompliance with RCW 28A.600.477 by a superintendent or board; complainants must first exhaust district procedures.",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1296-S.SL.pdf"
+    },
+    {
+      "claim": "Seattle School Board: seven elected directors, four-year terms, representing geographical regions; contact form and director district pages.",
+      "url": "https://www.seattleschools.org/about/school-board/meet-the-board/"
+    },
+    {
+      "claim": "Directors are elected by voters from the entire district but must live within the area assigned to their seat; schoolboard@seattleschools.org; boardoffice@seattleschools.org.",
+      "url": "https://www.seattleschools.org/about/school-board/"
+    },
+    {
+      "claim": "Board responsibilities include hiring and evaluating the Superintendent and establishing policies.",
+      "url": "https://www.seattleschools.org/about/school-board/meet-the-board/"
+    },
+    {
+      "claim": "Public testimony sign-up typically opens 8 a.m. the Monday before each regular meeting; first 25 speakers; 2 minutes each.",
+      "url": "https://www.seattleschools.org/about/school-board/public-testimony/"
+    },
+    {
+      "claim": "Washington State Legislature District Finder.",
+      "url": "https://app.leg.wa.gov/districtfinder"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "OCR office for Washington: Seattle Office, 206-607-1600, OCR.Seattle@ed.gov (office finder, Washington selected).",
+      "url": "https://ocrcas.ed.gov/contact-ocr?field_state_value=691"
+    },
+    {
+      "claim": "Human Rights Commission: public accommodation complaints within six months; schools listed as covered places.",
+      "url": "https://www.hum.wa.gov/public-accommodation-pa"
+    },
+    {
+      "claim": "Human Rights Commission toll-free 800-233-3247.",
+      "url": "https://www.hum.wa.gov/discrimination-complaint"
+    },
+    {
+      "claim": "Special education community complaints: allegations within the past calendar year; must mail or fax; OSPI decision within 60 days; speced@k12.wa.us, 360-725-6075.",
+      "url": "https://ospi.k12.wa.us/student-success/special-education/dispute-resolution/file-community-complaint"
+    },
+    {
+      "claim": "Education Ombuds: 1-866-297-2597, oeoinfo@gov.wa.gov, online intake form.",
+      "url": "https://www.oeo.wa.gov/en/education-issues/bullying-harassment-and-intimidation"
+    },
+    {
+      "claim": "Procedure 3207SP does not cover HIB by staff; allegations involving staff go to the Human Resources Department.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "OSPI Office of Professional Practices: OPP@k12.wa.us, 360-725-6130; complaints about certificated educators are submitted in writing to the local school district.",
+      "url": "https://ospi.k12.wa.us/educator-support/educator-conduct/code-professional-conduct/file-complaint-against-certified-educator"
+    },
+    {
+      "claim": "Seattle Police non-emergency (206) 625-5011.",
+      "url": "https://www.seattle.gov/police/need-help"
+    },
+    {
+      "claim": "Transfer appeals: Principal Review Form to transferappeal@seattleschools.org; Transfer Appeal Form; not granted to over-capacity or waitlisted schools.",
+      "url": "https://www.seattleschools.org/enroll/find-your-school/school-assignment/"
+    },
+    {
+      "claim": "Transfer appeal needs a parent written statement and Principal Review Form; panel meets weekly; bullying or safety appeals may take two or more weeks; a week to facilitate the transfer; transportation not guaranteed; keep student in current school.",
+      "url": "https://www.seattleschools.org/enroll/forms/"
+    },
+    {
+      "claim": "Principal Review Form lists 'Completed HIB process (if applicable)'.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2023/08/Principal-Review-Form-for-Transfer-Appeal_ADA.pdf"
+    },
+    {
+      "claim": "Enrollment phone 206-252-0760.",
+      "url": "https://www.seattleschools.org/enroll/contact-enrollment/"
+    },
+    {
+      "claim": "HIB complaint filing period is one year, not imposed if the district represented the problem was resolved when it was not, or withheld required information.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "Because of student record confidentiality, the principal may not report disciplinary action to the targeted student's parents unless it involves a directive the student must know.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2026/08/3207SP.pdf?ver=1786127092"
+    },
+    {
+      "claim": "RCW 28A.600.477 defines HIB and requires each district to designate a primary contact.",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.600.477"
+    },
+    {
+      "claim": "Seattle H23 values: 14.2 (2011), 12.4 (2013), 14.6 (2019), 8.4 (2021), 15.1 (2023), 14.0 (2025); no Washington state series.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Discrimination complaints within one year; appeal of the district decision to the School Board by written notice to the Superintendent as Board secretary within 10 calendar days; neutral hearing examiner; Board decision within 30 calendar days of the appeal; OSPI complaint within 20 calendar days of the final decision.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/3210SP.pdf"
+    },
+    {
+      "claim": "Superintendent Procedure 3210SP revised and renumbered November 24, 2025; SPS policy page links the 3210SP PDF.",
+      "url": "https://www.seattleschools.org/about/school-board/policies/3210sp-discrimination-complaint-process/"
+    },
+    {
+      "claim": "SPS policy page for 3207SP links the 2026/08 PDF; latest revision April 3, 2024.",
+      "url": "https://www.seattleschools.org/about/school-board/policies/3207sp-prohibition-of-harassment-intimidation-or-bullying-students/"
+    },
+    {
+      "claim": "SPS HIB notice: appeal to the superintendent or designee and then to the school board; discrimination complaint process to be updated for 2026-27 under ESHB 1296.",
+      "url": "https://www.seattleschools.org/about/our-schools-protect-students-from-hib/"
+    },
+    {
+      "claim": "State law noncompliance complaints list RCW 28A.600.477 (HIB) as a covered law; no OSPI decision timeline is published.",
+      "url": "https://ospi.k12.wa.us/educator-support/educator-conduct/state-law-noncompliance-complaints"
+    },
+    {
+      "claim": "OSPI discrimination complaint: Equity@k12.wa.us; within 20 calendar days of the district appeal decision.",
+      "url": "https://ospi.k12.wa.us/policy-funding/equity-and-civil-rights/complaints-and-concerns-about-discrimination"
+    },
+    {
+      "claim": "HIB Incident Reporting Form available in 10 languages (English, Amharic, Arabic, Chinese, Oromo, Somali, Spanish, Tagalog, Tigrigna, Vietnamese).",
+      "url": "https://www.seattleschools.org/departments/student-civil-rights/hib/"
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "key": "sfusd",
+  "state_code": "ca",
+  "state_name": "California",
+  "slug": "sfusd-san-francisco",
+  "index_label": "SFUSD (San Francisco Unified)",
+  "district_name": "San Francisco Unified School District",
+  "alternate_names": [
+    "SFUSD",
+    "San Francisco Unified",
+    "San Francisco County Office of Education",
+    "San Francisco Board of Education"
+  ],
+  "locality": "San Francisco",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in San Francisco Unified (SFUSD)",
+  "meta_description": "Where to report bullying in SFUSD, what the school must do under Administrative Regulation 5131.2, and eight steps to escalate if San Francisco Unified doesn't act, up to the Uniform Complaint, the state and the elected Board of Education.",
+  "og_description": "Where to report SFUSD bullying, the timelines the school must follow, and every step above the principal. Independent guide for San Francisco parents.",
+  "search_summary": "A sample parent guide to reporting bullying in San Francisco Unified School District, California. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "Where to report SFUSD bullying, the timelines the school must follow, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "SFUSD (San Francisco Unified)",
+  "crumb": "SFUSD",
+  "eyebrow": "San Francisco Unified School District · California",
+  "h1": "How to report bullying in San Francisco Unified",
+  "quick": {
+    "heading": "Report SFUSD bullying to a school administrator, or online",
+    "body": "Any staff member who hears of it must tell the principal within one business day. SFUSD asks schools to finish investigating within about two weeks and to send you an outcome letter.",
+    "buttons": [
+      {
+        "label": "Report online (Resource Link)",
+        "href": "https://familylink.sfusd.edu/hc/en-us/requests/new"
+      },
+      {
+        "label": "Uniform Complaint form (PDF)",
+        "href": "https://drive.google.com/file/d/1mw-KpRzbU7R7UxvEUfORRBtv8sGW-N7w/view?usp=drive_link"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or call the Student Family School Resource Link at 415-340-1716 (weekdays 9am to 3pm, closed noon to 1pm) or email sflink@sfusd.edu. Details on the <a href=\"https://www.sfusd.edu/know-your-rights/bullying-harassment\" rel=\"noopener\">SFUSD bullying and harassment page</a>."
+  },
+  "steps_heading": "The SFUSD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal or assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or a school administrator and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "School administrator or Resource Link → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Report to a school administrator in writing, or use the <a href=\"https://familylink.sfusd.edu/hc/en-us/requests/new\" rel=\"noopener\">Resource Link online request form</a>. Phone: 415-340-1716. Email: sflink@sfusd.edu.",
+            "If the bullying targets race, religion, disability, sex, gender identity, sexual orientation, immigration status or another protected trait, you can also file a Uniform Complaint with the Office of Equity right away: 415-355-7334, equity@sfusd.edu.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · SFUSD AR 5131.2",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Pass your report to the principal",
+                "1 business day"
+              ],
+              [
+                "Send a protected-trait report to the Office of Equity",
+                "2 business days"
+              ],
+              [
+                "Tell you that you can file a Uniform Complaint",
+                "When you report"
+              ],
+              [
+                "Contact you about supportive measures",
+                "Promptly. No set number of days"
+              ],
+              [
+                "Finish investigating",
+                "\"Best efforts\" to finish in 2 weeks. Delays must be explained to you"
+              ],
+              [
+                "Send you the outcome",
+                "An outcome letter in bullying cases. No set deadline"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Ask for supportive measures such as separate classes or a move to another teacher's class. They should put the least burden on your child."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (SFUSD AR 5131.2) made [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under SFUSD Administrative Regulation 5131.2. Please confirm by email:\n\n1. Who is investigating and the date the investigation started.\n2. Which supportive measures are in place now to keep [NAME] safe.\n3. The date I will receive the outcome letter. The regulation asks schools to finish within two weeks and to explain any delay.\n4. Whether the report has been sent to the Office of Equity, if it involves [PROTECTED TRAIT, OR DELETE].\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two weeks pass with no outcome letter or explanation, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "LEAD office · Office of Equity · Resource Link",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's LEAD Assistant Superintendent or Director</strong>, the district office for your school's level (elementary, middle or high school). Ask the school office or the Resource Link who it is.",
+            "<strong>Office of Equity</strong>, which investigates bullying, harassment and discrimination complaints: 415-355-7334, equity@sfusd.edu, 555 Franklin Street, Room 306.",
+            "<strong>Student Family School Resource Link</strong>, the district's family help line: 415-340-1716, sflink@sfusd.edu."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get an outcome you disagree with."
+    },
+    {
+      "title": "File a Uniform Complaint, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Office of Equity · California Department of Education",
+      "blocks": [
+        {
+          "p": "SFUSD lets any family challenge a school's bullying outcome by filing a <a href=\"https://drive.google.com/file/d/1mw-KpRzbU7R7UxvEUfORRBtv8sGW-N7w/view?usp=drive_link\" rel=\"noopener\">Uniform Complaint form</a> with the Office of Equity."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Uniform Complaint</strong>",
+                "Form to the Office of Equity, 555 Franklin Street, 3rd Floor, or equity@sfusd.edu",
+                "6 months after the incident, or after you first learned of it. The office can add up to 90 days for good cause",
+                "Start in 10 business days. Written report in 60 calendar days"
+              ],
+              [
+                "<strong>California Department of Education</strong> (protected-trait cases)",
+                "Written, signed appeal with your complaint and SFUSD's report. <a href=\"https://www.cde.ca.gov/re/cp/uc/\" rel=\"noopener\">CDE complaint page</a>. Questions: eeucpo@cde.ca.gov",
+                "30 calendar days after you receive SFUSD's report",
+                "60 days, unless extended"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Bullying not tied to a protected trait is outside the state complaint system, and SFUSD's regulation gives no state appeal for it, so the Office of Equity's report is the last level. SFUSD is also San Francisco's county office of education, so there is no separate county level."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>San Francisco Board of Education</strong> has seven members elected citywide to four-year terms. It sets the bullying policy and hires the Superintendent. There are no board districts, so every member represents you."
+        },
+        {
+          "ul": [
+            "Email the whole Board at boardoffice@sfusd.edu, or find each member's email on the <a href=\"https://www.sfusd.edu/about-sfusd/board-education\" rel=\"noopener\">Board of Education page</a>. Board office: 415-241-6427.",
+            "<a href=\"https://www.sfusd.edu/about-sfusd/board-education/public-comment-protocols\" rel=\"noopener\">Speak during public comment</a> at a regular Board meeting, held at 555 Franklin Street. In-person comment goes first."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://findyourrep.legislature.ca.gov/\" rel=\"noopener\">state Assembly member and senator</a> wrote California's bullying and Uniform Complaint laws and oversee the state Department of Education."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. The state route is the Uniform Complaint and the appeal to the Department of Education in step 5.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.cde.ca.gov/sp/se/cmplntproc.asp\" rel=\"noopener\">special education state complaint</a> with the California Department of Education within 1 year of the violation, and send a copy to SFUSD at the same time. 504 plan disputes: Section 504 Coordinator, 415-242-2615.",
+            "<strong>A teacher or other credentialed staff member is involved.</strong> File a <a href=\"https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/\" rel=\"noopener\">complaint affidavit</a> with the Commission on Teacher Credentialing. A witness must sign it.",
+            "<strong>Threats, assault or a hate crime.</strong> Call 911. San Francisco police non-emergency: 415-553-0123. Anonymous tip line: 415-575-4444. SFUSD's regulation says hate crimes should be reported to police."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Voluntary safety transfer",
+      "blocks": [
+        {
+          "p": "Ask the principal for a voluntary safety transfer in writing."
+        },
+        {
+          "ul": [
+            "The school investigates first. If it substantiates the bullying, it sends a Safety Transfer form, the investigation evidence and the outcome letter or safety plan to the district's Transfer Panel.",
+            "The panel meets within 2 weeks. It looks for a continuing and credible threat to your child's safety or emotional stability.",
+            "If approved, the Enrollment Center offers 1 or 2 schools with space: 555 Franklin Street, Room 100, 415-241-6085.",
+            "If it is denied, you can apply for a Spring or Fall transfer through the Enrollment Center."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility\" rel=\"noopener\">SFUSD school transfer rules ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in SFUSD getting better or worse?",
+    "verdict": "A little better, and well below the country. About 1 in 10 San Francisco high schoolers said they were bullied at school in 2025, down from a peak of 14.3% in 2019.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↓ to 10.2%",
+        "detail": "of high schoolers say they were bullied at school, from 10.6%. The peak was 14.3% in 2019"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 11.0%",
+        "detail": "to 10.2% in 2025. The 8.6% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Lowest shown",
+        "detail": "19.7% nationally, 16.9% in New York City, 16.0% in Los Angeles, 15.3% in San Diego"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, San Francisco and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. California has no statewide result for most of these years. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. San Francisco was 10.6% in 2011, rose to 14.3% in 2019, dipped to 8.6% in 2021, and was 11.0% in 2023 and 10.2% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Los Angeles 16.0% and San Diego 15.3%.",
+      "series": [
+        {
+          "k": "San Francisco",
+          "me": 1,
+          "v": [
+            10.6,
+            13.0,
+            13.3,
+            13.5,
+            14.3,
+            8.6,
+            11.0,
+            10.2
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "San Diego",
+          "v": [
+            15.6,
+            15.4,
+            16.7,
+            16.0,
+            13.6,
+            11.6,
+            17.7,
+            15.3
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying\" rel=\"noopener\"><strong>SFUSD Administrative Regulation</strong></a> and <a href=\"https://www.sfusd.edu/know-your-rights/bullying-harassment/board-policy-bullying-harassment\" rel=\"noopener\"><strong>Board Policy</strong></a> 5131.2, Bullying and Harassment: the timelines in step 3 and the safety transfer referral in step 8.",
+    "<a href=\"https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure\" rel=\"noopener\"><strong>SFUSD Administrative Regulation 1312.3</strong></a>: the Uniform Complaint, its 6-month filing limit, the 60-day report and the appeal to the state in step 5.",
+    "<a href=\"https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility\" rel=\"noopener\"><strong>Student and Family Handbook 3.8.6</strong></a>, School Transfers: the voluntary safety transfer process in step 8.",
+    "<a href=\"https://www.cde.ca.gov/re/cp/uc/\" rel=\"noopener\"><strong>California Uniform Complaint Procedures</strong></a>: how the California Department of Education takes Uniform Complaint appeals.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions SFUSD parents ask",
+  "faq": [
+    {
+      "q": "Can SFUSD discipline cyberbullying that happens outside school?",
+      "a": "Yes. Board Policy 5131.2 says administrators must step in on off-campus cyberbullying that disrupts school, and can discipline cyberbullying done outside school hours that affects another student's safety at school."
+    },
+    {
+      "q": "The school wants a restorative conference with the other student. Do we have to agree?",
+      "a": "No. AR 5131.2 says a restorative practices conference needs the consent of all parties and a trained facilitator. It is never used for alleged sexual assault."
+    },
+    {
+      "q": "Can I sit in when the school interviews the other students?",
+      "a": "No. Under AR 5131.2, parents and advocates can hand in evidence for their own child but can't take part in the investigation or be present when another child is interviewed."
+    },
+    {
+      "q": "Will the school call the police?",
+      "a": "Sometimes. Board Policy 5131.2 has staff report criminal behavior in line with Board Resolution 206-23A3, which calls for abolishing armed law enforcement in schools, and says the district may contact police when bullying is severe or pervasive. AR 5131.2 says bias-motivated crimes such as assault or targeted vandalism should be reported to police."
+    }
+  ],
+  "sources": "SFUSD <a href=\"https://www.sfusd.edu/know-your-rights/bullying-harassment\" rel=\"noopener\">Bullying and Harassment</a>, <a href=\"https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure\" rel=\"noopener\">Uniform Complaint Procedure</a>, <a href=\"https://www.sfusd.edu/departments/office-equity\" rel=\"noopener\">Office of Equity</a>, <a href=\"https://www.sfusd.edu/services/family-supports-services/sfusd-student-family-school-resource-link\" rel=\"noopener\">Resource Link</a> and <a href=\"https://www.sfusd.edu/about-sfusd/board-education\" rel=\"noopener\">Board of Education</a> pages, AR 5131.2, AR 1312.3 and the <a href=\"https://drive.google.com/file/d/1u-1iFSrUzeIX5AljHG7syt5zax-pdE5D/view?usp=sharing\" rel=\"noopener\">Bullying and Harassment Investigation handout</a>. <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">U.S. Office for Civil Rights</a>. California Department of Education <a href=\"https://www.cde.ca.gov/re/cp/uc/\" rel=\"noopener\">Uniform Complaint Procedures page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "cde.ca.gov shows a CAPTCHA to scripts and the built-in browser, so neither CDE page linked here (Uniform Complaint appeals, special education complaints) was opened in this check. The special education one-year limit and copy-to-district rule are confirmed in the federal IDEA regulation (34 CFR 300.153) that CDE applies, not on CDE's own page.",
+    "The CDE's 60-day deadline to decide a Uniform Complaint appeal is from 5 CCR 4633 as reprinted by Cornell's Legal Information Institute, not an official state page.",
+    "No public page names which LEAD Assistant Superintendent supervises each school; the LEAD cohorts page requires a staff login.",
+    "The Board page says regular meetings are on the 2nd and 4th Tuesdays; the public comment page says the 2nd Tuesday. The page names no day.",
+    "Board seats were on the November 2026 ballot; members elected then were not yet listed on the SFUSD site, so the page names no members."
+  ],
+  "facts": [
+    {
+      "claim": "Report bullying or harassment directly to the school site administrator, or online through the Student Family School Resource Link online request form; protected-class bullying may also be reported to the Office of Equity by filing a Uniform Complaint.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment"
+    },
+    {
+      "claim": "Resource Link: email sflink@sfusd.edu, call 415-340-1716, online form at familylink.sfusd.edu; phone hours Monday to Friday 9am to 3pm, closed 12 to 1pm.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern"
+    },
+    {
+      "claim": "Resource Link phone hours 9 a.m. to noon and 1 to 3 p.m.; language help in Arabic, Cantonese, Mandarin, Filipino, Spanish and Vietnamese.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/sfusd-student-family-school-resource-link"
+    },
+    {
+      "claim": "A staff member must notify the principal within one business day of receiving a bullying report; any employee who observes bullying must report it to the principal within one business day.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Within two business days of a protected-class bullying report, the principal must notify the District compliance officer (AR 1312.3).",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "When a report is submitted, the principal or compliance officer must inform the student or guardian of the right to file a formal written complaint under AR 1312.3.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "School site administrators should make best efforts to complete investigations within two weeks; timeline can be extended for good cause if delays are communicated to families.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Supportive measures (separate classes, transfer to another teacher's class, wellness check-ins, deadline extensions) should be discussed promptly and implemented to minimize the burden on the target.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Parents may submit lawfully obtained evidence but may not participate in the investigation or be present at the meeting of a child not their own.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Restorative practices require trained facilitator and consent of all parties; not appropriate for alleged sexual assault/battery; careful consideration for sexual harassment.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Hate crimes should be reported to law enforcement.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "If a student is found to be a victim of bullying and the family asks about safety transfers, the administrator must provide that information.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "School staff should notify families of their right to file a Uniform Complaint if unsatisfied with the school site's resolution of a bullying complaint.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "In bullying cases an outcome letter will be sent to families; families may file a Uniform Complaint at any time and contact the Office of Equity at equity@sfusd.edu about an investigation outcome.",
+      "url": "https://drive.google.com/file/d/1u-1iFSrUzeIX5AljHG7syt5zax-pdE5D/view?usp=sharing"
+    },
+    {
+      "claim": "Bullying not based on a protected characteristic does not fall under the UCP; any family may appeal the outcome of a school-based bullying investigation by submitting the Uniform Complaint Form.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure"
+    },
+    {
+      "claim": "UCP complaints must be filed within six months of the incident or of first knowledge; Office of Equity may extend up to 90 days for good cause; investigation completed within 60 calendar days.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure"
+    },
+    {
+      "claim": "UCP form lists 'Bullying that is not based on the above listed protected classes'; submit to Office of Equity, 555 Franklin Street, 3rd Floor, (415) 355-7334, equity@sfusd.edu.",
+      "url": "https://drive.google.com/file/d/1mw-KpRzbU7R7UxvEUfORRBtv8sGW-N7w/view?usp=drive_link"
+    },
+    {
+      "claim": "Compliance Officer begins investigation within 10 business days; written Investigation Report within 60 calendar days unless complainant agrees to extend.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure"
+    },
+    {
+      "claim": "Appeal to CDE in writing within 30 calendar days of receiving the District's Investigation Report, with a copy of the complaint and the report.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure"
+    },
+    {
+      "claim": "For state-law discrimination complaints, civil remedies may be pursued 60 calendar days after filing an appeal with CDE; the moratorium does not apply to injunctive relief or federal-law claims.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure"
+    },
+    {
+      "claim": "Office of Equity compliance officer: 555 Franklin Street, 3rd Floor, (415) 355-7334, equity@sfusd.edu.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure"
+    },
+    {
+      "claim": "Office of Equity investigates harassment, discrimination, intimidation and bullying complaints; 415-355-7334, equity@sfusd.edu.",
+      "url": "https://www.sfusd.edu/departments/office-equity"
+    },
+    {
+      "claim": "Office of Equity at 555 Franklin Street, Room 306; Section 504 Coordinator (415) 242-2615 handles 504 identification, evaluation and placement grievances.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-7-complaint-policies-and-procedures/72-complaint-procedures-overview-chart"
+    },
+    {
+      "claim": "CDE UCP appeal must be written and signed, include the original complaint and the LEA's Investigation Report, within 30 calendar days; UCP office contact eeucpo@cde.ca.gov. (Not re-opened in the second check: CDE shows a CAPTCHA. The same appeal rules are in SFUSD AR 1312.3.)",
+      "url": "https://www.cde.ca.gov/re/cp/uc/"
+    },
+    {
+      "claim": "CDE must issue a written decision on an appeal within 60 days of receipt, extendable by agreement or exceptional circumstances (5 CCR 4633).",
+      "url": "https://www.law.cornell.edu/regulations/california/5-CCR-4633"
+    },
+    {
+      "claim": "SFUSD board policy applies to SFUSD and the County Office of Education.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/administrative-regulation-bullying"
+    },
+    {
+      "claim": "Board of Education: seven members elected at large to four-year terms; appoints the superintendent; Board office (415) 241-6427; meetings at 555 Franklin Street.",
+      "url": "https://www.sfusd.edu/about-sfusd/board-education"
+    },
+    {
+      "claim": "Email the entire board at boardoffice@sfusd.edu; in-person public comment prioritized; public may comment on non-agenda items at Regular meetings.",
+      "url": "https://www.sfusd.edu/about-sfusd/board-education/public-comment-protocols"
+    },
+    {
+      "claim": "California legislators lookup.",
+      "url": "https://findyourrep.legislature.ca.gov/"
+    },
+    {
+      "claim": "OCR complaints must be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "State special education complaints must allege a violation not more than one year before receipt; the filer must forward a copy to the LEA at the same time (34 CFR 300.153). CDE's own page is behind a CAPTCHA.",
+      "url": "https://sites.ed.gov/idea/regs/b/b/300.153"
+    },
+    {
+      "claim": "CTC Division of Licensure Enforcement takes public complaints by affidavit signed by a person with firsthand knowledge.",
+      "url": "https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/"
+    },
+    {
+      "claim": "SFPD: emergencies 911, non-emergency 415-553-0123, anonymous tip line 415-575-4444.",
+      "url": "https://www.sanfranciscopolice.org/contact-and-directory"
+    },
+    {
+      "claim": "Board Policy 5131.2: administrators must intervene in off-campus cyberbullying that disrupts school; the school can discipline cyberbullying done outside school hours that affects a student's safe learning environment.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/board-policy-bullying-harassment"
+    },
+    {
+      "claim": "Board Policy 5131.2 directs reporting criminal behavior to law enforcement consistent with BP 5145.11 and Board Resolution 206-23A3 on abolition of armed law enforcement in schools.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/board-policy-bullying-harassment"
+    },
+    {
+      "claim": "Safety transfers: school investigates; if substantiated, sends Safety Transfer form, investigation evidence and letter of finding or safety plan to the Transfer Panel; panel convenes within two weeks; standard is a continuing and credible threat to physical safety or emotional stability.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility"
+    },
+    {
+      "claim": "If approved, Enrollment Center offers 1-2 schools with space; if not substantiated or not approved, families can apply for a Spring or Fall transfer through the Enrollment Center; sexual harassment reporting students are entitled to a voluntary safety transfer regardless of substantiation.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility"
+    },
+    {
+      "claim": "Enrollment Center: 555 Franklin Street, Room 100, (415) 241-6085.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility"
+    },
+    {
+      "claim": "Handbook 7.5 reproduces Board Policy 5131.2.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-7-complaint-policies-and-procedures/75-bullying"
+    },
+    {
+      "claim": "High school students bullied on school property, San Francisco (CDC code SF): 2011 10.6, 2013 13.0, 2015 13.3, 2017 13.5, 2019 14.3, 2021 8.6, 2023 11.0, 2025 10.2; US 2025 19.7; Los Angeles 16.0; San Diego 15.3; New York City 16.9.",
+      "url": "https://yrbs-explorer.services.cdc.gov/api/ChartData?QuestionId=H23&LocationId=SF&Yr=2025"
+    },
+    {
+      "claim": "Right to appeal the Investigation Report to CDE applies except when the district has used the UCP for a complaint not specified in 5 CCR 4610; appeals cover programs subject to UCP.",
+      "url": "https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure/administrative-regulation-uniform-complaint-procedure"
+    },
+    {
+      "claim": "Families have the right to file a Uniform Complaint about alleged bullying at any time; in bullying cases an outcome letter is sent; questions about an outcome go to the Office of Equity at equity@sfusd.edu (handout page 2).",
+      "url": "https://drive.google.com/file/d/1u-1iFSrUzeIX5AljHG7syt5zax-pdE5D/view?usp=sharing"
+    },
+    {
+      "claim": "UCP form protected characteristics include immigration status, race, religion, disability, sex, gender identity and sexual orientation.",
+      "url": "https://drive.google.com/file/d/1mw-KpRzbU7R7UxvEUfORRBtv8sGW-N7w/view?usp=drive_link"
+    },
+    {
+      "claim": "Resource Link online request form loads (Submit a request, SFUSD) in a browser.",
+      "url": "https://familylink.sfusd.edu/hc/en-us/requests/new"
+    },
+    {
+      "claim": "Board Policy 5131.2: when appropriate based on severity or pervasiveness, the Superintendent or designee may contact law enforcement.",
+      "url": "https://www.sfusd.edu/know-your-rights/bullying-harassment/board-policy-bullying-harassment"
+    },
+    {
+      "claim": "Safety transfer process refers to the family's LEAD Assistant Superintendent and/or Director; SFUSD has Assistant Superintendents of Elementary, Middle and High Schools.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility"
+    },
+    {
+      "claim": "Voluntary safety transfers are initiated by the parent submitting a written description of the safety issue to the site administrator.",
+      "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/38-enrollment/386-school-transfers-change-program-eligibility"
+    },
+    {
+      "claim": "CTC affidavit must be signed by the person who saw or heard the misconduct (firsthand knowledge).",
+      "url": "https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/"
+    },
+    {
+      "claim": "CDC YRBS H23 values for SF, US, Los Angeles, San Diego and New York City, 2011-2025, match the project's yrbs-h23.json extract.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    }
+  ]
+}

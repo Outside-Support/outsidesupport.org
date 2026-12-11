@@ -1,0 +1,639 @@
+{
+  "key": "pgcps",
+  "state_code": "md",
+  "state_name": "Maryland",
+  "slug": "pgcps-prince-georges-county",
+  "index_label": "PGCPS",
+  "district_name": "Prince George's County Public Schools",
+  "alternate_names": [
+    "PGCPS",
+    "Prince George's County schools"
+  ],
+  "locality": "Upper Marlboro",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in PGCPS",
+  "meta_description": "The PGCPS online bullying form, the deadlines the school must meet under Administrative Procedure 5143, and eight steps to escalate if Prince George's County Public Schools doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The PGCPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Prince George's County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Prince George's County Public Schools, Maryland. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The PGCPS online bullying form, the deadlines the school must meet, and eight escalation steps, from the classroom to the elected Board.",
+  "breadcrumb_name": "PGCPS (Prince George's County Public Schools)",
+  "crumb": "PGCPS",
+  "eyebrow": "Prince George's County Public Schools · Maryland",
+  "h1": "How to report bullying in PGCPS",
+  "quick": {
+    "heading": "PGCPS takes bullying reports through an online form",
+    "body": "Students, parents, staff and community members can file it. It is emailed to you and the principal, and the school must investigate within two school days.",
+    "buttons": [
+      {
+        "label": "File the form online",
+        "href": "https://stopbullying.pgcps.org/"
+      },
+      {
+        "label": "The rules (AP 5143, PDF)",
+        "href": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+      }
+    ],
+    "escalate_label": "Already filed? Escalate",
+    "note": "The form is also in Spanish and French. Questions: Department of Student Services, 301-567-5702."
+  },
+  "steps_heading": "The PGCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or administrator and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the form",
+      "toc": "File the form",
+      "who": "Online form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://stopbullying.pgcps.org/\" rel=\"noopener\">online form</a> or the PGCPS iStopbullying app. A copy is emailed to you and the principal."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal or designee · AP 5143",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Investigate the report",
+                "2 school days after it is received"
+              ],
+              [
+                "Tell you the specific steps it will take to stop the behavior",
+                "Immediately"
+              ],
+              [
+                "Send its investigation form to the Department of Student Services",
+                "5 school days"
+              ],
+              [
+                "Meet with your child to check the bullying has stopped",
+                "10 school days after the investigation ends"
+              ],
+              [
+                "Meet with your child again",
+                "4 weeks after that meeting"
+              ],
+              [
+                "Convene the IEP or 504 team, if your child has one",
+                "3 school days after the report"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "You can ask for a copy of the school's investigation form, with other students' details removed, and you get a copy of your child's intervention plan."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (AP 5143) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed a PGCPS Bullying, Harassment, or Intimidation Reporting Form about my child, [NAME]. Under Administrative Procedure 5143, please confirm by email:\n\n1. The date the investigation began and who is conducting it.\n2. The specific steps the school is taking to stop the behavior and keep [NAME] safe, and a copy of [NAME]'s intervention plan.\n3. When I will hear the outcome, and a redacted copy of the school's investigation form once it is complete.\n4. The date of the follow-up conference with [NAME], due within 10 school days after the investigation ends.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two school days pass with no reply, or the bullying continues after the school says it's handled."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "PGCPS central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Department of Student Services.</strong> If you are not satisfied with the school's investigation, ask it for an independent review. It can change the school's findings. 301-567-5702, student.services@pgcps.org",
+            "<strong>Your school's area office</strong>: most elementary 301-952-6583, most middle 301-952-6584, most high and non-traditional 301-952-6585, innovation schools 301-952-6210. Your school's website names its Instructional Director.",
+            "<strong>Ombudsman</strong>, a neutral office that mediates unresolved disputes. 301-952-6519, ombudsman@pgcps.org, or <a href=\"https://pgcpsombudsman.zendesk.com/hc/en-us/requests/new\" rel=\"noopener\">submit a request online</a>."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "Ask for a final decision, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Student Services, then the Board, then the state",
+      "blocks": [
+        {
+          "p": "AP 5143 has no formal appeal of a school's bullying finding. The written route is to ask Student Services for a decision that says it is final, then appeal it under Maryland Education § 4-205."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Department of Student Services review</strong>",
+                "Email student.services@pgcps.org. Ask for the result in writing and whether it is final.",
+                "None",
+                "None set"
+              ],
+              [
+                "<strong>County Board of Education</strong>",
+                "The appeals form on the <a href=\"https://www.pgcps.org/offices/board-of-education\" rel=\"noopener\">Board page</a> (needs a Google sign-in), with the decision attached. Rules: <a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/4000/board-policy-4200--rules-of-procedures-in-hearings-requested-under--6-202-and-appeals-and-hearings-under--4-205-of-the-education-article.pdf\" rel=\"noopener\">Board Policy 4200</a>",
+                "30 days after the written final decision",
+                "Superintendent responds in 20 days. No deadline for the Board's decision"
+              ],
+              [
+                "<strong>Maryland State Board of Education</strong>",
+                "Email stateboardappeals.msde@maryland.gov. <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">Filing rules</a>",
+                "30 calendar days after the Board's decision",
+                "Local board responds in 20 days. No deadline for the decision"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "The Office of Appeals and Hearings (301-952-6195) does not list bullying findings among the decisions it reviews."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · County Executive · County Council · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Board of Education</strong> has nine members elected by district and one student member. Each January the Superintendent must report to the Board on the bullying forms filed the previous school year."
+        },
+        {
+          "ul": [
+            "<a href=\"https://pgcps2.maps.arcgis.com/apps/webappviewer/index.html?id=0a263a282aba4bad98fabf20ad7c19ce\" rel=\"noopener\">Find your Board district</a>, then email your member at dist[number].boardmember@pgcps.org, for example dist4.boardmember@pgcps.org. Board office: 301-952-6115, boardofeducation@pgcps.org.",
+            "<a href=\"https://www.pgcps.org/offices/board-of-education/participate-in-a-board-meeting-or-a-public-hearing\" rel=\"noopener\">Sign up to testify</a> at a Board meeting by noon on the meeting day. Testimony can be live, written, audio or video, up to three minutes."
+          ]
+        },
+        {
+          "p": "The <a href=\"https://www.princegeorgescountymd.gov/county-government/county-executive\" rel=\"noopener\">County Executive</a> picks the Superintendent from three nominees. The <a href=\"https://pgccouncil.us/\" rel=\"noopener\">County Council</a>'s <a href=\"https://pgccouncil.us/605/Education-and-Workforce-Development-EWD\" rel=\"noopener\">Education and Workforce Development Committee</a> reviews the school budget; <a href=\"https://princegeorges.maps.arcgis.com/apps/InformationLookup/index.html?appid=4555cb39f8a041058dc52e6570e60d72\" rel=\"noopener\">find your council member</a> or call 301-952-3700. Maryland's bullying law comes from the General Assembly: <a href=\"https://mgaleg.maryland.gov/mgawebsite/Members/District\" rel=\"noopener\">find your delegates and senator</a>."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> or the county <a href=\"https://www.princegeorgescountymd.gov/departments-offices/human-rights/investigation\" rel=\"noopener\">Office of Human Rights</a> (301-883-6170), each within 180 days.",
+            "<strong>A staff member is involved, or the harassment is based on a protected trait.</strong> File <a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/4000/administrative-procedure-4170---discrimination-and-harassment.pdf\" rel=\"noopener\">AP 4170</a> Appendix A with the PGCPS Office of Equity Assurance within 300 days: 301-952-6156, equity@pgcps.org. Investigations normally take up to 90 days. Sexual harassment goes to the Title IX Coordinator at the same phone and email, under AP 0104.",
+            "<strong>Your child has an IEP or 504 plan.</strong> If the school does not hold the 3-day team meeting or act on it, file a <a href=\"https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern\" rel=\"noopener\">state special education complaint</a> within 1 year. The state must issue findings within 60 days.",
+            "<strong>Threats, assault or online harassment.</strong> Call 911, or Prince George's County Police non-emergency, 301-352-1200. Electronic harassment of a minor is a crime under Maryland's Grace's Law. A <a href=\"https://www.mdcourts.gov/legalhelp/peaceorders\" rel=\"noopener\">peace order</a> petition must be filed within 30 days of the act.",
+            "<strong>Anonymous tip.</strong> Safe Schools Maryland: 1-833-632-7233 or the <a href=\"https://www.p3campus.com/tipform.aspx?ID=5008\" rel=\"noopener\">web form</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Bullying transfer",
+      "blocks": [
+        {
+          "p": "PGCPS has a bullying, harassment and intimidation transfer, reviewed by the Department of Student Services."
+        },
+        {
+          "ul": [
+            "Email studentservices.br@pgcps.org, the address in AP 5110.3 (the appeals office page gives student.servicesbr@pgcps.org). A bullying form must already have been filed and investigated by the school.",
+            "It can be requested outside the yearly transfer window.",
+            "It is granted only if the investigation supports it, the new school is on the list of available schools, and it has a seat in your child's grade. You provide transportation.",
+            "No decision deadline is set. A denial can be appealed to the Office of Appeals within 10 business days (appeals.office@pgcps.org), then to the Board within 30 calendar days."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5110.3---student-transfers.pdf\" rel=\"noopener\">AP 5110.3, Student Transfers ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in PGCPS getting better or worse?",
+    "verdict": "Down since 2013, no significant change in the last two years, and lower than Maryland in every survey. About 1 in 8 Prince George's County high schoolers say they were bullied at school in the past year.",
+    "tiles": [
+      {
+        "label": "Last two years",
+        "value": "12.8%",
+        "detail": "of high schoolers say they were bullied at school, from 10.8%; the state counts this as no significant change"
+      },
+      {
+        "label": "Since 2013",
+        "value": "↓ by a fifth",
+        "detail": "from 15.9% in 2013"
+      },
+      {
+        "label": "Compared with Maryland",
+        "value": "Lower",
+        "detail": "12.8% in Prince George's, 15.9% statewide"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Prince George's County and Maryland, 2013 to 2024–25",
+    "chart_source": "Source: Maryland Youth Risk Behavior Survey, Maryland Department of Health. County results cover public high schools in Prince George's County.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2021.5,
+        2022.5,
+        2024.5
+      ],
+      "labels": [
+        "2013",
+        "2014",
+        "2016",
+        "2018",
+        "2021–22",
+        "2022–23",
+        "2024–25"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Prince George's County fell from 15.9% in 2013 to 10.3% in 2021-22, then rose to 10.8% in 2022-23 and 12.8% in 2024-25. Maryland fell from 19.6% to 13.7%, then rose to 15.9%.",
+      "series": [
+        {
+          "k": "Prince George's",
+          "me": 1,
+          "v": [
+            15.9,
+            12.1,
+            14.5,
+            13.2,
+            10.3,
+            10.8,
+            12.8
+          ]
+        },
+        {
+          "k": "Maryland",
+          "v": [
+            19.6,
+            17.7,
+            18.2,
+            16.7,
+            13.7,
+            14.2,
+            15.9
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/5000/board-policy-5143---bullying-harassment-or-intimidation.pdf\" rel=\"noopener\"><strong>PGCPS Board Policy 5143</strong></a> and <a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf\" rel=\"noopener\"><strong>Administrative Procedure 5143</strong></a>: the district's bullying rules and the deadlines in step 3.",
+    "<a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5110.3---student-transfers.pdf\" rel=\"noopener\"><strong>Administrative Procedure 5110.3</strong></a>: student transfers, including the bullying transfer in step 8.",
+    "<a href=\"https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/4000/board-policy-4200--rules-of-procedures-in-hearings-requested-under--6-202-and-appeals-and-hearings-under--4-205-of-the-education-article.pdf\" rel=\"noopener\"><strong>Board Policy 4200</strong></a> and <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf\" rel=\"noopener\"><strong>Md. Education § 4-205(c)</strong></a>: your right to appeal to the county Board and then the State Board.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.pdf\" rel=\"noopener\"><strong>Md. Education § 7-424</strong></a> and <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf\" rel=\"noopener\"><strong>§ 7-424.1</strong></a>: define bullying, give parents the right to report, ban retaliation, and require every district to investigate promptly.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf\" rel=\"noopener\"><strong>Grace's Law</strong></a> (Md. Criminal Law § 3-805): electronic harassment of a minor, up to 3 years and a $10,000 fine.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions PGCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in PGCPS anonymously?",
+      "a": "Not on the PGCPS form, which emails a copy to you and the principal. For an anonymous report use the Safe Schools Maryland tip line, 1-833-632-7233."
+    },
+    {
+      "q": "Where else can my child find the form?",
+      "a": "In the PGCPS iStopbullying app (Apple App Store and Google Play), and through the reporting QR code that Board Policy 5143 puts on the back of student ID badges. Students can ask school staff to help them fill it in."
+    },
+    {
+      "q": "Will PGCPS tell me how the other student was disciplined?",
+      "a": "No. AP 5143 says the outcome notice will not include the other student's consequences. It also tells schools to avoid suspension for bullying unless other interventions have failed or the student is a safety threat."
+    },
+    {
+      "q": "Does PGCPS handle bullying that happens online or off campus?",
+      "a": "Yes, if it happens through electronic communication, on a school bus, or at a school-sponsored activity. Use the same form; see <a href=\"#step-7\">step 7</a> for police."
+    }
+  ],
+  "sources": "PGCPS <a href=\"https://www.pgcps.org/offices/student-services/anti-bullying\" rel=\"noopener\">anti-bullying page</a>, <a href=\"https://www.pgcps.org/about-pgcps/contact-us/a-guide-to-addressing-questions-and-concerns\" rel=\"noopener\">guide to addressing questions and concerns</a>, <a href=\"https://www.pgcps.org/offices/chief-of-staff/ombudsman\" rel=\"noopener\">Ombudsman</a>, <a href=\"https://www.pgcps.org/offices/appeals/student-appeals\" rel=\"noopener\">Office of Appeals and Hearings</a> and <a href=\"https://www.pgcps.org/offices/board-of-education\" rel=\"noopener\">Board of Education</a> pages, Board Policies 5143 and 4200, Administrative Procedures 5143, 5110.3 and 4170. Maryland State Board of Education <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">appeals</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Bullying transfer email: AP 5110.3 gives studentservices.br@pgcps.org (the anti-bullying page also uses that address, for contest videos); the Office of Appeals student appeals page gives student.servicesbr@pgcps.org. The page shows both.",
+    "No PGCPS page says whether a Department of Student Services decision on a bullying review counts as a final decision of the Superintendent's designee that the Board will accept under Board Policy 4200. The page tells parents to ask for a final decision in writing.",
+    "The county Office of Human Rights lists education among the areas it covers; whether it accepts complaints against PGCPS itself was not confirmed. The Maryland Commission on Civil Rights lists no education area, so it is not named.",
+    "The peace order 30-day filing limit is from the Maryland Courts page; how the process differs when the other party is a minor was not confirmed.",
+    "PGCPS publishes no timeline for deciding a bullying transfer request."
+  ],
+  "facts": [
+    {
+      "claim": "The PGCPS bullying form is the online Bullying, Harassment, or Intimidation Reporting Form at stopbullying.pgcps.org.",
+      "url": "https://stopbullying.pgcps.org/"
+    },
+    {
+      "claim": "Students, parents/guardians or caregivers, staff and bystanders/witnesses may file the form (form landing page).",
+      "url": "https://stopbullying.pgcps.org/"
+    },
+    {
+      "claim": "Reports may be submitted by students, parents/guardians, staff, or community members.",
+      "url": "https://www.pgcps.org/about-pgcps/contact-us/a-guide-to-addressing-questions-and-concerns"
+    },
+    {
+      "claim": "Submitted forms are emailed to the reporter and the principal at the targeted student's school and will be investigated within two school days.",
+      "url": "https://stopbullying.pgcps.org/"
+    },
+    {
+      "claim": "The form is offered in English, Spanish (español) and French (français).",
+      "url": "https://stopbullying.pgcps.org/"
+    },
+    {
+      "claim": "Department of Student Services phone 301-567-5702.",
+      "url": "https://stopbullying.pgcps.org/"
+    },
+    {
+      "claim": "Reports may also be made through the PGCPS iStopbullying app in the Apple App Store or Google Play.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "AP 5143 (effective April 7, 2026) requires reports to be investigated within two school days after receipt.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "The school administrator must immediately notify the targeted student's parent and inform them of the specific steps the school will take to intervene, interrupt and monitor the behaviors.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "The school must submit its investigation form to the Department of Student Services within five school days.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Separate conferences with the targeted student occur within ten school days after the investigation concludes; a second conference four weeks after the initial conference.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "When a student with an IEP or 504 plan is the target, the IEP/504 team must convene within three school days of the report.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Parents are notified of the outcome once the investigation is completed; specific disciplinary consequences will not be provided.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "On request, parents may review or receive a copy of the investigation form with other students' identifying information redacted; each parent receives a copy of the intervention plan for their child.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Sexual harassment reports trigger notice to the Title IX Coordinator (301-952-6156, equity@pgcps.org), who applies AP 0104.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "If the incident is unresolved or the parent is not satisfied, the parent may request support from the Department of Student Services, including independent review; Student Services may amend the school's findings.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Schools should avoid exclusionary discipline for bullying unless other interventions are exhausted or the student poses a safety threat.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Bullying by an employee is handled by the Office of Equity Assurance under AP 4170, not the bullying form.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "AP 5143 covers bullying on school property, at school-sponsored activities, on a school bus, or through electronic communication on or off school property.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Title IX contact phone 301-952-6156, email equity@pgcps.org.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Board Policy 5143 requires the reporting QR code on the back of student identification badges and staff assistance for students completing the form.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/5000/board-policy-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "The Superintendent must give the Board a summary of bullying forms filed in the previous school year at the Board's first meeting each January.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/5000/board-policy-5143---bullying-harassment-or-intimidation.pdf"
+    },
+    {
+      "claim": "Step 3 of PGCPS bullying guidance: contact Department of Student Services, 301-567-5702, student.services@pgcps.org, if the concern was not appropriately addressed.",
+      "url": "https://www.pgcps.org/about-pgcps/contact-us/a-guide-to-addressing-questions-and-concerns"
+    },
+    {
+      "claim": "Area office phones: most elementary 301-952-6583, most middle 301-952-6584, most high and non-traditional 301-952-6585, innovation and performance schools 301-952-6210; Instructional Director is listed on each school's website.",
+      "url": "https://www.pgcps.org/about-pgcps/contact-us/a-guide-to-addressing-questions-and-concerns"
+    },
+    {
+      "claim": "Ombudsman office phone 301-952-6519, email ombudsman@pgcps.org, online request form; offers neutral mediation for unresolved disputes; families are asked to go through teacher and principal first.",
+      "url": "https://www.pgcps.org/offices/chief-of-staff/ombudsman"
+    },
+    {
+      "claim": "Student Services email student.services@pgcps.org and phone 301-567-5702.",
+      "url": "https://www.pgcps.org/offices/student-services"
+    },
+    {
+      "claim": "Board appeals use the Appeals Form linked on the Board page (the Google form asks for a Google sign-in); general Board inquiries boardofeducation@pgcps.org; Board office 301-952-6115; member emails dist1.boardmember@pgcps.org through dist9.boardmember@pgcps.org.",
+      "url": "https://www.pgcps.org/offices/board-of-education"
+    },
+    {
+      "claim": "Appeals to the Board under § 4-205(c)(3) must be filed within 30 days after written notice of the final decision of the CEO/designee; the CEO/designee indicates when a decision is final.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/4000/board-policy-4200--rules-of-procedures-in-hearings-requested-under--6-202-and-appeals-and-hearings-under--4-205-of-the-education-article.pdf"
+    },
+    {
+      "claim": "The CEO/designee files a written response within 20 days of receiving the appeal; BP 4200 sets no deadline for the Board's decision.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/board-policies/4000/board-policy-4200--rules-of-procedures-in-hearings-requested-under--6-202-and-appeals-and-hearings-under--4-205-of-the-education-article.pdf"
+    },
+    {
+      "claim": "A decision of a county superintendent may be appealed to the county board within 30 days and then to the State Board.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf"
+    },
+    {
+      "claim": "State Board appeals must be filed within 30 calendar days of the local board's decision, by email to stateboardappeals.msde@maryland.gov; the local board then has 20 days to respond.",
+      "url": "https://msde.maryland.gov/stateboard/pages/appeals.aspx"
+    },
+    {
+      "claim": "The Office of Appeals and Hearings (301-952-6195) reviews certain student-related decisions; its listed categories do not include bullying findings.",
+      "url": "https://www.pgcps.org/offices/appeals/student-appeals"
+    },
+    {
+      "claim": "Office of Appeals and Hearings phone 301-952-6195.",
+      "url": "https://www.pgcps.org/offices/appeals"
+    },
+    {
+      "claim": "The Prince George's County Board consists of nine elected members, one from each school board district, and one student member.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/3-1002.pdf"
+    },
+    {
+      "claim": "Current Board members are listed by district 1 to 9 plus a student member.",
+      "url": "https://www.pgcps.org/offices/board-of-education/members"
+    },
+    {
+      "claim": "Board district lookup map.",
+      "url": "https://www.pgcps.org/offices/board-of-education/about"
+    },
+    {
+      "claim": "Public comment: register until noon on the meeting day; testimony may be live, written, audio or video and may not exceed three minutes.",
+      "url": "https://www.pgcps.org/offices/board-of-education/participate-in-a-board-meeting-or-a-public-hearing"
+    },
+    {
+      "claim": "The County Executive selects the Superintendent from three nominees recommended by a search committee, and the Board appoints.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-201.1.pdf"
+    },
+    {
+      "claim": "The superintendent is selected by the County Executive and appointed by the Board of Education.",
+      "url": "https://msa.maryland.gov/msa/mdmanual/36loc/pg/html/pge.html"
+    },
+    {
+      "claim": "The County Council's Education and Workforce Development Committee reviews the Board of Education, including its operating budget reports.",
+      "url": "https://pgccouncil.us/605/Education-and-Workforce-Development-EWD"
+    },
+    {
+      "claim": "County Council general phone 301-952-3700 and Find Council Member lookup.",
+      "url": "https://pgccouncil.us/"
+    },
+    {
+      "claim": "State legislator lookup by district.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "The county Office of Human Rights investigates discrimination complaints in education; claims in education must be filed within 180 days.",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/human-rights/investigation"
+    },
+    {
+      "claim": "Office of Human Rights phone 301-883-6170.",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/human-rights"
+    },
+    {
+      "claim": "AP 4170 complaints are filed with the Office of Equity Assurance using Appendix A within 300 calendar days; investigations normally conclude within 90 calendar days; decisions may be appealed to the Board under § 4-205.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/4000/administrative-procedure-4170---discrimination-and-harassment.pdf"
+    },
+    {
+      "claim": "Office of Equity Assurance / Title IX contact 301-952-6156, equity@pgcps.org.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/4000/administrative-procedure-4170---discrimination-and-harassment.pdf"
+    },
+    {
+      "claim": "MSDE's Family Support and Dispute Resolution Branch runs the IDEA state complaint process.",
+      "url": "https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern"
+    },
+    {
+      "claim": "A special education state complaint must allege a violation that occurred not more than one year before; the Letter of Findings is late if not issued within 60 calendar days.",
+      "url": "https://msde.maryland.gov/media/22827"
+    },
+    {
+      "claim": "Prince George's County Police non-emergency number 301-352-1200; call 911 for emergencies.",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/police"
+    },
+    {
+      "claim": "Safe Schools Maryland reports by phone at 1-833-MD-B-SAFE / 1-833-632-7233.",
+      "url": "https://schoolsafety.maryland.gov/evaluation-reporting/safe-schools-maryland-ssmd-anonymous-reporting-system"
+    },
+    {
+      "claim": "Safe Schools Maryland online report form.",
+      "url": "https://www.p3campus.com/tipform.aspx?ID=5008"
+    },
+    {
+      "claim": "A peace order petition must be filed within 30 days of the act described.",
+      "url": "https://www.mdcourts.gov/legalhelp/peaceorders"
+    },
+    {
+      "claim": "Grace's Law (Criminal Law § 3-805) penalty: up to 3 years, a $10,000 fine, or both.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf"
+    },
+    {
+      "claim": "Maryland Education § 7-424.1 requires model procedures for prompt investigation of bullying.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf"
+    },
+    {
+      "claim": "Maryland Commission on Civil Rights lists employment, housing, public accommodations, commercial leasing, health services and state contracts as areas; no education area.",
+      "url": "https://mccr.maryland.gov/know-your-rights"
+    },
+    {
+      "claim": "Bullying, harassment and intimidation transfers are reviewed by the Department of Student Services with OSRTAS; a BHI form must have been filed and investigated first; granted only if warranted by the investigation, space is available at the grade level, and the school is on the list of available schools; parent provides transportation; requests by email to studentservices.br@pgcps.org.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5110.3---student-transfers.pdf"
+    },
+    {
+      "claim": "BHI transfer requests are an exception to the transfer submission deadline (deadline waiver).",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5110.3---student-transfers.pdf"
+    },
+    {
+      "claim": "Transfer denials may be appealed to the Office of Appeals within ten business days (appeals.office@pgcps.org), then to the Board within 30 calendar days.",
+      "url": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5110.3---student-transfers.pdf"
+    },
+    {
+      "claim": "Bullying transfers are facilitated through the Department of Student Services (page gives student.servicesbr@pgcps.org).",
+      "url": "https://www.pgcps.org/offices/appeals/student-appeals"
+    },
+    {
+      "claim": "Anti-bullying page uses studentservices.br@pgcps.org (for contest video submissions) and links the online reporting app.",
+      "url": "https://www.pgcps.org/offices/student-services/anti-bullying"
+    },
+    {
+      "claim": "Survey measure: Percentage of students who were bullied on school property (ever during the 12 months before the survey), high school, Prince George's County trend workbook: 2013 15.9%, 2014 12.1%, 2016 14.5%, 2018 13.2%, 2021 10.3%, 2022 10.8%, 2024 12.8%; MDH marks 2022-2024 'No Change' and 2013-2024 'Decrease'.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/PrinceGeorges_HS_2024%20TrendRpts/PrinceGeorges_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Maryland high school, bullied on school property: 2013 19.6%, 2014 17.7%, 2016 18.2%, 2018 16.7%, 2021 13.7%, 2022 14.2%, 2024 15.9%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx"
+    },
+    {
+      "claim": "2013 Prince George's County high school summary table: bullied on school property 15.9%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2013%20YRBS%20Reports/2013-YRBS-Prince-Georges-HS-Summary-Tables.pdf"
+    },
+    {
+      "claim": "2014 Prince George's County high school summary table: bullied on school property 12.1%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2014%20YRBS%20Reports/2014PrinceGeorgeHS%20Summary%20Tables.pdf"
+    },
+    {
+      "claim": "2016 Prince George's County high school summary table: bullied on school property 14.5%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2016%20YRBS%20YTS%20Reports/2016Prince%20GeorgeHS%20Summary%20Tables.pdf"
+    },
+    {
+      "claim": "2018 Prince George's County high school summary table: bullied on school property 13.2%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2018%20YRBS%20YTS%20Reports/Prince%20George%27s/2018MDHS18%20Summary%20Tables.pdf"
+    },
+    {
+      "claim": "2021-22 Prince George's County high school summary table: bullied on school property 10.3%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2021%20YRBS%20YTS%20Reports/2021-22%20YRBS-YTS%20Prince%20George%27s/2021-22%20High%20School/2021MDHS18%20Summary%20Tables.pdf"
+    },
+    {
+      "claim": "2022-23 Prince George's County high school summary report: bullied on school property 10.8% (10.842).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2022%20YRBS%20YTS%20Reports/County-Level%20Summary%20Tables%20HS/PrinceGeorges_HS_Summary_Report_Final.xlsx"
+    },
+    {
+      "claim": "2024-25 Prince George's County high school summary report: bullied on school property 12.8% (12.756).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024%20YRBS%20YTS%20Reports/HS%20Summary%20Report%20Jurisdiction-Level/PrinceGeorgesCountyHSSummaryReport.xlsx"
+    },
+    {
+      "claim": "2024-25 jurisdiction-level files are listed on the 2024-25 YRBS/YTS page.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx"
+    },
+    {
+      "claim": "2013 to 2022-23 county reports are listed on the archived YRBS page.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/YRBS-Main-Archived.aspx"
+    }
+  ]
+}

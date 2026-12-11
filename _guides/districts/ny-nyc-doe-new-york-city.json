@@ -1,0 +1,542 @@
+{
+  "key": "nyc-doe",
+  "state_code": "ny",
+  "state_name": "New York",
+  "slug": "nyc-doe-new-york-city",
+  "index_label": "NYC public schools (NYC DOE)",
+  "district_name": "New York City Public Schools",
+  "alternate_names": [
+    "NYC DOE",
+    "NYCPS",
+    "New York City Department of Education"
+  ],
+  "locality": "New York",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in NYC Schools",
+  "meta_description": "The NYC public schools (NYC DOE) bullying report form, the deadlines the school must meet under Regulation A-832, and eight steps to escalate if the school doesn't act.",
+  "og_description": "The NYC schools bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for New York City parents.",
+  "search_summary": "A sample parent guide to reporting bullying in New York City public schools. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The NYC public schools bullying report form, the deadlines the school must meet, and eight escalation steps.",
+  "breadcrumb_name": "NYC Public Schools (NYC DOE)",
+  "crumb": "NYC",
+  "eyebrow": "New York City Public Schools (NYC DOE) · New York",
+  "h1": "How to report bullying in NYC schools",
+  "quick": {
+    "heading": "NYC schools take bullying reports through an online portal",
+    "body": "Anyone can report, and you can do it anonymously. The school has to tell you about the report within 2 school days and give you a written decision within 10.",
+    "buttons": [
+      {
+        "label": "Report online",
+        "href": "https://www.nycenet.edu/bullyingreporting"
+      },
+      {
+        "label": "Paper form (PDF)",
+        "href": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/a-832-reporting-form.pdf?sfvrsn=43ca4491_8"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "The paper form is in 10 languages on the <a href=\"https://www.schools.nyc.gov/school-life/school-environment/respect-for-all\" rel=\"noopener\">Respect for All page</a>. By phone: 718-935-2288, Monday to Friday, 8am to 6pm."
+  },
+  "steps_heading": "The NYC schools escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · Respect for All liaison",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the school's Respect for All liaison and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Online portal or paper form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://www.nycenet.edu/bullyingreporting\" rel=\"noopener\">online portal</a>, hand the <a href=\"https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/a-832-reporting-form.pdf?sfvrsn=43ca4491_8\" rel=\"noopener\">paper form</a> to the principal or the Respect for All liaison, or call 718-935-2288.",
+            "Ask the school for the incident number (the OORS number)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Chancellor's Regulation A-832",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you about the report",
+                "2 school days"
+              ],
+              [
+                "Take statements and gather evidence",
+                "5 school days"
+              ],
+              [
+                "Decide, and tell you the result in writing",
+                "10 school days"
+              ],
+              [
+                "Write an individual support plan for your child",
+                "After 2 substantiated violations against your child in one school year"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The school must also take immediate steps to stop the behavior. The regulation lists changes to classes, lunch, recess and after-school schedules among the supports it can give."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Regulation A-832) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under Chancellor's Regulation A-832. Please confirm by email:\n\n1. The OORS incident number.\n2. What is in place now to keep [NAME] safe.\n3. The date I will receive the written determination, which is due within 10 school days of my report.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "10 school days pass with no written decision, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "District superintendent's office · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Family Support Coordinator</strong> in your superintendent's office. <a href=\"https://www.schools.nyc.gov/about-us/leadership/district-leadership\" rel=\"noopener\">Find yours</a> and email them the <a href=\"https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/request-for-escalation-staff-assistance-form-sy-24--25.pdf?sfvrsn=8d782b8c_8\" rel=\"noopener\">Escalation Staff Assistance Request Form</a>. You qualify if the school missed the 10-day deadline, your child has two substantiated reports this year, staff retaliated, or your child needs help getting supports.",
+            "<strong>Office of Safety and Youth Development</strong>, the central office for bullying: RespectforAll@schools.nyc.gov.",
+            "<strong>Bullying support line:</strong> 718-935-2288, Monday to Friday, 8am to 6pm."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two."
+    },
+    {
+      "title": "Appeal to the state",
+      "toc": "Appeal to the state",
+      "who": "New York State Commissioner of Education",
+      "blocks": [
+        {
+          "p": "Regulation A-832 has no appeal inside NYC schools. The next formal level is an appeal to the State Commissioner under Education Law § 310."
+        },
+        {
+          "table": {
+            "head": [
+              "Your deadline",
+              "How",
+              "Their timeline"
+            ],
+            "rows": [
+              [
+                "30 days after the decision you are challenging",
+                "A notarized petition, hand-delivered by someone other than you. <a href=\"https://www.counsel.nysed.gov/appeals/instruction\" rel=\"noopener\">Instructions</a> and <a href=\"https://www.counsel.nysed.gov/sample-forms\" rel=\"noopener\">forms</a>. Questions: 518-474-6400",
+                "8 to 10 months"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "City Council · Public Advocate · Mayor",
+      "blocks": [
+        {
+          "p": "NYC has no elected school board. The <strong>Mayor</strong> runs the schools, appoints the Chancellor and names most of the Panel for Educational Policy."
+        },
+        {
+          "ul": [
+            "<strong>Your City Council member.</strong> <a href=\"https://council.nyc.gov/districts/\" rel=\"noopener\">Find yours by address</a>. The Council's <a href=\"https://council.nyc.gov/committees/education/\" rel=\"noopener\">Education Committee</a> covers the Department of Education.",
+            "<strong>Public Advocate</strong>, elected citywide to take complaints about city agencies. <a href=\"https://advocate.nyc.gov/\" rel=\"noopener\">Help desk</a>: 212-669-7250, gethelp@advocate.nyc.gov.",
+            "<strong>Panel for Educational Policy.</strong> <a href=\"https://www.schools.nyc.gov/get-involved/families/panel-for-education-policy\" rel=\"noopener\">Sign up to speak or send written comment</a>.",
+            "<strong>Community Education Council.</strong> Parent members who evaluate your district's superintendent. <a href=\"https://www.schools.nyc.gov/get-involved/families/education-councils\" rel=\"noopener\">Find yours</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or the <a href=\"https://dhr.ny.gov/complaint\" rel=\"noopener\">New York State Division of Human Rights</a> within three years (844-697-3471).",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.nysed.gov/special-education/state-complaint\" rel=\"noopener\">state special education complaint</a> within one year.",
+            "<strong>A staff member is involved.</strong> Special Commissioner of Investigation: 212-510-1500 or the <a href=\"https://nycsci.org/online-complaint-form/\" rel=\"noopener\">online form</a>.",
+            "<strong>Threats or assault.</strong> Call 911. The principal must also call the police when the behavior looks criminal."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Safety transfer",
+      "blocks": [
+        {
+          "p": "Bullying qualifies for a safety transfer."
+        },
+        {
+          "ul": [
+            "Ask the school, or go to a <a href=\"https://www.schools.nyc.gov/enrollment/enrollment-help/family-welcome-centers\" rel=\"noopener\">Family Welcome Center</a> with a written statement. Appointments: 718-935-2828.",
+            "A police report is not required.",
+            "The decision is due within one week of the paperwork arriving."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.schools.nyc.gov/enrollment/enrollment-help/transfers\" rel=\"noopener\">NYC schools transfer page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in NYC schools getting better or worse?",
+    "verdict": "Worse than a decade ago, and about level since 2019. About 1 in 6 NYC high schoolers say they were bullied at school in the past year.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↑ to 16.9%",
+        "detail": "of high schoolers say they were bullied at school, up from 11.7%"
+      },
+      {
+        "label": "Since 2019",
+        "value": "About level",
+        "detail": "17.1% in 2019, 16.9% in 2025"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally and in New York State, 16.0% in Los Angeles"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, NYC and five comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. New York City rose from 11.7% in 2011 to 17.1% in 2019, dipped to 10.7% in 2021, and was 16.9% in 2025. New York State and the United States were both 19.7% in 2025.",
+      "series": [
+        {
+          "k": "NYC",
+          "me": 1,
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "New York State",
+          "v": [
+            17.7,
+            19.7,
+            20.6,
+            21.7,
+            21.0,
+            15.1,
+            21.5,
+            19.7
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "San Diego",
+          "v": [
+            15.6,
+            15.4,
+            16.7,
+            16.0,
+            13.6,
+            11.6,
+            17.7,
+            15.3
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            12.0,
+            13.4,
+            13.1,
+            13.1,
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf\" rel=\"noopener\"><strong>Chancellor's Regulation A-832</strong></a>: the city's bullying rules and the deadlines in step 3. <a href=\"https://www.schools.nyc.gov/docs/default-source/default-document-library/a-831.pdf\" rel=\"noopener\"><strong>A-831</strong></a> covers sexual harassment between students, with the same deadlines.",
+    "<a href=\"https://www.schools.nyc.gov/docs/default-source/default-document-library/a101-admissions-readmissions-transfers-english.pdf\" rel=\"noopener\"><strong>Chancellor's Regulation A-101</strong></a>: safety transfers, in step 8.",
+    "<a href=\"https://www.nysenate.gov/legislation/laws/EDN/A2\" rel=\"noopener\"><strong>Dignity for All Students Act</strong></a> (N.Y. Education Law Article 2): the state law that requires every school to investigate bullying and harassment.",
+    "<a href=\"https://www.counsel.nysed.gov/appeals/ed-law-regs\" rel=\"noopener\"><strong>N.Y. Education Law § 310</strong></a>: your right to appeal to the State Commissioner.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions NYC parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in NYC schools anonymously?",
+      "a": "Yes. Regulation A-832 allows anonymous reports, and the school must investigate as far as the information allows."
+    },
+    {
+      "q": "The school wants my child to do mediation with the other student. Is that allowed?",
+      "a": "Not for bullying. Chancellor's Regulation A-832 says neither mediation nor conflict resolution is ever an appropriate response to bullying or intimidation."
+    },
+    {
+      "q": "Do NYC schools handle bullying that happens online or off campus?",
+      "a": "Yes. Regulation A-832 covers texts, apps, social media and gaming, and off-campus behavior that disrupts school or could be expected to. Report it the same way, with screenshots."
+    },
+    {
+      "q": "Do I need a lawyer?",
+      "a": "No. Parents can report, escalate and appeal to the State Commissioner without one. For free advice call the Advocates for Children of New York helpline, 866-427-6033, Monday to Thursday, 10am to 4pm."
+    }
+  ],
+  "sources": "NYC Public Schools <a href=\"https://www.schools.nyc.gov/school-life/school-environment/respect-for-all\" rel=\"noopener\">Respect for All</a>, <a href=\"https://www.schools.nyc.gov/school-life/safe-schools/incident-reporting-pathways\" rel=\"noopener\">incident reporting</a> and <a href=\"https://www.schools.nyc.gov/school-life/school-environment/get-help/parent-complaints-and-appeals\" rel=\"noopener\">parent complaints and appeals</a> pages, Chancellor's Regulations A-832, A-831 and A-101. New York State Education Department <a href=\"https://www.counsel.nysed.gov/appeals/faqs\" rel=\"noopener\">Office of Counsel</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [],
+  "facts": [
+    {
+      "claim": "Online bullying report portal is nycenet.edu/bullyingreporting; ways to report include online, school staff, 718-935-2288 and RespectforAll@schools.nyc.gov",
+      "url": "https://www.nycenet.edu/bullyingreporting"
+    },
+    {
+      "claim": "Paper Complaint/Reporting Form under Chancellor's Regulation A-832",
+      "url": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/a-832-reporting-form.pdf?sfvrsn=43ca4491_8"
+    },
+    {
+      "claim": "Reporting form offered in 10 languages on the Respect for All page; RFA liaison; ask for the OORS incident number",
+      "url": "https://www.schools.nyc.gov/school-life/school-environment/respect-for-all"
+    },
+    {
+      "claim": "Bullying support line 718-935-2288, Monday-Friday 8am-6pm",
+      "url": "https://www.schools.nyc.gov/school-life/safe-schools/incident-reporting-pathways"
+    },
+    {
+      "claim": "Report via principal, RFA liaison or any staff, the form, the portal, 718-935-2288 or RespectforAll@schools.nyc.gov; no A-832 appeal listed among NYC appeals; State appeal under Education Law 310",
+      "url": "https://www.schools.nyc.gov/school-life/school-environment/get-help/parent-complaints-and-appeals"
+    },
+    {
+      "claim": "Anyone (students, parents, others) may report, including anonymously; school investigates to the extent possible",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Parent notified no later than 2 school days after report",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Investigative steps (statements, evidence) within 5 school days",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Written determination to parents within 10 school days",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Individual support plan required after 2 or more substantiated violations in same school year",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Immediate steps to stop conduct; supports include change in classes, lunch/recess, after-school schedules",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Mediation and conflict resolution never appropriate for bullying or intimidation",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Covers electronic bullying incl. social media, texting, apps, gaming, and off-campus conduct that disrupts or would foreseeably disrupt school",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Principal must contact police when conduct appears criminal",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Office of Safety and Youth Development takes reports at RespectforAll@schools.nyc.gov",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-832-student-to-student-discrimination-harassment-intimidation-and-or-bullying.pdf"
+    },
+    {
+      "claim": "Escalation Staff Assistance Request Form emailed to the superintendent's Family Support Coordinator; four qualifying reasons",
+      "url": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/request-for-escalation-staff-assistance-form-sy-24--25.pdf?sfvrsn=8d782b8c_8"
+    },
+    {
+      "claim": "Superintendents and Family Support Coordinators listed by district",
+      "url": "https://www.schools.nyc.gov/about-us/leadership/district-leadership"
+    },
+    {
+      "claim": "A-831 (student-to-student sexual harassment) has the same 2/5/10 school-day deadlines",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a-831.pdf"
+    },
+    {
+      "claim": "Section 310 appeal: 30 days; verified (notarized) petition; served personally by someone other than petitioner; questions 518-474-6400",
+      "url": "https://www.counsel.nysed.gov/appeals/instruction"
+    },
+    {
+      "claim": "Decision about 8 to 10 months after petition filed; no lawyer required",
+      "url": "https://www.counsel.nysed.gov/appeals/faqs"
+    },
+    {
+      "claim": "Appeal sample forms",
+      "url": "https://www.counsel.nysed.gov/sample-forms"
+    },
+    {
+      "claim": "Education Law 310 appeals regulations page",
+      "url": "https://www.counsel.nysed.gov/appeals/ed-law-regs"
+    },
+    {
+      "claim": "Mayor appoints 13 of 24 voting members of the city board (PEP); version effective until June 30, 2028",
+      "url": "https://www.nysenate.gov/legislation/laws/EDN/2590-B"
+    },
+    {
+      "claim": "Chancellor serves at the pleasure of and is employed by the mayor (until June 30, 2028)",
+      "url": "https://www.nysenate.gov/legislation/laws/EDN/2590-H"
+    },
+    {
+      "claim": "PEP speaker sign-up and written public comment form",
+      "url": "https://www.schools.nyc.gov/get-involved/families/panel-for-education-policy"
+    },
+    {
+      "claim": "CECs evaluate superintendents",
+      "url": "https://www.schools.nyc.gov/get-involved/families/education-councils"
+    },
+    {
+      "claim": "Find Council member by address",
+      "url": "https://council.nyc.gov/districts/"
+    },
+    {
+      "claim": "Council Education Committee covers the Department of Education",
+      "url": "https://council.nyc.gov/committees/education/"
+    },
+    {
+      "claim": "Public Advocate hotline 212-669-7250, gethelp@advocate.nyc.gov",
+      "url": "https://advocate.nyc.gov/"
+    },
+    {
+      "claim": "Public Advocate elected citywide; investigates complaints about city services",
+      "url": "https://advocate.nyc.gov/about/"
+    },
+    {
+      "claim": "OCR complaint within 180 days; covers race, national origin, sex, disability",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "DHR complaint within three years of most recent incident (on/after Feb 15, 2024); phone 844-697-3471",
+      "url": "https://dhr.ny.gov/complaint"
+    },
+    {
+      "claim": "Human Rights Law covers students of public secondary schools",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-expanding-discrimination-protections-human-rights-law"
+    },
+    {
+      "claim": "State special education complaint must allege violation within one year",
+      "url": "https://www.nysed.gov/special-education/state-complaint"
+    },
+    {
+      "claim": "SCI phone 212-510-1500; investigates wrongdoing in NYC schools",
+      "url": "https://nycsci.org/"
+    },
+    {
+      "claim": "SCI online complaint form",
+      "url": "https://nycsci.org/online-complaint-form/"
+    },
+    {
+      "claim": "Bullying transfer requests via school or Family Welcome Center, must be approved and expedited",
+      "url": "https://www.schools.nyc.gov/enrollment/enrollment-help/transfers"
+    },
+    {
+      "claim": "Safety transfer: request via school or FWC with written statement; police report not required; decision within 1 week of documentation",
+      "url": "https://www.schools.nyc.gov/docs/default-source/default-document-library/a101-admissions-readmissions-transfers-english.pdf"
+    },
+    {
+      "claim": "FWC appointment help 718-935-2828",
+      "url": "https://www.schools.nyc.gov/enrollment/enrollment-help/family-welcome-centers"
+    },
+    {
+      "claim": "Dignity for All Students Act is Education Law Article 2",
+      "url": "https://www.nysenate.gov/legislation/laws/EDN/A2"
+    },
+    {
+      "claim": "AFC Education Helpline 866-427-6033, Monday-Thursday 10am-4pm",
+      "url": "https://www.advocatesforchildren.org/get-help/"
+    },
+    {
+      "claim": "YRBS H23 NYC series 11.7, 13.9, 14.8, 15.5, 17.1, 10.7, 18.9, 16.9 (2011-2025); NYS, US, LA, San Diego, Houston series match data/yrbs-h23.json",
+      "url": "https://yrbs-explorer.services.cdc.gov/api/ChartData?QuestionId=H23&LocationId=NYC"
+    }
+  ]
+}

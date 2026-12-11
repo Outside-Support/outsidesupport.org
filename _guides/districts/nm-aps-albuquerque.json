@@ -1,0 +1,538 @@
+{
+  "key": "aps-albuquerque",
+  "state_code": "nm",
+  "state_name": "New Mexico",
+  "slug": "aps-albuquerque",
+  "index_label": "APS (Albuquerque Public Schools)",
+  "district_name": "Albuquerque Public Schools",
+  "alternate_names": [
+    "APS",
+    "Albuquerque Public Schools Board of Education",
+    "APS Albuquerque"
+  ],
+  "locality": "Albuquerque",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Albuquerque Public Schools (APS)",
+  "meta_description": "How to report bullying in Albuquerque Public Schools, what APS Procedural Directive PJ8 and New Mexico's bullying rule require of the school, and eight steps to escalate up to the elected APS Board of Education.",
+  "og_description": "How to report bullying in APS, what the school must do, and every step above the principal. Independent guide for Albuquerque parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Albuquerque Public Schools, New Mexico. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in APS, what the school must do under PJ8 and state rule, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "APS (Albuquerque Public Schools)",
+  "crumb": "APS",
+  "eyebrow": "Albuquerque Public Schools · New Mexico",
+  "h1": "How to report bullying in Albuquerque Public Schools",
+  "quick": {
+    "heading": "APS has no bullying form. Report to the principal in writing",
+    "body": "Each school runs its own reporting process. State rule says staff must tell the school's designated administrator within 2 calendar days and the school must give a bullied student a safety support plan.",
+    "buttons": [
+      {
+        "label": "APS bullying directive (PJ8)",
+        "href": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention"
+      },
+      {
+        "label": "Discrimination or bias: EOS form",
+        "href": "https://www.aps.edu/report-a-concern/"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "If the bullying targets race, disability, sex, sexual orientation, gender identity, religion or another protected trait, also report it to APS Equal Opportunity Services: eosoffice@aps.edu or 505-855-9831. Questions: APS Service Center, 505-855-9040, servicecenter@aps.edu."
+  },
+  "steps_heading": "The APS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal. Ask who the school's point of contact for bullying is; state rule requires each school to name one. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Written report → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Email or hand the principal a written report. APS has no district bullying form; each principal runs the school's own reporting process under <a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention\" rel=\"noopener\">Procedural Directive PJ8</a>.",
+            "If the bullying targets a protected trait, also file with Equal Opportunity Services (EOS): <a href=\"https://www.aps.edu/report-a-concern/\" rel=\"noopener\">online form or PDF</a>, eosoffice@aps.edu or 505-855-9831. EOS does not take general bullying.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · PJ8 · 6.12.7 NMAC",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Staff who see or hear of bullying report it to the designated administrator",
+                "Immediately (APS). 2 calendar days (state rule)"
+              ],
+              [
+                "Tell the parents of both students",
+                "No deadline set"
+              ],
+              [
+                "Investigate",
+                "\"Promptly\". No day count in APS or state rules"
+              ],
+              [
+                "Write a student safety support plan for your child",
+                "Required by state rule. No deadline set"
+              ],
+              [
+                "Keep the report and investigation records",
+                "At least 4 years"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "PJ8 was last revised in 2013 and sets no investigation deadline, no written outcome and no appeal. For bias-based cases EOS must start investigating within 10 business days and send written results within 45 business days."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (APS PJ8 and 6.12.7 NMAC) made [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under APS Procedural Directive PJ8 and 6.12.7 NMAC. Please confirm by email:\n\n1. The name of the administrator investigating, and the date the investigation started.\n2. The student safety support plan the state rule requires for [NAME], and what is in place now.\n3. The date I will receive the outcome in writing.\n4. How I can appeal the outcome. State rule requires an appeal process for the targeted student.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "a week passes with no safety plan or outcome, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Service Center · Superintendent · EOS",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Student, Parent and Employee Service Center</strong>, the next level under APS complaint rules: 505-855-9040 or 505-855-9050, servicecenter@aps.edu, 6400 Uptown Blvd. NE, Suite 100 West. Monday to Friday, 8:30am to 4pm.",
+            "<strong>Deputy superintendent or Superintendent</strong>, if the Service Center does not resolve it. Use <a href=\"https://www.aps.edu/contact-us\" rel=\"noopener\">Let's Talk</a> or ask the Service Center to route it.",
+            "<strong>Equal Opportunity Services</strong> for bullying based on a protected trait: 505-855-9831, eosoffice@aps.edu, 6400 Uptown Blvd. NE, Suite 550 East.",
+            "<strong>APS Police</strong>: 505-243-7712."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you get an outcome you disagree with."
+    },
+    {
+      "title": "Formal complaint and appeals",
+      "toc": "Formal complaint and appeals",
+      "who": "Bias cases: two levels · General bullying: none written",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>General bullying</strong>",
+                "Complaint to the Service Center, then the deputy superintendent or Superintendent (<a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/k.-school-community-home-relations/community-complaints-and-inquiries\" rel=\"noopener\">PK6</a>)",
+                "None",
+                "None set"
+              ],
+              [
+                "<strong>EOS formal complaint</strong> (protected trait)",
+                "<a href=\"https://www.aps.edu/report-a-concern/\" rel=\"noopener\">EOS form</a>, email, phone, mail or in person",
+                "180 days after the incident",
+                "Start in 10 business days. Written results in 45 business days"
+              ],
+              [
+                "<strong>Appeal of the EOS decision</strong>",
+                "Written appeal to the Superintendent, heard by a panel",
+                "10 business days",
+                "Written decision 15 calendar days after the panel's hearing. Final"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "New Mexico's bullying rule requires APS to have an appeal process for a targeted student unhappy with the investigation, but PJ8 does not include one. Ask the Service Center in writing how to appeal."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "APS Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>APS Board of Education</strong> has 7 members, each elected from a district. It hires the Superintendent and sets policy."
+        },
+        {
+          "ul": [
+            "Find your board district on the <a href=\"https://voterportal.servis.sos.state.nm.us/WhereToVote.aspx\" rel=\"noopener\">state voter portal</a>, or email boarded@aps.edu with your street address. Board office: 505-880-3729.",
+            "<a href=\"https://www.aps.edu/about-us/board/board-meetings/public-comment\" rel=\"noopener\">Sign up to speak</a> at a board meeting (first and third Wednesday, 5pm). Sign-up opens at 8am on the meeting day; comments are usually 2 minutes."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://www.nmlegis.gov/Members/Find_My_Legislator\" rel=\"noopener\">state representative and senator</a> oversee the Public Education Department, which writes the state bullying rule."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. Denver office: 303-844-5695. Or the <a href=\"https://www.dws.nm.gov/Filing-a-Charge-of-Discrimination\" rel=\"noopener\">New Mexico Human Rights Bureau</a> within 300 days: 505-827-6838, 1-800-566-9471.",
+            "<strong>Racism at school.</strong> State Anti-Racism, Anti-Oppression Hotline: 833-485-1335, ARAO.Hotline@state.nm.us.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://web.ped.nm.gov/bureaus/special-education/dispute-resolution/state-complaint/\" rel=\"noopener\">state special education complaint</a> with the Public Education Department within 1 year: dispute.resolution@ped.nm.gov.",
+            "<strong>A staff member is involved.</strong> Report a licensed educator to the Public Education Department with its <a href=\"https://web.ped.nm.gov/bureaus/licensure/complaints/complaint-form/\" rel=\"noopener\">licensure complaint form</a>.",
+            "<strong>Threats or assault.</strong> Call 911. APS Police: 505-243-7712. Albuquerque Police non-emergency: 505-242-COPS."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Transfer request",
+      "blocks": [
+        {
+          "p": "Request a transfer in ParentVUE."
+        },
+        {
+          "ul": [
+            "Requests for the current year are taken any time and reviewed weekly. Offers depend on space.",
+            "\"Student safety\" and \"extreme hardship\" are lottery preferences, behind students who live in the boundary and some other groups.",
+            "You have 10 calendar days to accept an offer. Only one transfer per year, and APS does not provide transportation.",
+            "The Superintendent or a designee can also approve an administrative transfer when it enhances the child's welfare. Ask the Service Center.",
+            "Help: APS Service Center, 505-855-9040. For bias-based cases, ask EOS about interim schedule changes while it investigates."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.aps.edu/schools/transfers/change-schools\" rel=\"noopener\">APS transfer page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in APS getting better or worse?",
+    "verdict": "Slightly better, and below the state and the country. 15.6% of Albuquerque high schoolers said they were bullied at school in 2025, down from 17.5% in 2023 and 16.6% in 2019.",
+    "tiles": [
+      {
+        "label": "Since 2019",
+        "value": "↓ to 15.6%",
+        "detail": "of high schoolers say they were bullied at school, down from 16.6%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 17.5%",
+        "detail": "to 15.6% in 2025. The 11.9% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below state and U.S.",
+        "detail": "17.3% in New Mexico, 19.7% nationally, 16.9% in New York City, 13.3% in Houston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Albuquerque and five comparisons, 2019 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Albuquerque data starts in 2019. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Albuquerque was 16.6% in 2019, dipped to 11.9% in 2021, rose to 17.5% in 2023 and was 15.6% in 2025. New Mexico was 17.3% and the United States 19.7% in 2025.",
+      "series": [
+        {
+          "k": "Albuquerque",
+          "me": 1,
+          "v": [
+            16.6,
+            11.9,
+            17.5,
+            15.6
+          ]
+        },
+        {
+          "k": "New Mexico",
+          "v": [
+            17.4,
+            13.3,
+            16.3,
+            17.3
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention\" rel=\"noopener\"><strong>APS Procedural Directive PJ8</strong></a>, Bullying and Cyberbullying Prevention: staff reporting and the school's reporting process in steps 2 and 3.",
+    "<a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/discrimination-and-harassment-students\" rel=\"noopener\"><strong>APS Procedural Directive PJ14</strong></a>, Discrimination and Harassment: Students: the EOS complaint and appeal deadlines in step 5.",
+    "<a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/students-attending-a-school-outside-their-attendance-boundaries\" rel=\"noopener\"><strong>APS Procedural Directive PJ53</strong></a>: transfers and the student safety preference in step 8.",
+    "<a href=\"https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf\" rel=\"noopener\"><strong>6.12.7 NMAC</strong></a>, Safe Schools for All Students: the state rule requiring the 2-day staff report, parent notice, a safety support plan and an appeal process.",
+    "<a href=\"https://www.dws.nm.gov/Filing-a-Charge-of-Discrimination\" rel=\"noopener\"><strong>New Mexico Human Rights Act</strong></a>: bans discrimination in public accommodations, enforced by the Human Rights Bureau.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions APS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in APS anonymously?",
+      "a": "State rule requires every district to offer anonymous reporting, but no student can be formally disciplined on an anonymous report alone. PJ8 tells each principal to keep reporters' identities confidential. Ask the school how its anonymous option works."
+    },
+    {
+      "q": "Does APS handle bullying that happens online or off campus?",
+      "a": "Yes. PJ8 bans bullying by students on or off campus, including online bullying on district technology or personal devices. APS may also act on online bullying outside school if it disrupts another student's safe environment."
+    },
+    {
+      "q": "What can happen to the student who bullied my child?",
+      "a": "The APS Code of Conduct lets middle and high schools suspend for up to 1 day for a first bullying violation, 3 days for a second, 5 days and a school contract for a third, and refer a fourth to a long-term suspension hearing. Schools are told to use interventions first."
+    },
+    {
+      "q": "Does APS keep records of bullying reports?",
+      "a": "Yes. State rule requires each school to keep bullying reports and investigations for at least 4 years, and APS must report the number of bullying and harassment incidents to the Public Education Department every year."
+    }
+  ],
+  "sources": "APS <a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention\" rel=\"noopener\">Procedural Directive PJ8</a>, PJ14, PJ53 and PK6, the 2026-27 <a href=\"https://www.aps.edu/schools/student-handbook\" rel=\"noopener\">APS Handbook for Student Success</a>, <a href=\"https://www.aps.edu/equal-opportunity-services\" rel=\"noopener\">Equal Opportunity Services</a>, the <a href=\"https://www.aps.edu/service-center\" rel=\"noopener\">Service Center</a> and the <a href=\"https://www.aps.edu/about-us/board\" rel=\"noopener\">Board of Education</a>. New Mexico <a href=\"https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf\" rel=\"noopener\">6.12.7 NMAC</a>, Public Education Department and Human Rights Bureau. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "PJ8 (last revised May 2013) has no investigation deadline, written outcome, safety support plan or appeal, although 6.12.7.8 NMAC (2019) requires a safety support plan and an appeal process. The page shows both and tells parents to ask the Service Center how to appeal; no APS page describing a bullying appeal was found.",
+    "The 6.12.7 NMAC text was read from the adopted 2019 rule posted by the Legislature (nmlegis.gov) and matches the current text on Cornell LII, which lists no amendment after 11/12/2019. The official State Records Center copy (srca.nm.gov) was not reachable."
+  ],
+  "facts": [
+    {
+      "claim": "PJ8: all district personnel shall immediately report alleged or suspected bullying; principals must have a written plan with an internal reporting process that keeps reporters, witnesses and targets confidential; principal or designee shall respond consistently and promptly.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention"
+    },
+    {
+      "claim": "PJ8 prohibits bullying by students on or off campus, and bullying in a digital environment with district technology or personal devices on or off campus; APS may act on cyberbullying outside these if it disrupts a safe environment.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention"
+    },
+    {
+      "claim": "PJ8 revision history: last revised May 22, 2013; cross-references 6.12.7.8 NMAC and Board Policy JI6.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention"
+    },
+    {
+      "claim": "Board Policy JI6 Bullying Prevention archived December 4, 2024.",
+      "url": "https://www.aps.edu/about-us/old-policies-and-procedural-directives/old-policies/j-students/ji6-bullying-prevention"
+    },
+    {
+      "claim": "6.12.7.8 NMAC: policy must include oral and anonymous reporting (no formal discipline solely on an anonymous report), a method for parents to file written reports, a designated administrator to ensure prompt investigation, parent notification of both students, staff notice to the designated administrator within two calendar days, an appeal process for the targeted student, and a student safety support plan.",
+      "url": "https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf"
+    },
+    {
+      "claim": "6.12.7.8 NMAC: each public school documents reports and investigations of bullying and keeps records at least four years; districts report numbers of bullying and harassment incidents annually to PED.",
+      "url": "https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf"
+    },
+    {
+      "claim": "6.12.7.9 NMAC: each district and school identifies a point of contact for bullying-related concerns.",
+      "url": "https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf"
+    },
+    {
+      "claim": "EOS online complaint form and PDF on the Report a Concern page.",
+      "url": "https://www.aps.edu/report-a-concern/"
+    },
+    {
+      "claim": "EOS: phone (505) 855-9831, eosoffice@aps.edu, 6400 Uptown Blvd. NE Suite 550 East; EOS does not have jurisdiction over general bullying.",
+      "url": "https://www.aps.edu/equal-opportunity-services"
+    },
+    {
+      "claim": "PJ14: formal complaints in writing to EOS within 180 days from the date of the alleged act(s), by phone, email, mail, in person or web form; EOS initiates an investigation within 10 business days; written results within 45 business days; interim measures such as schedule changes may be used.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/discrimination-and-harassment-students"
+    },
+    {
+      "claim": "PJ14: written appeal to the superintendent within 10 business days; a panel issues a written decision within 15 calendar days of its hearing; the decision is final; OCR Denver (303) 844-5695; may also file with the New Mexico Human Rights Division.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/discrimination-and-harassment-students"
+    },
+    {
+      "claim": "PK6: complaints go first to the school, then to the Student, School and Community Service Center, then the deputy superintendent or Superintendent; no deadlines stated.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/k.-school-community-home-relations/community-complaints-and-inquiries"
+    },
+    {
+      "claim": "Handbook: parents go to the teacher, then principal, then the Student, Family, and Employee Service Center.",
+      "url": "https://www.aps.edu/schools/student-handbook/parent-legal-guardian-and-student-rights-and-responsibilities"
+    },
+    {
+      "claim": "Service Center: (505) 855-9040 or (505) 855-9050, servicecenter@aps.edu, 6400 Uptown Blvd NE Suite 100W.",
+      "url": "https://www.aps.edu/schools/student-handbook/contact-information"
+    },
+    {
+      "claim": "Service Center hours Monday to Friday 8:30 a.m. to 4 p.m.; manages student transfers.",
+      "url": "https://www.aps.edu/service-center"
+    },
+    {
+      "claim": "State Anti-Racism, Anti-Oppression Hotline (833) 485-1335, ARAO.Hotline@state.nm.us.",
+      "url": "https://www.aps.edu/schools/student-handbook/contact-information"
+    },
+    {
+      "claim": "Let's Talk is APS's online tool for questions and concerns.",
+      "url": "https://www.aps.edu/contact-us"
+    },
+    {
+      "claim": "APS Police main phone (505) 243-7712.",
+      "url": "https://www.aps.edu/police"
+    },
+    {
+      "claim": "Code of Conduct bullying consequences: middle/high up to 1 day, 3 days, 5 days plus school contract, then long-term suspension hearing; K-3 generally no more than 3 days; use intervention strategies; referral to EOS if based on protected category.",
+      "url": "https://www.aps.edu/schools/student-handbook/aps-student-code-of-conduct/student-violation-definitions-consequences-disposition/bullying"
+    },
+    {
+      "claim": "Board of Education: 7 members by district; employs the superintendent and sets policy; board does not address personnel issues other than the superintendent; meets first and third Wednesday at 5 p.m.; (505) 880-3729, boarded@aps.edu.",
+      "url": "https://www.aps.edu/about-us/board"
+    },
+    {
+      "claim": "To find your board member, email boarded@aps.edu with your full street address, or find your APS district via the linked state voter portal (WhereToVote.aspx).",
+      "url": "https://www.aps.edu/about-us/board/board-members"
+    },
+    {
+      "claim": "Board members are elected by board district (board elections held Nov. 4, 2025 for districts 3, 6 and 7).",
+      "url": "https://www.aps.edu/about-us/board/board-members/school-board-districts"
+    },
+    {
+      "claim": "Public comment sign-up opens 8 a.m. on the meeting day and closes at the start of the meeting; comments generally 2 minutes.",
+      "url": "https://www.aps.edu/about-us/board/board-meetings/public-comment"
+    },
+    {
+      "claim": "New Mexico Legislature Find My Legislator lookup.",
+      "url": "https://www.nmlegis.gov/Members/Find_My_Legislator"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Human Rights Bureau: charge must be filed within 300 days of the most recent act; covers public accommodations; (505) 827-6838, toll-free 1-800-566-9471.",
+      "url": "https://www.dws.nm.gov/Filing-a-Charge-of-Discrimination"
+    },
+    {
+      "claim": "PED Office of Special Education receives state complaints online, by mail or at dispute.resolution@ped.nm.gov.",
+      "url": "https://web.ped.nm.gov/bureaus/special-education/dispute-resolution/"
+    },
+    {
+      "claim": "State complaint process and forms.",
+      "url": "https://web.ped.nm.gov/bureaus/special-education/dispute-resolution/state-complaint/"
+    },
+    {
+      "claim": "A special education state complaint must allege a violation within one year before it is received.",
+      "url": "https://www.ecfr.gov/current/title-34/section-300.153"
+    },
+    {
+      "claim": "PED Licensure Complaint Form for reporting educator misconduct.",
+      "url": "https://web.ped.nm.gov/bureaus/licensure/complaints/complaint-form/"
+    },
+    {
+      "claim": "Albuquerque Police: emergencies 911, non-emergency 505-242-COPS.",
+      "url": "https://www.cabq.gov/police"
+    },
+    {
+      "claim": "Transfers requested through ParentVUE; Service Center help at (505) 855-9040.",
+      "url": "https://www.aps.edu/schools/transfers/change-schools"
+    },
+    {
+      "claim": "Current-year transfers can be submitted any time; reviewed weekly; one transfer per year; 10 calendar days to accept.",
+      "url": "https://www.aps.edu/schools/transfers/transfer-faqs"
+    },
+    {
+      "claim": "PJ53: student safety and extreme hardship are lottery preferences after higher priority groups; one transfer per year; 10 calendar days to accept.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/students-attending-a-school-outside-their-attendance-boundaries"
+    },
+    {
+      "claim": "Transportation is only provided to a student's neighborhood school.",
+      "url": "https://www.aps.edu/schools/transfers/change-schools"
+    },
+    {
+      "claim": "CDC YRBS H23 (bullied on school property), Albuquerque: 16.6% 2019, 11.9% 2021, 17.5% 2023, 15.6% 2025; New Mexico 17.4, 13.3, 16.3, 17.3; U.S. 19.5, 15.0, 19.2, 19.7.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "6.12.7.8 NMAC current text (eff. 11/12/2019): staff notify the designated administrator within two calendar days; appeal process; student safety support plan; records kept no less than four years.",
+      "url": "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-6.12.7.8"
+    },
+    {
+      "claim": "PED State Complaint Manual: complaint must allege a violation not more than one year before PED receives it (34 CFR 300.153, 6.31.2.13 NMAC); dispute.resolution@ped.nm.gov.",
+      "url": "https://web.ped.nm.gov/wp-content/uploads/2025/12/State-Administrative-Complaints-Manual_Final.pdf"
+    },
+    {
+      "claim": "Code of Conduct bullying page lists EOS at 6400 Uptown Blvd NE Suite 550E, eosoffice@aps.edu, (505) 855-9831.",
+      "url": "https://www.aps.edu/schools/student-handbook/aps-student-code-of-conduct/student-violation-definitions-consequences-disposition/bullying"
+    },
+    {
+      "claim": "PJ14: parents may report discrimination directly to EOS or to civil rights entities such as the New Mexico Human Rights Division.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/discrimination-and-harassment-students"
+    },
+    {
+      "claim": "PJ53 exceptions: the superintendent or designee may initiate administrative enrollments or exempt a student from the transfer process when the transfer enhances the child's welfare.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/students-attending-a-school-outside-their-attendance-boundaries"
+    },
+    {
+      "claim": "Transfer FAQs: current-year applications any time during the school year, reviewed weekly; one transfer per year; ten calendar days to accept.",
+      "url": "https://www.aps.edu/schools/transfers/transfer-faqs"
+    }
+  ]
+}

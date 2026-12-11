@@ -1,0 +1,548 @@
+{
+  "key": "cmsd",
+  "state_code": "oh",
+  "state_name": "Ohio",
+  "slug": "cmsd-cleveland",
+  "index_label": "CMSD (Cleveland Metropolitan School District)",
+  "district_name": "Cleveland Metropolitan School District",
+  "alternate_names": [
+    "CMSD",
+    "Cleveland Metropolitan Schools",
+    "Cleveland Municipal School District",
+    "Cleveland public schools"
+  ],
+  "locality": "Cleveland",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Cleveland Metropolitan School District (CMSD)",
+  "meta_description": "How to report bullying in CMSD under Board Policy JFCF, what the school must do, and eight steps to escalate if the Cleveland Metropolitan School District doesn't act, up to the Mayor who appoints the board.",
+  "og_description": "The CMSD bullying policy, how to report, and every step above the principal. Independent guide for Cleveland parents.",
+  "search_summary": "A sample parent guide to reporting bullying in the Cleveland Metropolitan School District, Ohio. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in CMSD, what the school must do, and eight escalation steps, from the principal to the Mayor of Cleveland.",
+  "breadcrumb_name": "CMSD (Cleveland Metropolitan School District)",
+  "crumb": "CMSD",
+  "eyebrow": "Cleveland Metropolitan School District · Ohio",
+  "h1": "How to report bullying in Cleveland schools",
+  "quick": {
+    "heading": "Report CMSD bullying to the principal, in writing",
+    "body": "Anyone can report, and you can stay anonymous. The principal must tell the parents involved, investigate and record a decision. Neither CMSD policy nor Ohio law sets a deadline.",
+    "buttons": [
+      {
+        "label": "Report through Anonymous Alerts",
+        "href": "https://www.anonymousalerts.com/clevelandmetrosd/default.aspx"
+      },
+      {
+        "label": "Discrimination or sexual harassment form (PDF)",
+        "href": "https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "CMSD has no bullying report form; email the principal. Safety hotline: 216-838-SAFE (7233). Rules: <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">Board Policy JFCF</a>."
+  },
+  "steps_heading": "The CMSD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then email the teacher or principal and ask what will change. CMSD's customer care rules say families should get a reply within 24 hours."
+        }
+      ],
+      "move_on": "it happens again, or a day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Email or Anonymous Alerts → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Email the principal and say you are reporting bullying under Board Policy JFCF.",
+            "Or use <a href=\"https://www.anonymousalerts.com/clevelandmetrosd/default.aspx\" rel=\"noopener\">Anonymous Alerts</a>, on the web or in the app (login and password: clevelandmetro).",
+            "If the bullying targets race, sex, disability, religion, sexual orientation, gender identity or another protected trait, also send the <a href=\"https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf\" rel=\"noopener\">Policy AC complaint form</a> to the Title IX Coordinator: TitleIX_EEO@ClevelandMetroSchools.org, 216-838-0070.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Board Policy JFCF",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Reply to your email",
+                "24 hours (CMSD customer care protocol)"
+              ],
+              [
+                "Tell the parents of the students involved",
+                "No deadline set"
+              ],
+              [
+                "Investigate, and write down the report and the decision",
+                "No deadline set"
+              ],
+              [
+                "Plan how to protect your child from more bullying and from retaliation",
+                "No deadline set"
+              ],
+              [
+                "Finish a discrimination or discriminatory harassment investigation (Policy AC)",
+                "Aims for 60 calendar days; if longer, must tell you when it will finish"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Because there is no bullying deadline, ask the principal to name a date in writing."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Board Policy JFCF) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under CMSD Board Policy JFCF. Please confirm by email:\n\n1. Who is investigating, and the date the investigation will finish.\n2. The strategy the school has put in place to protect [NAME] from further bullying and retaliation, as the policy requires.\n3. That I will receive a copy of the written report and determination once it is complete.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "the principal gives no date, misses it, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Network Leader · Ombuds Office · Central office",
+      "blocks": [
+        {
+          "p": "Board Policy KL sets the order for complaints: school staff, principal, Network Leader, Ombuds, then the CEO or the Board."
+        },
+        {
+          "ul": [
+            "<strong>Your school's Network Leader.</strong> Ask the principal which network the school is in. Network Leaders are in the Office of Schools section of the <a href=\"https://www.clevelandmetroschools.org/academics/academic-administrative-staff-directory\" rel=\"noopener\">staff directory</a>.",
+            "<strong>Ombuds Office</strong>, which handles bullying disputes: 216-838-0090 (24-hour message line), 1111 Superior Ave. E, 2nd floor.",
+            "<strong>Title IX Coordinator and Director of EEO</strong> for bias, discrimination or sexual harassment: 216-838-0070, TitleIX_EEO@ClevelandMetroSchools.org.",
+            "<strong>Safety and Security</strong> for threats or violence: hotline 216-838-SAFE (7233), dispatch 216-838-7777."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a decision you disagree with."
+    },
+    {
+      "title": "Formal complaint and appeals",
+      "toc": "Formal complaint and appeals",
+      "who": "Board of Education · Title IX appeal · No state appeal",
+      "blocks": [
+        {
+          "p": "Policy JFCF has no appeal of a principal's bullying decision."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Complaint about a staff member</strong> (Policy KL)",
+                "A formal, written, signed complaint to the Board of Education, 1111 Superior Ave. E, Suite 1800, Cleveland, OH 44114. The Board sends it to the CEO for review",
+                "None",
+                "None published. You can then appeal to the Board, which decides whether to hear it"
+              ],
+              [
+                "<strong>Discrimination or bias decision</strong> (Policy AC)",
+                "No appeal",
+                "None",
+                "Aims to finish the investigation in 60 calendar days"
+              ],
+              [
+                "<strong>Title IX sexual harassment decision</strong>",
+                "Write to the Title IX Coordinator with the specific reasons",
+                "10 calendar days after the decision",
+                "10 school days after both sides' 10-day response period"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Ohio law gives no state-level appeal of a school's bullying decision: Ohio Revised Code 3313.666 requires each district to have a bullying policy but sets no investigation deadline and no appeal."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Mayor of Cleveland · State legislators",
+      "blocks": [
+        {
+          "p": "Cleveland's school board is not elected. Under state law the <strong>Mayor of Cleveland</strong> appoints all nine voting members from a slate picked by a nominating panel, and must agree when the board hires the CEO."
+        },
+        {
+          "ul": [
+            "<strong>Mayor Justin M. Bibb.</strong> 216-664-2000, MayorBibb@clevelandohio.gov, 601 Lakeside Ave.",
+            "<strong>Board of Education office:</strong> 216-838-0000. <a href=\"https://www.clevelandmetroschools.org/board-of-education\" rel=\"noopener\">Sign up to speak</a> at the monthly business meeting. The form opens the morning after the work session and closes at noon on meeting day; the first 13 speakers get three minutes each. Help with the form: 216-838-0032."
+          ]
+        },
+        {
+          "p": "Your state <a href=\"https://www.ohiohouse.gov/members/district-map\" rel=\"noopener\">representative</a> and <a href=\"https://www.ohiosenate.gov/members/district-map\" rel=\"noopener\">senator</a> (look up by address) wrote the Ohio bullying law and the law that puts the Mayor in charge of CMSD."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. OCR handles Ohio from its Denver office: 303-844-5695, OCR.Denver@ed.gov. The <a href=\"https://civ.ohio.gov/how-to-file-a-charge\" rel=\"noopener\">Ohio Civil Rights Commission</a> takes charges about places of public accommodation within six months; call 1-888-278-7101 to ask whether it will take a school case.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://education.ohio.gov/Topics/Special-Education/Dispute-Resolution\" rel=\"noopener\">state special education complaint</a> with the Ohio Department of Education and Workforce within one year: oeccomplaints@education.ohio.gov. Findings are due within 60 days.",
+            "<strong>A staff member is involved.</strong> Report a licensed educator to the State Board of Education's Office of Professional Conduct with the <a href=\"https://sboe.ohio.gov/static/Professional-Conduct/Citizen-Reporting-Form.pdf\" rel=\"noopener\">citizen reporting form</a>: 855-983-4868, educator.conduct@sboe.ohio.gov.",
+            "<strong>Threats or assault.</strong> Call 911, or CMSD Safety and Security dispatch at 216-838-7777.",
+            "<strong>Anonymous tip.</strong> Safer Ohio School Tip Line: call or text 844-723-3764, 24 hours a day."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Transfer request",
+      "blocks": [
+        {
+          "p": "CMSD has no bullying transfer. There are two routes."
+        },
+        {
+          "ul": [
+            "<strong>Safety exception.</strong> The Code of Conduct lets the CEO or a designee move a student to another school for health or safety reasons. It is written as an involuntary transfer, so ask the principal or Ombuds in writing whether it can be used for your child. No timeline is published.",
+            "<strong>Open enrollment transfer.</strong> Send the <a href=\"https://resources.finalsite.net/images/v1745946998/clevelandmetroschoolsorg/hbliczme88mswcjfewxa/transferrequestform_interactive.pdf\" rel=\"noopener\">Transfer Request Form</a> to the Office of School Choice and Enrollment, 216-838-3675. Transfers depend on space at the school and grade. This school year's transfer window was September 8-11; School Choice for next year opens in January 2027.",
+            "Students with an IEP go through the Special Education Office: 216-838-7733."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.clevelandmetroschools.org/services/registration-and-enrollment/student-registration-and-enrollment-faqs\" rel=\"noopener\">CMSD enrollment and transfer FAQs ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in CMSD getting better or worse?",
+    "verdict": "Better than in 2015, level since 2019, and well below the country. About 1 in 8 Cleveland high schoolers said they were bullied at school in 2023, down from 16.1% in 2015.",
+    "tiles": [
+      {
+        "label": "Since 2015",
+        "value": "↓ to 12.9%",
+        "detail": "of high schoolers say they were bullied at school, down from 16.1%"
+      },
+      {
+        "label": "Since 2019",
+        "value": "Level",
+        "detail": "12.9% in 2019 and in 2023. The 9.2% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Lowest shown",
+        "detail": "19.2% nationally, 18.9% in New York City, 15.7% in Houston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Cleveland and four comparisons, 2015 to 2023",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. 2023 is Cleveland's latest survey. Ohio is not shown because it has no 2015 or 2017 result. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2015,
+        2017,
+        2019,
+        2021,
+        2023
+      ],
+      "labels": [
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Cleveland fell from 16.1% in 2015 to 12.9% in 2019, dipped to 9.2% in 2021, and was 12.9% in 2023. The United States was 19.2% in 2023, New York City 18.9%, Houston 15.7% and Los Angeles 15.3%.",
+      "series": [
+        {
+          "k": "Cleveland",
+          "me": 1,
+          "v": [
+            16.1,
+            13.4,
+            12.9,
+            9.2,
+            12.9
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            13.1,
+            13.1,
+            12.5,
+            9.2,
+            15.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\"><strong>CMSD Board Policy JFCF</strong></a>, Student Harassment, Intimidation and Bullying: the duties in step 3, reprinted in the <a href=\"https://www.clevelandmetroschools.org/students/student-code-of-conduct\" rel=\"noopener\">Student Code of Conduct</a>.",
+    "<a href=\"https://www.clevelandmetroschools.org/board-of-education/section-a/ac-prohibiting-sexual-harassment-discriminatory-harassment-and-discrimination\" rel=\"noopener\"><strong>CMSD Board Policy AC</strong></a>: discrimination and harassment complaints and the 60-day investigation. The <a href=\"https://resources.finalsite.net/images/v1745948223/clevelandmetroschoolsorg/sbtrvcmu7rd8yesstrl4/titleixgrievanceprocedures.pdf\" rel=\"noopener\">Title IX procedures</a> cover sexual harassment and its appeal.",
+    "<a href=\"https://www.clevelandmetroschools.org/board-of-education/section-k/kl-community-feedback-and-complaints\" rel=\"noopener\"><strong>CMSD Board Policy KL</strong></a>: the complaint order in step 4 and complaints about staff in step 5.",
+    "<a href=\"https://codes.ohio.gov/ohio-revised-code/section-3313.666\" rel=\"noopener\"><strong>Ohio Revised Code 3313.666</strong></a>: the state bullying law. It requires parent notice, an investigation, a protection strategy and anonymous reporting, but no deadlines.",
+    "<a href=\"https://codes.ohio.gov/ohio-revised-code/section-3311.71\" rel=\"noopener\"><strong>Ohio Revised Code 3311.71</strong></a>: the Mayor appoints the Cleveland school board.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions CMSD parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in CMSD anonymously?",
+      "a": "Yes. Policy JFCF allows anonymous reports, and Anonymous Alerts lets you message staff without giving your name. Give your name if you want the written decision."
+    },
+    {
+      "q": "Can I see the school's report on my child's case?",
+      "a": "Yes. Policy JFCF and Ohio law give parents access to the written report and determination, to the extent federal student privacy law allows. Ask the principal for it in writing."
+    },
+    {
+      "q": "Does the CMSD policy cover cyberbullying and dating violence?",
+      "a": "Yes. Policy JFCF covers cyberbullying, including slurs, rumors, threats and fake pictures, and dating violence. Ohio law covers school property, buses and school events."
+    },
+    {
+      "q": "Does contacting the Ombuds count as reporting to the district?",
+      "a": "No. CMSD says contacting the Ombuds Office does not put the district on official notice. Report to the principal in writing as well."
+    }
+  ],
+  "sources": "CMSD Board Policies <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">JFCF</a>, AC, KL and JECBD, the 2026-27 <a href=\"https://www.clevelandmetroschools.org/students/student-code-of-conduct\" rel=\"noopener\">Student Code of Conduct</a>, the <a href=\"https://www.clevelandmetroschools.org/parents/civil-rights-notices\" rel=\"noopener\">Civil Rights Notices</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/resolution-process\" rel=\"noopener\">Ombuds Office</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/safety-and-security\" rel=\"noopener\">Safety and Security</a> and <a href=\"https://www.clevelandmetroschools.org/board-of-education\" rel=\"noopener\">Board of Education</a> pages. Ohio Revised Code <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3313.666\" rel=\"noopener\">3313.666</a> and <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3311.71\" rel=\"noopener\">3311.71</a>. Ohio Department of Education and Workforce <a href=\"https://education.ohio.gov/Topics/Student-Supports/Safe-and-Supportive-Schools/Anti-Harassment-Intimidation-and-Bullying-Resource\" rel=\"noopener\">bullying page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "The Safety and Security hotline is 216-838-SAFE (7233) on the Safety and Security page, but the 2026-27 Code of Conduct prints 216.838.SAFE (7223). The page shows 216-838-SAFE (7233), which matches the letters and the department's own page.",
+    "That Ohio has no state-level appeal of a bullying decision is drawn from the absence of one in ORC 3313.666 and on the DEW bullying page, not from a page that says so.",
+    "The Ohio Civil Rights Commission's pages list places of public accommodation but do not say whether a public K-12 school counts; the page tells parents to call first.",
+    "No CMSD page names a safety or bullying transfer; the safety exception rests on the Code of Conduct's student assignment section (XIII.B), which is written for involuntary transfers."
+  ],
+  "facts": [
+    {
+      "claim": "Anonymous Alerts lets students, parents or community members send 1-way or 2-way anonymous reports to district or school staff; web reports at www.anonymousalerts.com/clevelandmetrosd; app login and password clevelandmetro.",
+      "url": "https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/safety-and-security/anonymous-alerts"
+    },
+    {
+      "claim": "Policy JFCF: violations are reported to the principal; the principal or designee notifies the involved students' parents, investigates, documents the report and determination, responds, and develops a strategy to protect the victim from future violations and retaliation.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying"
+    },
+    {
+      "claim": "Policy JFCF: parents may access the report and determination to the extent permitted by law; a person may report anonymously; retaliation is prohibited; policy covers cyberbullying and violence within a dating relationship.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying"
+    },
+    {
+      "claim": "Policy JFCF: the CEO gives the Board Chair a quarterly report of reported violations and the District posts it on its website to the extent permitted by law. Last amended March 28, 2023.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying"
+    },
+    {
+      "claim": "Policy JFCF sets no deadlines for notice or investigation and contains no appeal.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying"
+    },
+    {
+      "claim": "2026-27 Student Code of Conduct reprints Policy JFCF (Section IX) and Policy AC (Section X); lists Office of the Ombudsman 216.838.0090, Office of Hearings & Appeals 216.838.0324, Safety & Security Hotline 216.838.SAFE (7223), dispatch 216.838.7777.",
+      "url": "https://resources.finalsite.net/images/v1782496098/clevelandmetroschoolsorg/lkmks3bs9iygcepjnrdl/CodeOfConduct26-27-web.pdf"
+    },
+    {
+      "claim": "Code of Conduct: Director of EEO/Title IX Coordinator, 1111 Superior Avenue East, Suite 1800, 216.838.0070, TitleIX_EEO@ClevelandMetroSchools.org.",
+      "url": "https://resources.finalsite.net/images/v1782496098/clevelandmetroschoolsorg/lkmks3bs9iygcepjnrdl/CodeOfConduct26-27-web.pdf"
+    },
+    {
+      "claim": "Code of Conduct XIII.B (Involuntary Transfer): the CEO or designee may make exceptions to the regular assignment processes on the basis of health and/or safety reasons and may transfer a student to another school.",
+      "url": "https://resources.finalsite.net/images/v1782496098/clevelandmetroschoolsorg/lkmks3bs9iygcepjnrdl/CodeOfConduct26-27-web.pdf"
+    },
+    {
+      "claim": "Policy AC: complaints of sexual harassment, discriminatory harassment or discrimination go to the Director of EEO/Title IX Coordinator, verbally or in writing using the complaint form; the District aims to complete discrimination investigations within 60 calendar days and, if longer, tells the complainant when it will finish. No appeal is described.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-a/ac-prohibiting-sexual-harassment-discriminatory-harassment-and-discrimination"
+    },
+    {
+      "claim": "Civil Rights Notices page links the Policy AC complaint form and Title IX procedures and lists the Title IX Coordinator at 216-838-0070, TitleIX_EEO@ClevelandMetroSchools.org.",
+      "url": "https://www.clevelandmetroschools.org/parents/civil-rights-notices"
+    },
+    {
+      "claim": "Sexual Harassment, Discriminatory Harassment and/or Discrimination Complaint Form lists protected classes including race, sex, religion, sexual orientation, gender identity, disability.",
+      "url": "https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf"
+    },
+    {
+      "claim": "Title IX procedures: appeal in writing to the Title IX Coordinator within ten calendar days of the determination; each party has ten calendar days to respond; the Appeal Officer issues a written decision within ten school days.",
+      "url": "https://resources.finalsite.net/images/v1745948223/clevelandmetroschoolsorg/sbtrvcmu7rd8yesstrl4/titleixgrievanceprocedures.pdf"
+    },
+    {
+      "claim": "Policy KL: complaints go in order to school personnel, principal, Network Leader, Ombudsperson, then the CEO/School Board; a formal written signed complaint about an employee is assigned to the CEO for review, and the complainant may appeal to the Board, which decides whether to hear it.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-k/kl-community-feedback-and-complaints"
+    },
+    {
+      "claim": "Ombuds Office helps resolve disputes not resolved at the school, including bullying; 1111 Superior Avenue E, 2nd Floor; 24-hour message line 216.838.0090; visiting or emailing the Ombuds does not constitute putting the district on official notice.",
+      "url": "https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/about-us"
+    },
+    {
+      "claim": "Resolution Process: email the teacher or principal first; customer care protocols ensure families can expect a response within 24 hours; then call the school office; then the Ombuds at 216.838.0090.",
+      "url": "https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/resolution-process"
+    },
+    {
+      "claim": "Office of Schools staff include six Network Leaders.",
+      "url": "https://www.clevelandmetroschools.org/academics/academic-administrative-staff-directory"
+    },
+    {
+      "claim": "Safety and Security: hotline (216) 838-SAFE (7233), main line (216) 838-0420, dispatch (216) 838-7777.",
+      "url": "https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/safety-and-security"
+    },
+    {
+      "claim": "The Board of Education has nine voting members appointed by the Mayor of Cleveland from a slate selected by a nominating panel; the Board hires the CEO with the Mayor's concurrence; Board Office (216) 838-0000, 1111 Superior Ave E, Suite 1800.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education"
+    },
+    {
+      "claim": "Public participation: Request to Speak form opens the morning after each work session and closes at noon on the day of the business meeting; first 13 speakers, up to three minutes; help at 216-838-0032.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education"
+    },
+    {
+      "claim": "ORC 3311.71: the mayor appoints the nine-member board of a municipal school district from a nominating panel's slate.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3311.71"
+    },
+    {
+      "claim": "ORC 3311.72: the board appoints the CEO with the mayor's concurrence; the CEO must appoint ombudspersons for parents.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3311.72"
+    },
+    {
+      "claim": "Mayor Justin M. Bibb; City of Cleveland, 601 Lakeside Ave, 216.664.2000, MayorBibb@clevelandohio.gov.",
+      "url": "https://www.clevelandohio.gov/city-hall/office-mayor"
+    },
+    {
+      "claim": "Ohio House district map takes a home address to find a representative.",
+      "url": "https://www.ohiohouse.gov/members/district-map"
+    },
+    {
+      "claim": "Ohio Senate 'Find Your Senator' home address search.",
+      "url": "https://www.ohiosenate.gov/members/district-map"
+    },
+    {
+      "claim": "ORC 3313.666 requires district bullying policies with parent notification and access to written reports, a procedure to investigate, a strategy to protect victims including anonymous reporting; covers school property, school buses and school-sponsored events; no deadlines or appeal.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.666"
+    },
+    {
+      "claim": "DEW bullying page: anonymous reports by call or text to the Safer Ohio Schools Tipline 844-723-3764.",
+      "url": "https://education.ohio.gov/Topics/Student-Supports/Safe-and-Supportive-Schools/Anti-Harassment-Intimidation-and-Bullying-Resource"
+    },
+    {
+      "claim": "Safer Ohio School Tip Line: 844-723-3764, accepts tips by call, text, webform and app 24 hours a day, including bullying.",
+      "url": "https://ohioschoolsafetycenter.ohio.gov/pre-k-12-schools/safer-ohio-school-tip-line/safer-ohio-school-tip-line"
+    },
+    {
+      "claim": "OCR complaints must be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Ohio Civil Rights Commission: jurisdiction over places of public accommodation; six-month statute of limitations for public accommodation charges; toll free 1-888-278-7101.",
+      "url": "https://civ.ohio.gov/wps/portal/gov/civr/how-to-file-a-charge/filing-a-charge/1filing-a-charge"
+    },
+    {
+      "claim": "Special education state complaint: concern must be about something in the past year; email oeccomplaints@education.ohio.gov; letter of findings within 60 days.",
+      "url": "https://education.ohio.gov/getattachment/Topics/Special-Education/Dispute-Resolution/State-Complaint-Information-Sheets.pdf.aspx?lang=en-US"
+    },
+    {
+      "claim": "DEW Dispute Resolution page links the state complaint form and information sheets.",
+      "url": "https://education.ohio.gov/Topics/Special-Education/Dispute-Resolution"
+    },
+    {
+      "claim": "State Board of Education Office of Professional Conduct takes referrals about licensed educators from parents via the Citizen Reporting Form; 855-983-4868, contact.center@sboe.ohio.gov, educator.conduct@sboe.ohio.gov.",
+      "url": "https://sboe.ohio.gov/wps/portal/gov/sboe/professional-conduct/report-educator-misconduct/report-educator-misconduct"
+    },
+    {
+      "claim": "Transfer Request Form, Office of School Choice & Enrollment / Office of Special Education.",
+      "url": "https://resources.finalsite.net/images/v1745946998/clevelandmetroschoolsorg/hbliczme88mswcjfewxa/transferrequestform_interactive.pdf"
+    },
+    {
+      "claim": "Enrollment FAQs: Office of School Choice and Enrollment 216.838.3675; transfers granted if space is available; transfer window September 8-11; students with IEPs contact Special Education 216.838.7733.",
+      "url": "https://www.clevelandmetroschools.org/services/registration-and-enrollment/student-registration-and-enrollment-faqs"
+    },
+    {
+      "claim": "School Choice opens January 2027.",
+      "url": "https://www.clevelandmetroschools.org/services/registration-and-enrollment"
+    },
+    {
+      "claim": "Policy JECBD: intradistrict open enrollment lets students enroll in schools other than their attendance-area school, subject to capacity.",
+      "url": "https://www.clevelandmetroschools.org/board-of-education/section-j/jecbd-intradistrict-open-enrollment"
+    },
+    {
+      "claim": "CDC YRBS H23 bullied on school property, Cleveland (CE): 2015 16.1, 2017 13.4, 2019 12.9, 2021 9.2, 2023 12.9; U.S. 2023 19.2; NYC 2023 18.9; Houston 2023 15.7; Los Angeles 2023 15.3; Ohio has no 2015 or 2017 value.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "OCR enforcement office for Ohio is the Denver Office: 303-844-5695, OCR.Denver@ed.gov.",
+      "url": "https://ocrcas.ed.gov/contact-ocr?field_state_value=676"
+    },
+    {
+      "claim": "Ombuds about page: 24-hour message line 216.838.0090; 1111 Superior Avenue E, 2nd Floor; handles disputes including bullying; visiting or emailing the Ombuds does not put the district on official notice.",
+      "url": "https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/about-us"
+    },
+    {
+      "claim": "Anonymous Alerts web report page for CMSD loads; reports go to school administrators.",
+      "url": "https://www.anonymousalerts.com/clevelandmetrosd/default.aspx"
+    },
+    {
+      "claim": "Policy AC complaint form is submitted to the Director of EEO/Title IX Coordinator, 216-838-0070, TitleIX_EEO@ClevelandMetroSchools.org.",
+      "url": "https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf"
+    },
+    {
+      "claim": "Citizen Reporting Form: email to educator.conduct@sboe.ohio.gov; help at (855) 983-4868.",
+      "url": "https://sboe.ohio.gov/static/Professional-Conduct/Citizen-Reporting-Form.pdf"
+    },
+    {
+      "claim": "CDC YRBS H23 values for Cleveland, U.S., NYC, Houston and Los Angeles 2015-2023 match the chart; Ohio has no 2015 or 2017 value.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    }
+  ]
+}

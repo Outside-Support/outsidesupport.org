@@ -1,0 +1,496 @@
+{
+  "key": "pps-portland",
+  "state_code": "or",
+  "state_name": "Oregon",
+  "slug": "pps-portland",
+  "index_label": "PPS (Portland Public Schools)",
+  "district_name": "Portland Public Schools",
+  "alternate_names": [
+    "PPS",
+    "Portland School District",
+    "School District 1J, Multnomah County"
+  ],
+  "locality": "Portland",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Portland Public Schools (PPS)",
+  "meta_description": "The PPS Unified Complaint Form, what the school must do under Directive 4.30.062-AD, and eight steps to escalate if Portland Public Schools doesn't act, up to the elected School Board and the state.",
+  "og_description": "The PPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Portland parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Portland Public Schools, Oregon. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The PPS bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected School Board.",
+  "breadcrumb_name": "PPS (Portland Public Schools)",
+  "crumb": "PPS",
+  "eyebrow": "Portland Public Schools · Oregon",
+  "h1": "How to report bullying in Portland Public Schools",
+  "quick": {
+    "heading": "Report PPS bullying on the Unified Complaint Form",
+    "body": "Anyone can report, and you can stay anonymous, but then you get no updates. The school must investigate promptly and tell you its findings in writing. PPS says a final decision is due within 60 days.",
+    "buttons": [
+      {
+        "label": "Unified Complaint Form",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSdy2Y-eZMwr9mdDde4VSqE71CkP4MQ4cHiQIR5weQgzX3bcLQ/viewform"
+      },
+      {
+        "label": "Find your school's coordinator",
+        "href": "https://docs.google.com/spreadsheets/d/1k6Da9w82HJeDm0_64IO70tucwftuEWldygtnHPu2AxI/edit?gid=671728312#gid=671728312"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or email the Complaint Coordinator at complaintcoordinator@pps.net or call 503-577-8095. Details on the <a href=\"https://www.pps.net/departments/office-of-educational-services/every-student-belongs\" rel=\"noopener\">PPS Every Student Belongs page</a>."
+  },
+  "steps_heading": "The PPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · School-Based Coordinator · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal. Every PPS school has a School-Based Coordinator for bullying, harassment and discrimination concerns: <a href=\"https://docs.google.com/spreadsheets/d/1k6Da9w82HJeDm0_64IO70tucwftuEWldygtnHPu2AxI/edit?gid=671728312#gid=671728312\" rel=\"noopener\">find yours</a>. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or a few school days pass with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Unified Complaint Form → Complaint Coordinator",
+      "blocks": [
+        {
+          "ul": [
+            "Fill in the <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdy2Y-eZMwr9mdDde4VSqE71CkP4MQ4cHiQIR5weQgzX3bcLQ/viewform\" rel=\"noopener\">PPS Unified Complaint Form</a>. Give your contact details so you get updates.",
+            "Or email complaintcoordinator@pps.net or call the Complaint Coordinator at 503-577-8095.",
+            "If the bullying targets race, religion, sex, gender identity, sexual orientation, disability or another protected trait, say so. PPS's Office for Civil Rights handles those cases.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Directive 4.30.062-AD",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell the parents of all students involved",
+                "No day count. State law says within a reasonable time, or promptly if your child was physically hurt"
+              ],
+              [
+                "Investigate",
+                "Promptly. The directive sets no day count"
+              ],
+              [
+                "Offer safety options for your child",
+                "No deadline set"
+              ],
+              [
+                "Give you its findings in writing",
+                "No deadline in the directive. PPS says a final decision is due within 60 days of the complaint"
+              ],
+              [
+                "Finish a bias-based investigation (race, religion, disability, gender identity and other protected traits)",
+                "30 days, unless both sides agree to more time"
+              ]
+            ]
+          }
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (PPS Directive 4.30.062-AD) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under PPS Policy 4.30.060-P. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. The safety options the school is offering [NAME] now.\n3. The date I will receive the written findings. PPS says a final decision is due within 60 days of the complaint.\n\nI would like to submit evidence and a list of witnesses, as Directive 4.30.062-AD allows. [IF IT APPLIES: I believe this was based on [RACE / RELIGION / DISABILITY / GENDER IDENTITY / OTHER], so please send it to the Office for Civil Rights under Directive 4.30.071-AD.]\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]\n\ncc: complaintcoordinator@pps.net"
+          }
+        }
+      ],
+      "move_on": "weeks pass with no written findings, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Senior Director · Office for Civil Rights",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's Senior Director of Schools</strong> in the Office of School Performance supervises the principal. <a href=\"https://www.pps.net/departments/office-of-school-performance/department-main-page\" rel=\"noopener\">Contacts by school level</a>.",
+            "<strong>Complaint Coordinator</strong>, who routes complaints from the Unified Complaint Form: complaintcoordinator@pps.net, 503-577-8095.",
+            "<strong>Office for Civil Rights</strong> for bias, discrimination, sex-based harassment and Section 504: civilrights@pps.net, 503-916-3462."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get written findings you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "District appeal · Oregon Department of Education",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>School bullying decision</strong>",
+                "Written appeal to the Office of School Performance",
+                "10 days after the decision (count calendar days to be safe)",
+                "Written decision within 10 working days of the hearing. Final for PPS"
+              ],
+              [
+                "<strong>Bias or discrimination decision</strong>",
+                "Written appeal to the Director of Civil Rights (civilrights@pps.net)",
+                "5 calendar days after the findings",
+                "Final decision within 10 calendar days of the appeal hearing"
+              ],
+              [
+                "<strong>Title IX (sex-based) decision</strong>",
+                "Written appeal to the Title IX Coordinator",
+                "7 calendar days",
+                "None published. The decision is final"
+              ],
+              [
+                "<strong>Oregon Department of Education</strong> (discrimination cases)",
+                "ODE <a href=\"https://app.smartsheetgov.com/b/form/66d38200dcac443ca03ddebd71990be9\" rel=\"noopener\">complaint and appeal form</a>, ode.appeals@ode.oregon.gov",
+                "1 year from when you could first appeal: after PPS's final decision, 30 days with no reply at any step, or 90 days with no final decision",
+                "Tells you within 14 days if it accepts. Investigation within 210 days"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "ODE also hears appeals on Division 22 state school standards, which PPS policy says include health and safety, bias, and failure to investigate bias complaints. For those, file a <a href=\"https://www.pps.net/departments/office-for-civil-rights/division-22\" rel=\"noopener\">Division 22 formal complaint</a>: PPS decides within 30 days, you can appeal to the School Board within 10 days, and the Board votes within 30 days. Then you can appeal to ODE."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "PPS School Board · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>PPS Board of Education</strong> has seven members who set the bullying policy and hire the Superintendent. Each must live in one of seven zones, but voters across the whole district elect all of them to four-year terms. Seats for zones 1, 2, 3 and 7 are up in 2027."
+        },
+        {
+          "ul": [
+            "<a href=\"https://www.pps.net/fs/resource-manager/view/c3996618-0dd0-4d26-a8db-80fe97a49084\" rel=\"noopener\">Find your zone on the PPS zone map</a>, then <a href=\"https://www.pps.net/board/board-of-education/board-members\" rel=\"noopener\">email your zone's member</a>. All members: schoolboard@pps.net.",
+            "Sign up to speak at a Board meeting by email to publiccomment@pps.net or by calling the Board Office at 503-916-3741, by 12:00 p.m. the day before. <a href=\"https://www.pps.net/board/board-of-education/board-main-page\" rel=\"noopener\">Meeting rules</a>."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://geo.maps.arcgis.com/apps/instant/lookup/index.html?appid=fd070b56c975456ea2a25f7e3f4289d1\" rel=\"noopener\">state representative and senator</a> wrote Oregon's bullying law, ORS 339.356, and oversee the Oregon Department of Education."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, color, national origin, sex, disability or age.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or within 60 days after the PPS process ends. Questions: ODE Civil Rights Support, ODE.CivilRightsSupport@ode.oregon.gov or 971-673-2777.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.oregon.gov/ode/rules-and-policies/Pages/Special-Education-Complaint-Resolution.aspx\" rel=\"noopener\">special education complaint</a> with ODE within 12 months: ode.disputeresolution@ode.oregon.gov, with a copy to PPS.",
+            "<strong>A teacher or other licensed staff member is involved.</strong> <a href=\"https://www.oregon.gov/tspc/PP/Pages/Complaint-Form.aspx\" rel=\"noopener\">Teacher Standards and Practices Commission</a>: complaints.tspc@tspc.oregon.gov. Sexual conduct by unlicensed staff or volunteers: ODE, 503-947-4227.",
+            "<strong>Abuse of a child.</strong> Oregon child abuse hotline: 1-855-503-7233.",
+            "<strong>Threats or assault.</strong> Call 911. Portland Police non-emergency: 503-823-3333.",
+            "<strong>Anonymous tip.</strong> <a href=\"https://www.safeoregon.com/report-a-tip/\" rel=\"noopener\">SafeOregon</a>: call or text 844-472-3367, or email tip@safeoregon.com."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Hardship petition",
+      "blocks": [
+        {
+          "p": "Ask your child's counselor or principal to submit a mid-year hardship petition. During the school year, PPS only takes transfer requests that the school refers."
+        },
+        {
+          "ul": [
+            "Safety requests are expedited. Decisions usually take one to three weeks; your child stays put until then.",
+            "It is granted with confirmed evidence that another school would better serve your child's health, safety or education, and space there. Peer conflict alone rarely qualifies without the school confirming an exceptional negative impact.",
+            "Families usually provide transportation. Appeal a denial by letter to the Office of School Performance.",
+            "Enrollment and Transfer Center: 503-916-3205, enrollment-office@pps.net."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.pps.net/departments/enrollment-transfer/transfer-english/petition/petition-process-overview\" rel=\"noopener\">PPS petition process ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in PPS getting better or worse?",
+    "verdict": "No better. 18.0% of Portland high schoolers said they were bullied at school in 2025, about the same as 18.3% in 2019, near the national rate and above Seattle, Los Angeles and San Francisco.",
+    "tiles": [
+      {
+        "label": "Since 2019",
+        "value": "→ 18.0%",
+        "detail": "of high schoolers say they were bullied at school, against 18.3% in 2019"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↑ from 17.8%",
+        "detail": "to 18.0% in 2025. The 8.6% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Highest city shown",
+        "detail": "16.0% in Los Angeles, 14.0% in Seattle, 10.2% in San Francisco, 19.7% nationally"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Portland and four comparisons, 2019 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. Portland has data from 2019; Oregon has no state figure in the survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Portland was 18.3% in 2019, dipped to 8.6% in 2021, and was 17.8% in 2023 and 18.0% in 2025. The United States was 19.7% in 2025, Los Angeles 16.0%, Seattle 14.0% and San Francisco 10.2%.",
+      "series": [
+        {
+          "k": "Portland",
+          "me": 1,
+          "v": [
+            18.3,
+            8.6,
+            17.8,
+            18.0
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Seattle",
+          "v": [
+            14.6,
+            8.4,
+            15.1,
+            14.0
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "San Francisco",
+          "v": [
+            14.3,
+            8.6,
+            11.0,
+            10.2
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.pps.net/fs/resource-manager/view/12a30741-5c46-45a6-bdfa-2b8e4f224f47\" rel=\"noopener\"><strong>PPS Board Policy 4.30.060-P</strong></a>: bans bullying and cyberbullying.",
+    "<a href=\"https://resources.finalsite.net/images/v1751565205/ppsnet/ergfrxrnpyintqijemy5/430062-ad.pdf\" rel=\"noopener\"><strong>Directive 4.30.062-AD</strong></a>: school procedure and the appeal in step 5.",
+    "<a href=\"https://www.pps.net/fs/resource-manager/view/4ef871f8-d1f2-4b1b-9997-fc4dc16a7ae6\" rel=\"noopener\"><strong>Directive 4.30.071-AD</strong></a>: bias incidents. Sex-based cases: <a href=\"https://www.pps.net/fs/resource-manager/view/f14689c5-9c56-44d3-8993-ee442e8c8b8c\" rel=\"noopener\">4.30.063-AD</a>.",
+    "<a href=\"https://www.pps.net/fs/resource-manager/view/6d3afdbe-6d70-42d2-b9ef-34efa891676b\" rel=\"noopener\"><strong>Board Policy 4.50.030-P</strong></a>: the 60-day decision and filing time limits.",
+    "<a href=\"https://www.oregonlegislature.gov/bills_laws/ors/ors339.html\" rel=\"noopener\"><strong>ORS 339.351 to 339.366</strong></a>: the Oregon bullying law.",
+    "<a href=\"https://www.oregonlegislature.gov/bills_laws/ors/ors659.html\" rel=\"noopener\"><strong>ORS 659.850</strong></a> and <a href=\"https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=318547\" rel=\"noopener\">OAR 581-075-0010</a>: discrimination in schools and appeals to ODE."
+  ],
+  "faq_heading": "Questions PPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in PPS anonymously?",
+      "a": "Yes. The Unified Complaint Form has an anonymous option, but you will not get updates. PPS policy says no student can be disciplined without corroborating evidence when a report is anonymous. SafeOregon also takes anonymous tips at 844-472-3367."
+    },
+    {
+      "q": "How long do I have to file a complaint with PPS?",
+      "a": "Two years from the most recent incident or from when you found out, or one year after your child leaves PPS, whichever is later (Policy 4.50.030-P). PPS can extend this in serious safety cases."
+    },
+    {
+      "q": "Will my child have to meet the student who bullied them?",
+      "a": "Not without agreement. In bias cases, Directive 4.30.071-AD has the administrator meet each side separately to discuss restorative steps, and only if both sides agree."
+    },
+    {
+      "q": "Will PPS tell me if my child reports bullying at school?",
+      "a": "Usually. Oregon law requires notice to the parents of both students. The school can skip it if notice could endanger your child, or if your child asks and the school agrees notice is not in their best interest."
+    }
+  ],
+  "sources": "PPS <a href=\"https://www.pps.net/departments/office-of-educational-services/every-student-belongs\" rel=\"noopener\">Every Student Belongs page</a>, <a href=\"https://www.pps.net/services/conflict-resolution/conflict-resolution-20104\" rel=\"noopener\">Conflict Resolution page</a>, <a href=\"https://www.pps.net/departments/office-for-civil-rights/office-for-civil-rights\" rel=\"noopener\">Office for Civil Rights</a>, Policy 4.30.060-P, Directives 4.30.062-AD, 4.30.071-AD and 4.30.063-AD, Complaint Policy 4.50.030-P, and the <a href=\"https://www.pps.net/departments/enrollment-transfer/transfer-english/petition/petition-process-overview\" rel=\"noopener\">Enrollment and Transfer petition pages</a>. <a href=\"https://www.pps.net/board/board-of-education/board-members\" rel=\"noopener\">PPS Board of Education</a>. <a href=\"https://www.oregonlegislature.gov/bills_laws/ors/ors339.html\" rel=\"noopener\">ORS chapter 339</a>. Oregon Department of Education <a href=\"https://www.oregon.gov/ode/students-and-family/equity/civilrights/Pages/FilingComplaint.aspx\" rel=\"noopener\">civil rights complaint page</a> and <a href=\"https://www.oregon.gov/ode/about-us/Pages/Complaint-and-Appeal.aspx\" rel=\"noopener\">complaints and appeals page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Directive 4.30.062-AD says 'within 10 days' for the appeal to the Office of School Performance and does not say whether those are calendar or school days; the page tells parents to count calendar days.",
+    "ODE Civil Rights Support phone: the ODE civil rights web page gives 971-673-2777, but ODE's Complaint and Appeal Process flyer gives 971-209-8278. The page uses the web page number and adds the email both sources share."
+  ],
+  "facts": [
+    {
+      "claim": "Conflict Resolution page: Unified Complaint Form; Complaint Coordinator (503) 577-8095, complaintcoordinator@pps.net; final decision no later than 60 days from the initial complaint unless a particular process has a different timeline; escalation teacher, principal, Senior Director of Schools, complaint; Enrollment (503) 916-3205, enrollment-office@pps.net.",
+      "url": "https://www.pps.net/services/conflict-resolution/conflict-resolution-20104"
+    },
+    {
+      "claim": "Every Student Belongs: 'Report Bullying' links to the PPS Unified Complaint Form; links 4.30.060-P, 4.30.071-AD (labelled Harassment, Sexual Violence, and Teen Dating Violence, file is the Bias Incident Complaint Procedure) and 4.30.063-AD.",
+      "url": "https://www.pps.net/departments/office-of-educational-services/every-student-belongs"
+    },
+    {
+      "claim": "PPS Unified Complaint Form: anonymous option; anonymous complainants will not receive updates.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdy2Y-eZMwr9mdDde4VSqE71CkP4MQ4cHiQIR5weQgzX3bcLQ/viewform"
+    },
+    {
+      "claim": "Find Your School-Based Coordinator: coordinators for harassment, discrimination, bullying concerns; directory link (Google Sheet); civilrights@pps.net, 503-916-3462.",
+      "url": "https://www.pps.net/departments/office-for-civil-rights/find-your-school-based-coordinator"
+    },
+    {
+      "claim": "School-Based Coordinators directory (Google Sheet) loads.",
+      "url": "https://docs.google.com/spreadsheets/d/1k6Da9w82HJeDm0_64IO70tucwftuEWldygtnHPu2AxI/edit?gid=671728312#gid=671728312"
+    },
+    {
+      "claim": "Office for Civil Rights page: Report a Civil Rights Concern covers discrimination, harassment, bullying; works with School-Based Coordinators.",
+      "url": "https://www.pps.net/departments/office-for-civil-rights/office-for-civil-rights"
+    },
+    {
+      "claim": "4.30.060-P: each school has a School Compliance Officer who receives school-based bullying reports and does safety planning; anonymous reports allowed, corroborating evidence required for discipline.",
+      "url": "https://www.pps.net/fs/resource-manager/view/12a30741-5c46-45a6-bdfa-2b8e4f224f47"
+    },
+    {
+      "claim": "4.30.062-AD: prompt investigation; parents of all students involved notified; notification exceptions; evidence and witness list; findings in writing; safety options; protected-class cases handled by Civil Rights Department; written appeal to OSP within 10 days of decision, OSP written decision within 10 working days of hearing, final District decision; no other day counts.",
+      "url": "https://resources.finalsite.net/images/v1751565205/ppsnet/ergfrxrnpyintqijemy5/430062-ad.pdf"
+    },
+    {
+      "claim": "4.30.071-AD (Bias Incident Complaint Procedure): bias covers race, color, ethnicity, religion, gender identity, sexual orientation, disability, national origin; investigation within 30 days unless parties agree; separate meetings on restorative measures if both agree; appeal to Director of Civil Rights within five calendar days; final decision within 10 calendar days of appeal hearing; ODE or OCR after final decision or 90 days.",
+      "url": "https://www.pps.net/fs/resource-manager/view/4ef871f8-d1f2-4b1b-9997-fc4dc16a7ae6"
+    },
+    {
+      "claim": "4.30.063-AD (amended 9/26): Title IX appeals in writing to the Title IX Coordinator within seven calendar days; decision on appeal final and binding; no deadline for the appeal decision.",
+      "url": "https://www.pps.net/fs/resource-manager/view/f14689c5-9c56-44d3-8993-ee442e8c8b8c"
+    },
+    {
+      "claim": "4.50.030-P: common complaint form, final written decision within 60 days; filing within two years of incident or discovery (most recent if continuing) or one year after leaving the District, whichever is later; extendable for significant student safety issues; Division 22 covers health and safety, bias or discrimination, failure to investigate bias complaints; decision within 30 days; Board review requested within 10 days; Board votes within 30 days; then ODE.",
+      "url": "https://www.pps.net/fs/resource-manager/view/6d3afdbe-6d70-42d2-b9ef-34efa891676b"
+    },
+    {
+      "claim": "Division 22 page: Unified Formal Complaint Form; District decision, PPS Board, ODE; complaintcoordinator@pps.net.",
+      "url": "https://www.pps.net/departments/office-for-civil-rights/division-22"
+    },
+    {
+      "claim": "Office of School Performance: Senior Directors, Instructional Leadership, listed by school level; supervises principals.",
+      "url": "https://www.pps.net/departments/office-of-school-performance/department-main-page"
+    },
+    {
+      "claim": "ORS 339.356: parent notice for both students, exceptions (endanger, or student request plus official determination), within a reasonable time or promptly for physical harm; anonymous reports.",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors339.html"
+    },
+    {
+      "claim": "Board members: seven, elected city-wide to four-year terms, reside in one of seven zones; schoolboard@pps.net; zones 1, 2, 3, 7 terms end 6/2027.",
+      "url": "https://www.pps.net/board/board-of-education/board-members"
+    },
+    {
+      "claim": "Zone map PDF (Board of Education Districts 2022-2032).",
+      "url": "https://www.pps.net/fs/resource-manager/view/c3996618-0dd0-4d26-a8db-80fe97a49084"
+    },
+    {
+      "claim": "Board main page: Board employs the Superintendent and establishes policy; public comment via publiccomment@pps.net or 503-916-3741 by 12:00 p.m. the day before.",
+      "url": "https://www.pps.net/board/board-of-education/board-main-page"
+    },
+    {
+      "claim": "Find Your Legislator link on the Oregon Legislature legislators page points to the ArcGIS lookup.",
+      "url": "https://www.oregonlegislature.gov/Pages/legislators.aspx"
+    },
+    {
+      "claim": "ODE civil rights page: appeal after final decision, 30 days no written response at a step, or 90 days without final response; Civil Rights Support ODE.CivilRightsSupport@ode.oregon.gov, 971-673-2777; OCR within 180 days or 60 days after district process.",
+      "url": "https://www.oregon.gov/ode/students-and-family/equity/civilrights/Pages/FilingComplaint.aspx"
+    },
+    {
+      "claim": "ODE flyer: notice of acceptance within 14 days; investigation within 210 days; OCR covers age, color, disability, national origin, race, sex; Civil Rights Support 971-209-8278.",
+      "url": "https://www.oregon.gov/ode/students-and-family/equity/civilrights/SiteAssets/Lists/Complaint%20and%20Appeal%20Process%20Flyers/AllItems/ENGLISH%20Complaint%20and%20Appeal%20Process%20Flyer_accessible.pdf"
+    },
+    {
+      "claim": "OAR 581-075-0010: appeal received no later than one calendar year after ODE could first accept it; ripe after final decision, 90 days unresolved, or 30 days no response at a step.",
+      "url": "https://secure.sos.state.or.us/oard/viewSingleRule.action?ruleVrsnRsn=318547"
+    },
+    {
+      "claim": "ODE complaint or appeal form (Smartsheet) covers Division 22, discrimination, restraint and seclusion, retaliation, religious entanglement.",
+      "url": "https://www.oregon.gov/ode/about-us/Pages/Complaint-and-Appeal.aspx"
+    },
+    {
+      "claim": "ODE complaints page: types ODE handles (Division 22, discrimination, restraint and seclusion, retaliation, religious entanglement, special education); complaints and appeals team ode.appeals@ode.oregon.gov.",
+      "url": "https://www.oregon.gov/ode/about-us/Pages/Complaints.aspx"
+    },
+    {
+      "claim": "ODE special education complaint form: concerns within last 12 months; send to ODE.disputeresolution@ode.oregon.gov and the district.",
+      "url": "https://www.oregon.gov/ode/rules-and-policies/Documents/complaintreqform.pdf"
+    },
+    {
+      "claim": "OCR: complaint within 180 days of last act, or within 60 days after the institutional grievance process ends.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "TSPC: public complaint form for licensed educators to complaints.tspc@tspc.oregon.gov; DHS Hotline 1-855-503-7233.",
+      "url": "https://www.oregon.gov/tspc/PP/Pages/Complaint-Form.aspx"
+    },
+    {
+      "claim": "ODE RISC: sexual conduct by staff, contractors, volunteers not licensed by TSPC; (503) 947-4227.",
+      "url": "https://www.oregon.gov/ode/students-and-family/healthsafety/Pages/Sexual-Misconduct-Reporting-and-Investigation.aspx"
+    },
+    {
+      "claim": "Portland Police: 911 emergencies, 503-823-3333 non-emergency.",
+      "url": "https://www.portland.gov/police"
+    },
+    {
+      "claim": "SafeOregon: call or text 844-472-3367, tip@safeoregon.com.",
+      "url": "https://www.safeoregon.com/report-a-tip/"
+    },
+    {
+      "claim": "Transfer page: mid-year transfer requests need a referral from the school; 503-916-3205, enrollment-office@pps.net.",
+      "url": "https://www.pps.net/departments/enrollment-transfer/transfer-english"
+    },
+    {
+      "claim": "Petition overview: school team submits mid-year referral; decisions one to three weeks; student stays at current school; granted on confirmed evidence of health, safety or educational benefit plus space; family transportation; appeal by letter reviewed by Office of School Performance.",
+      "url": "https://www.pps.net/departments/enrollment-transfer/transfer-english/petition/petition-process-overview"
+    },
+    {
+      "claim": "Hardship guidance: health or safety requests expedited; peer conflict rarely valid, needs school confirmation of exceptional negative impact.",
+      "url": "https://www.pps.net/departments/enrollment-transfer/transfer-english/petition/common-reasons-for-transfer"
+    },
+    {
+      "claim": "Portland 18.3 (2019), 8.6 (2021), 17.8 (2023), 18.0 (2025); US 19.5/15.0/19.2/19.7; Seattle 14.6/8.4/15.1/14.0; Los Angeles 12.8/10.1/15.3/16.0; San Francisco 14.3/8.6/11.0/10.2 (H23 Total, matches data/yrbs-h23.json); no Oregon state series.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    }
+  ]
+}

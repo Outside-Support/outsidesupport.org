@@ -1,0 +1,544 @@
+{
+  "key": "ccsd",
+  "state_code": "nv",
+  "state_name": "Nevada",
+  "slug": "ccsd-clark-county",
+  "index_label": "CCSD (Clark County School District)",
+  "district_name": "Clark County School District",
+  "alternate_names": [
+    "CCSD",
+    "Clark County Schools",
+    "Las Vegas schools"
+  ],
+  "locality": "Las Vegas",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Clark County Schools (CCSD)",
+  "meta_description": "How to report bullying in the Clark County School District (CCSD), the deadlines the school must meet under Policy 5137 and Nevada law, and eight steps to escalate if the school doesn't act, up to the Board of School Trustees and the state.",
+  "og_description": "How to report bullying in CCSD, the deadlines the school must meet, and every step above the principal. Independent guide for Las Vegas and Clark County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in the Clark County School District, Nevada (Las Vegas). It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in CCSD, the deadlines the school must meet under Policy 5137 and Nevada law, and eight escalation steps, from the principal to the Board of School Trustees and the state.",
+  "breadcrumb_name": "CCSD (Clark County School District)",
+  "crumb": "CCSD",
+  "eyebrow": "Clark County School District · Nevada",
+  "h1": "How to report bullying in Clark County schools",
+  "quick": {
+    "heading": "Report CCSD bullying to a school administrator or through SafeVoice",
+    "body": "Anyone can report. The school has to tell you before the school office closes that day (the next school day if you report after hours), finish investigating within 2 school days under CCSD policy, and give you the outcome within 24 hours of its written report.",
+    "buttons": [
+      {
+        "label": "SafeVoice report form",
+        "href": "https://www.p3campus.com/tipform.aspx?ID=5004"
+      },
+      {
+        "label": "CCSD Policy 5137 (PDF)",
+        "href": "https://aptg.co/trjn70"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "SafeVoice also takes tips at 1-833-216-7233 and in the SafeVoice Nevada app, 24 hours a day."
+  },
+  "steps_heading": "The CCSD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · school administrator",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or administrator. Staff who see or hear about bullying must tell the principal the same day. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or the school day ends with no call from the school."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Email or SafeVoice → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Policy 5137 sets no form. Email the principal or an assistant principal and say you are reporting bullying under Policy 5137. School phone numbers are in the <a href=\"https://www.ccsd.net/page/schools-directory\" rel=\"noopener\">schools directory</a>.",
+            "Or use SafeVoice: the <a href=\"https://www.p3campus.com/tipform.aspx?ID=5004\" rel=\"noopener\">online form</a>, the app, or 1-833-216-7233. The school counts a SafeVoice report as received the next school day.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · CCSD Policy 5137 · NRS 388.1351",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Stop the bullying, write a safety plan, start investigating",
+                "Immediately, or the next school day if your child is absent"
+              ],
+              [
+                "Tell you about the report",
+                "Before the school office closes that day. Next school day if reported after hours"
+              ],
+              [
+                "Finish investigating, including interviews with you and your child",
+                "2 school days, or 3 with extenuating circumstances (CCSD policy). State law allows 5, or 7"
+              ],
+              [
+                "Tell you the outcome; give you the written report on request",
+                "24 hours after the report is done"
+              ],
+              [
+                "Meet with your child to check the bullying has stopped",
+                "10 school days"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The school may not move your child to another classroom or isolate them to keep them safe. If police are investigating, the school can pause its investigation after notifying you, but must put a safety plan in place."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (CCSD Policy 5137) made [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under CCSD Policy 5137. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. The Individual Safety Plan in place for [NAME] now.\n3. The date I will receive the outcome and the written report. Policy 5137 says the investigation must be finished within 2 school days, or 3 with extenuating circumstances, and the outcome given within 24 hours of the report.\n\nI would also like to meet to discuss the outcome.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "3 school days pass with no outcome, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "School Associate Superintendent · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your School Associate Superintendent</strong>, the principal's supervisor, listed for each school in the <a href=\"https://www.ccsd.net/page/schools-directory\" rel=\"noopener\">schools directory</a>. Region offices: Region 1, 702-799-0648. Region 2, 702-799-2939. Region 3, 702-799-0059.",
+            "<strong>Safe and Respectful Learning Environments Department</strong>, the office CCSD lists for bullying concerns: 702-799-8484, srleo@nv.ccsd.net.",
+            "<strong>Title IX Coordinator</strong> for sexual harassment: TitleIXCoordinators@nv.ccsd.net, 702-799-5087."
+          ]
+        },
+        {
+          "p": "CCSD's general <a href=\"https://www.ccsd.net/o/ccsd/page/resolution-process\" rel=\"noopener\">concerns process</a> does not take bullying cases. Use the appeal in step 5."
+        }
+      ],
+      "move_on": "you get the written outcome and disagree, or no outcome arrives."
+    },
+    {
+      "title": "Appeal, then complain to the state",
+      "toc": "Appeal and state complaint",
+      "who": "One district level · Nevada Department of Education",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Appeal a finding of \"unsubstantiated\"</strong>",
+                "To the principal if an assistant principal decided, or to the School Associate Superintendent if the principal decided",
+                "10 school days after the written report",
+                "Contact you within 5 school days, decide 10 school days later. Final at the district"
+              ],
+              [
+                "<strong>Nevada Department of Education, Office for a Safe and Respectful Learning Environment</strong>",
+                "<a href=\"https://app.smartsheet.com/b/form/0f7484003e0147d0a9ff82c2eb1d6bcf\" rel=\"noopener\">Bullying appeal form</a>, OSRLE@doe.nv.gov, 775-687-9134",
+                "30 days after the district's final decision",
+                "Preliminary report 10 working days after the complaint is complete, final report 45 working days later unless it needs more time"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The state complaint can also cover a school that broke the bullying law, such as a missed deadline, or criminal conduct by staff. Attach the school's written report. CCSD policy does not let you appeal the other student's discipline."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of School Trustees · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Board of School Trustees</strong> sets Policy 5137 and hires the Superintendent. Seven voting trustees are elected by district. Four more are appointed by Clark County and the cities of Las Vegas, Henderson and North Las Vegas; they gain a vote on July 1, 2027."
+        },
+        {
+          "ul": [
+            "Find your trustee with the trustee filter in the <a href=\"https://www.ccsd.net/page/schools-directory\" rel=\"noopener\">schools directory</a> or the district maps on the <a href=\"https://www.ccsd.net/page/board-of-school-trustees/\" rel=\"noopener\">Board page</a>. Write through the <a href=\"https://www.ccsd.net/forms/contact-your-board-member\" rel=\"noopener\">contact form</a> or call the Board Office at 702-799-1072.",
+            "Speak at a Board meeting (second and fourth Thursday, 5pm): call 702-799-1072 at least 8 business hours ahead. Written comment: boardmtgcomments@nv.ccsd.net."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://www.leg.state.nv.us/whosmylegislator/\" rel=\"noopener\">state senator and assembly member</a> wrote Nevada's bullying law and its deadlines."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://doe.nv.gov/offices/office-of-comprehensive-student-services/dispute-resolution/state-complaint\" rel=\"noopener\">state special education complaint</a> within 1 year: disputeresolution@doe.nv.gov, 775-687-9171. Send CCSD a copy. The state decides within 60 days.",
+            "<strong>Threats or assault.</strong> CCSD Police 24-hour dispatch: 702-799-5411. In an emergency, call 911.",
+            "<strong>A staff member bullied your child or ignored the law.</strong> Include it in the state complaint in step 5."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "After a finding of bullying · Open Enrollment",
+      "blocks": [
+        {
+          "p": "If the investigation finds bullying, Nevada law requires CCSD to move your child to a different school when you ask."
+        },
+        {
+          "ul": [
+            "Make the request citing NRS 388.1351 and Policy 5137. The district picks the school with you.",
+            "If the other student is also moved, it can't be to your child's new school.",
+            "No deadline is set for the move.",
+            "Without a finding, apply for Open Enrollment to a school with open seats, by January 12, 2027 for 2027-28 or March 22 to August 20, 2027. If a school has more applicants than seats, a lottery decides. Your child must stay at least a year. 702-799-1040, CCSDOpenEnrollment@nv.ccsd.net."
+          ]
+        },
+        {
+          "p": "<a href=\"https://itsyourchoice.ccsd.net/open-enrollment/\" rel=\"noopener\">CCSD Open Enrollment page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in Clark County schools getting better or worse?",
+    "verdict": "Worse over the last two years, better than in 2015, and below Nevada and the U.S. About 1 in 7 Clark County high schoolers were bullied at school in 2025.",
+    "tiles": [
+      {
+        "label": "Since 2015",
+        "value": "↓ to 14.2%",
+        "detail": "of high schoolers say they were bullied at school, down from 17.0%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↑ from 11.3%",
+        "detail": "to 14.2% in 2025, the first rise since 2015"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below both",
+        "detail": "15.1% in Nevada, 19.7% nationally"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Clark County, Nevada and the U.S., 2015 to 2025",
+    "chart_source": "Source: Nevada Youth Risk Behavior Survey, Clark County reports; CDC Youth Risk Behavior Survey for Nevada and the U.S. The 2021 survey skipped this question. The 2025 county figure covers students under 18.",
+    "chart": {
+      "h": 300,
+      "xs": [
+        2015,
+        2017,
+        2019,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2015",
+        "2017",
+        "2019",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Clark County fell from 17.0% in 2015 to 11.3% in 2023, then rose to 14.2% in 2025. Nevada fell from 18.6% to 11.4%, then rose to 15.1%. The United States stayed between 19.0% and 20.2%, and was 19.7% in 2025.",
+      "series": [
+        {
+          "k": "Clark County",
+          "me": 1,
+          "v": [
+            17.0,
+            15.2,
+            12.1,
+            11.3,
+            14.2
+          ]
+        },
+        {
+          "k": "Nevada",
+          "v": [
+            18.6,
+            16.0,
+            14.6,
+            11.4,
+            15.1
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.2,
+            19.0,
+            19.5,
+            19.2,
+            19.7
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://aptg.co/trjn70\" rel=\"noopener\"><strong>CCSD Policy 5137</strong></a>, Safe and Respectful Learning Environment: the deadlines in step 3, the appeal in step 5 and the school change in step 8.",
+    "<a href=\"https://www.leg.state.nv.us/NRS/NRS-388.html#NRS388Sec121\" rel=\"noopener\"><strong>NRS 388.121 to 388.1395</strong></a>: Nevada's bullying law. NRS 388.1351 sets the school's duties and the right to a new school.",
+    "<a href=\"https://www.leg.state.nv.us/NAC/NAC-388.html#NAC388Sec875\" rel=\"noopener\"><strong>NAC 388.875 to 388.920</strong></a>: the state rules, including the complaint to the Department of Education (NAC 388.915).",
+    "<a href=\"https://aptg.co/1Rs9Mf\" rel=\"noopener\"><strong>CCSD Regulation 1213.1</strong></a>: the general concerns process, which excludes bullying.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions CCSD parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in CCSD anonymously?",
+      "a": "Yes, through SafeVoice. In October 2026 the state said a breach at its vendor exposed about 10 percent of tips that held personal details, sent between November 2025 and March 2026. SafeVoice is still running."
+    },
+    {
+      "q": "The school wants a restorative conference. Is that allowed?",
+      "a": "Yes. Nevada law requires a restorative response that causes the least disruption for your child and puts your child's safety first. CCSD policy calls for a written Restorative Conference Agreement."
+    },
+    {
+      "q": "Does the same process cover racist harassment?",
+      "a": "Yes. Since 2021 the same law and deadlines cover discrimination based on race, color, culture, religion, language, ethnicity or national origin. The school must log it as a racially motivated incident. See also <a href=\"#step-7\">step 7</a>."
+    },
+    {
+      "q": "What happens to a principal who ignores the bullying law?",
+      "a": "CCSD policy says an administrator who knowingly fails to follow NRS 388.1351 must be disciplined, up to dismissal, and can lose their license. Report it in the state complaint in <a href=\"#step-5\">step 5</a>."
+    }
+  ],
+  "sources": "CCSD <a href=\"https://aptg.co/trjn70\" rel=\"noopener\">Policy 5137</a>, <a href=\"https://aptg.co/1Rs9Mf\" rel=\"noopener\">Regulation 1213.1</a>, <a href=\"https://www.ccsd.net/page/board-of-school-trustees/\" rel=\"noopener\">Board of School Trustees</a> and <a href=\"https://aptg.co/ynQs-k\" rel=\"noopener\">administrative directory</a>. Nevada Department of Education <a href=\"https://doe.nv.gov/offices/osrle/school-safety/bullying\" rel=\"noopener\">bullying page</a>. <a href=\"https://www.leg.state.nv.us/NRS/NRS-388.html\" rel=\"noopener\">NRS</a> and <a href=\"https://www.leg.state.nv.us/NAC/NAC-388.html\" rel=\"noopener\">NAC</a> Chapter 388. Nevada Youth Risk Behavior Survey <a href=\"https://scholarwolf.unr.edu/server/api/core/bitstreams/2bfcec72-3bed-414f-8304-11b22e62c9d5/content\" rel=\"noopener\">Clark County reports</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Investigation deadline: CCSD Policy 5137 (last revised November 18, 2021) says 2 school days, or 3 with extenuating circumstances. NRS 388.1351, as amended in 2023 and 2025, says 5 school days, or 7, \"to the greatest extent practicable\". The page shows both and the email cites the policy.",
+    "Follow-up meeting: NRS 388.1351 counts the 10 school days from the report; Policy 5137 counts them from the written report. The page says only \"10 school days\".",
+    "SafeVoice phone: the state SafeVoice page gives 1-833-216-7233; the state bullying page prints 1-(800)-216-7233. The page uses the 833 number.",
+    "No CCSD page names who receives a request for a new school under NRS 388.1351(11). The law addresses it to the board of trustees; the page tells parents to make the request citing the law and policy, without naming an office.",
+    "No Nevada state civil-rights agency route for public school students was confirmed, so step 7 lists only the federal Office for Civil Rights."
+  ],
+  "facts": [
+    {
+      "claim": "Students should report bullying to a teacher, counselor or school administrator, and may report via the SafeVoice website anonymously.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Any employee who witnesses or receives information about bullying must report it to the principal or designee no later than the same day.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "On a report, the principal must immediately act to stop the bullying, develop an Individual Safety Plan, and begin an investigation; may wait until the next school day if the victim is not accessible; may not require the victim to change classrooms or isolate the victim.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Parents of students directly involved must be notified before the school office closes the day of the report, or the next school day if reported after hours or on a non-school day; SafeVoice reports are deemed received on the next school day.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Investigation includes interviews with the students involved and their parents, and must be completed within 2 school days, or 1 more day with extenuating circumstances; may be deferred during a police investigation after notification, with an Individual Safety Plan.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Within 24 hours after the written report, the principal must notify parents of the outcome and make a copy available on request; parents may request a meeting and may appeal.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Actions after the investigation must be based on restorative disciplinary practices, cause least disruption for the victim, prioritize the victim's safety; the principal must develop a Restorative Conference Agreement.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Not later than 10 school days after the report, the principal must meet with each reported victim to ensure the bullying is not continuing.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "If a violation is found, the victim's parent may request assignment to a different school, and the District will assign the student to a different school after consultation.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Victim's parent may appeal an unsubstantiated finding within 10 school days, to the principal if an assistant principal decided or to the school associate superintendent/region superintendent if the principal decided; contact or meeting within 5 school days and decision within 10 school days; final at district level; level of discipline not appealable by the victim.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Within 30 days of the district's final decision, the parent may submit a complaint/appeal to the Office for a Safe and Respectful Learning Environment at the Nevada Department of Education.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "An administrator shall be disciplined by written admonishment, demotion, suspension, dismissal or refusal to re-employ for knowingly and willfully failing to comply with NRS 388.1351; the Superintendent may recommend license suspension or revocation.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Discrimination based on race covers race, color, culture, religion, language, ethnicity or national origin (AB 371, 2021) and must be categorized as a racially motivated incident.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Policy 5137 adopted 7/13/06, last revised 11/18/21; linked as the current policy on the CCSD Policies & Regulations page.",
+      "url": "https://www.ccsd.net/page/policies-regulations/"
+    },
+    {
+      "claim": "NRS 388.1351: same-day staff reporting; parent notification by office close; investigation within 5 school days, plus 2 with extenuating circumstances, to the greatest extent practicable; report available within 24 hours; restorative practices; meeting with victim within 10 school days; complaint to the Department within 30 days; victim's parent may request a different school and the board shall assign one; perpetrator may not be assigned to the victim's school.",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-388.html"
+    },
+    {
+      "claim": "NRS 388.13535: investigation may be deferred during a criminal investigation after notification, with a safety plan.",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-388.html"
+    },
+    {
+      "claim": "NAC 388.915: complaint within 30 days after the final resolution of the appeal, covering the appeal outcome, violations of NRS 388.121 to 388.1395 or criminal conduct by staff; must include the written report, appeal record and preferred outcome; Department requests more information within 5 working days, preliminary report within 10 working days of a complete complaint, final report within 45 working days unless more time is needed.",
+      "url": "https://www.leg.state.nv.us/NAC/NAC-388.html"
+    },
+    {
+      "claim": "NDE bullying appeal process document quoting NAC 388.915 timelines (5 working days, 10 working days, 45 working days).",
+      "url": "https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/bullying_appeal_process_12ce5893d3.pdf"
+    },
+    {
+      "claim": "OSRLE: Bullying Appeal Submission Form, OSRLE@doe.nv.gov, 775-687-9134.",
+      "url": "https://doe.nv.gov/offices/osrle"
+    },
+    {
+      "claim": "NDE bullying page: appeal first through the district, then to OSRLE within 30 days.",
+      "url": "https://doe.nv.gov/offices/osrle/school-safety/bullying"
+    },
+    {
+      "claim": "SafeVoice: 1-833-216-SAFE (7233), SafeVoice Nevada app, online report form, 24/7/365, tips stay anonymous.",
+      "url": "https://doe.nv.gov/offices/osrle/school-safety/safe-voice"
+    },
+    {
+      "claim": "SafeVoice online tip form.",
+      "url": "https://www.p3campus.com/tipform.aspx?ID=5004"
+    },
+    {
+      "claim": "October 22, 2026 notice: a vendor (Navigate360) incident between November 2025 and March 2026 compromised about 10 percent of SafeVoice tips with personally identifiable information; SafeVoice remains fully operational.",
+      "url": "https://doe.nv.gov/news-media/2026-press-releases/notice-of-multistate-vendor-security-incident-affecting-safevoice-nevada-system-remains-operational"
+    },
+    {
+      "claim": "Schools directory lists each school's principal, telephone, region, trustee, and region superintendent/supervisor.",
+      "url": "https://www.ccsd.net/page/schools-directory"
+    },
+    {
+      "claim": "Region offices: Region 1, 799-0648; Region 2, 799-2939; Region 3, 799-0059; School Associate Superintendents sit in each region; Safe and Respectful Learning Environments Department 799-8484; Open Enrollment Department 799-1040. Directory revised 12/2026. Diversity & Affirmative Action Programs/Title IX 799-5087; Board Office 799-1072.",
+      "url": "https://aptg.co/ynQs-k"
+    },
+    {
+      "claim": "Safe and Respectful Learning Environments and Opportunities brochure: 702-799-8484, srleo@nv.ccsd.net. Linked from the CCSD resolution-process page as the contact for discrimination based on race, bullying and cyberbullying.",
+      "url": "https://www.canva.com/design/DAGsbS88KBc/Zt0LCB1QolRSlxKUMaq1-g/view"
+    },
+    {
+      "claim": "The resolution process for concerns refers discrimination based on race, bullying and cyberbullying to other processes; steps run from the employee to principal to School Associate Superintendent/Region, then a formal written concern.",
+      "url": "https://www.ccsd.net/o/ccsd/page/resolution-process"
+    },
+    {
+      "claim": "Regulation 1213.1 Section III(D): bullying is governed by NRS Chapter 388 and Policy 5137, not the concerns process.",
+      "url": "https://aptg.co/1Rs9Mf"
+    },
+    {
+      "claim": "Title IX Coordinator: TitleIXCoordinators@nv.ccsd.net, 702-799-5087.",
+      "url": "https://www.ccsd.net/o/ccsd/page/title-ix"
+    },
+    {
+      "claim": "CCSD Police 24/7 dispatch (702) 799-5411; emergencies 911.",
+      "url": "https://www.ccsd.net/page/police/"
+    },
+    {
+      "claim": "Board of School Trustees: district trustees A to G plus members for Clark County, Las Vegas, Henderson and North Las Vegas; regular meetings second and fourth Thursday at 5:00 p.m.; sign up to speak by calling (702) 799-1072 at least 8 business hours before; written comments to boardmtgcomments@nv.ccsd.net; Trustee District Maps section.",
+      "url": "https://www.ccsd.net/page/board-of-school-trustees/"
+    },
+    {
+      "claim": "Contact Your Board Member form; Board phone 702-799-1072.",
+      "url": "https://www.ccsd.net/forms/contact-your-board-member"
+    },
+    {
+      "claim": "NRS 386.165: in districts over 75,000 pupils, 7 voting members elected by district, 1 nonvoting member appointed by the county commission and 3 by the three most populous cities; appointed members become voting members effective July 1, 2027.",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-386.html"
+    },
+    {
+      "claim": "Who's My Legislator interactive district map.",
+      "url": "https://www.leg.state.nv.us/whosmylegislator/"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination (page opened in a browser).",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "NAC 388.318: special education state complaint filed not more than 1 year after the violation; copy to the public agency; decision within 60 days.",
+      "url": "https://www.leg.state.nv.us/NAC/NAC-388.html"
+    },
+    {
+      "claim": "Special education state complaint: disputeresolution@doe.nv.gov, 775-687-9171; submit to NDE and the agency; written decision within 60 calendar days.",
+      "url": "https://doe.nv.gov/offices/office-of-comprehensive-student-services/dispute-resolution/state-complaint"
+    },
+    {
+      "claim": "Open Enrollment for 2027-28: on time October 5, 2026 to January 12, 2027 at 3pm; late March 22 to August 20, 2027; a lottery decides if a school has more applications than seats; not all schools have open seats; contact 702-799-1040, CCSDOpenEnrollment@nv.ccsd.net.",
+      "url": "https://itsyourchoice.ccsd.net/open-enrollment/"
+    },
+    {
+      "claim": "Open Enrollment students must stay at the new school for at least one year; schools must have space.",
+      "url": "https://itsyourchoice.ccsd.net/faqs/"
+    },
+    {
+      "claim": "Clark County 2015: 17.0% of high school students bullied on school property in the past 12 months (Table 17).",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/35394016-0492-47d5-9ec4-114904a3e328/content"
+    },
+    {
+      "claim": "Clark County 2017: 15.2% bullied on school property (Table 12).",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/8454e3c9-a535-4d9a-a602-83b1f4645762/content"
+    },
+    {
+      "claim": "Clark County 2019: 12.1% bullied on school property (Table 11).",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/d46c47a3-f6a3-4cad-947b-3dd4e3b673d8/content"
+    },
+    {
+      "claim": "2021: questions about events on school property were removed from the Nevada YRBS because of the pandemic.",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/b52803d8-5edf-46b2-86c1-9e0bcf14b486/content"
+    },
+    {
+      "claim": "Clark County 2023: 11.3% bullied on school property (Table 10, 2023 Clark County Special Report).",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/a507442b-a678-49cf-90f9-6db5a78adcc6/content"
+    },
+    {
+      "claim": "Clark County 2025: 14.2% bullied on school property, among students under 18 (Table 20, 2025 Clark County Special Report).",
+      "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/2bfcec72-3bed-414f-8304-11b22e62c9d5/content"
+    },
+    {
+      "claim": "Nevada (CDC YRBS H23): 18.6% (2015), 16.0% (2017), 14.6% (2019), 11.4% (2023), 15.1% (2025); United States: 20.2%, 19.0%, 19.5%, 19.2%, 19.7%. From _guides/data/yrbs-h23.json.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "NRS 391.110: the board of trustees in a county of 100,000 or more employs the superintendent of schools.",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-391.html"
+    },
+    {
+      "claim": "Policy 5137 VII.B: victim appeal of an \"unsubstantiated\" finding within 10 school days of the Written Report, to the principal if an assistant principal decided, otherwise to the school associate superintendent/region superintendent; the policy calls it an appeal request and names no form.",
+      "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "Bullying Appeal Submission Form (Nevada Department of Education, Smartsheet) loads; requires the school and district decision first.",
+      "url": "https://app.smartsheet.com/b/form/0f7484003e0147d0a9ff82c2eb1d6bcf"
+    },
+    {
+      "claim": "Policy 5137 names no report form; reports go to a teacher, counselor or school administrator, or via SafeVoice.",
+      "url": "https://aptg.co/trjn70"
+    }
+  ]
+}

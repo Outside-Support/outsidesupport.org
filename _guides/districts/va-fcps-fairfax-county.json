@@ -1,0 +1,563 @@
+{
+  "key": "fcps-fairfax",
+  "state_code": "va",
+  "state_name": "Virginia",
+  "slug": "fcps-fairfax-county",
+  "index_label": "FCPS (Fairfax County)",
+  "district_name": "Fairfax County Public Schools",
+  "alternate_names": [
+    "FCPS",
+    "Fairfax County Schools"
+  ],
+  "locality": "Falls Church",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Fairfax County Public Schools (FCPS)",
+  "meta_description": "How to report bullying in Fairfax County Public Schools, the 24-hour and five-school-day deadlines the principal must meet, and eight steps to escalate if FCPS doesn't act, up to the elected School Board and the state.",
+  "og_description": "How to report bullying in FCPS, the deadlines the principal must meet, and every step above the school. Independent guide for Fairfax County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Fairfax County Public Schools, Virginia. It lists eight escalation steps from the school to elected officials, with contacts and deadlines, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in Fairfax County Public Schools, the deadlines the principal must meet, and eight escalation steps, from the school to the elected School Board.",
+  "breadcrumb_name": "FCPS (Fairfax County Public Schools)",
+  "crumb": "FCPS",
+  "eyebrow": "Fairfax County Public Schools · Virginia",
+  "h1": "How to report bullying in Fairfax County Public Schools",
+  "quick": {
+    "heading": "FCPS has no bullying form: email the principal",
+    "body": "Anyone can report. The principal has to tell the parents of every student involved within 24 hours, and give you a status update on the investigation within five school days.",
+    "buttons": [
+      {
+        "label": "FCPS bullying rules",
+        "href": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+      },
+      {
+        "label": "Anonymous tip line",
+        "href": "https://www.fcps.edu/tipline"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Bullying about race, religion, disability or another protected trait can also go in the <a href=\"https://www.fcps.edu/submit-discrimination-and-harassment-report\" rel=\"noopener\">Discrimination and Harassment Report</a>. Sexual harassment goes to the <a href=\"https://www.fcps.edu/title-ix\" rel=\"noopener\">Title IX office</a>."
+  },
+  "steps_heading": "The FCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal or designee",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. In FCPS the principal or a designee handles every bullying report. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Email or meeting → principal",
+      "blocks": [
+        {
+          "ul": [
+            "FCPS takes reports in person, by phone, by email or through the school's anonymous reporting tool. Email the principal so the report is dated.",
+            "Ask that it be recorded in the Bullying and Harassment Management System (BHMS). Every allegation goes there, founded or not.",
+            "Anonymous: the <a href=\"https://www.fcps.edu/tipline\" rel=\"noopener\">FCPS Safety Tipline</a>, 571-423-2020, or text TIP FCPS to 888-777 with the school's name.",
+            "Send a new email for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · SR&R and Va. Code § 22.1-279.6",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell the parents of every student involved",
+                "24 hours after learning of the allegation"
+              ],
+              [
+                "Take steps to keep your child safe",
+                "Before the full investigation"
+              ],
+              [
+                "Tell you the status of the investigation",
+                "5 school days after the first report"
+              ],
+              [
+                "Investigate and tell you the result",
+                "\"Promptly\" (no set deadline)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The five-day update can slip for \"significant extenuating circumstances\". FCPS sets no deadline for finishing the investigation and doesn't require a written result. Ask for both by email. Safety steps FCPS lists include a safety plan, set seating in class, at lunch or on the bus, a named \"trusted adult\", and changes to the other student's schedule."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME]. Under the FCPS Student Rights and Responsibilities and Va. Code § 22.1-279.6, please confirm by email:\n\n1. That the report is recorded in the Bullying and Harassment Management System, and who is investigating.\n2. The status of the investigation, which is due within five school days of my report.\n3. The interim supportive measures in place now to keep [NAME] safe.\n4. The date I will receive the result, in writing.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "five school days pass with no status update, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Region office · Ombuds · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Region assistant superintendent</strong>, who supervises your principal. FCPS sends concerns about school staff here. Region 1: 571-423-1110. Region 2: 571-423-1120. Region 3: 571-423-1130. Region 4: 571-423-1140. Region 5: 571-423-1150. Region 6: 571-423-1160.",
+            "<strong>Office of the Ombuds</strong>, a confidential go-between. 571-423-4014, text 571-496-8284, ombuds@fcps.edu. It replies within 2 business days but does not investigate or take formal complaints.",
+            "<strong>Student Safety and Wellness</strong>, the central office for bullying questions: 571-423-4270."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two."
+    },
+    {
+      "title": "Formal complaint and appeals",
+      "toc": "Formal complaint and appeals",
+      "who": "Principal · Region assistant superintendent",
+      "blocks": [
+        {
+          "p": "FCPS has no separate appeal for a bullying finding. Under the SR&R (Regulation 2601), you can ask for a meeting with the principal, who must then give you a decision in writing. You can send that decision to the region assistant superintendent for review. The deadline is short."
+        },
+        {
+          "table": {
+            "head": [
+              "Route",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Region review</strong> of the principal's decision",
+                "Written concern to the region assistant superintendent saying exactly why you disagree",
+                "2 school days after you receive the principal's decision",
+                "\"Promptly\", in writing"
+              ],
+              [
+                "<strong>Title IX complaint</strong> (sexual harassment only)",
+                "<a href=\"https://fcps.guardianconduct.com/incident-reporting\" rel=\"noopener\">Online complaint form</a>, titleixcoordinator@fcps.edu, 571-423-4074",
+                "Any time",
+                "Evidence gathering in about 30 days. Each side gets 10 calendar days to respond, twice. A dismissal can be appealed."
+              ],
+              [
+                "<strong>Circuit court review</strong> of a School Board action",
+                "Petition the Fairfax County Circuit Court under <a href=\"https://law.lis.virginia.gov/vacode/title22.1/chapter7/section22.1-87/\" rel=\"noopener\">Va. Code § 22.1-87</a>",
+                "30 days after the Board's action",
+                "None set"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "School Board · Board of Supervisors · State legislators",
+      "blocks": [
+        {
+          "p": "The 12 members of the <strong>Fairfax County School Board</strong> are elected: one for each of the nine magisterial districts and three at large. Their current term ends December 31, 2027."
+        },
+        {
+          "ul": [
+            "Email your district member and the three at-large members. <a href=\"https://www.fairfaxcounty.gov/myneighborhood/\" rel=\"noopener\">Find your district by address</a>, see <a href=\"https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members\" rel=\"noopener\">all members</a>, or <a href=\"https://www.fcps.edu/about-fcps/contact-us/school-board\" rel=\"noopener\">send a question to the Board</a>. School Board office: 571-423-1075.",
+            "<a href=\"https://www.fcps.edu/school-board/community-participation\" rel=\"noopener\">Register to speak</a> at a regular School Board meeting."
+          ]
+        },
+        {
+          "p": "The <a href=\"https://www.fairfaxcounty.gov/boardofsupervisors/\" rel=\"noopener\">Board of Supervisors</a> approves the county budget and sets local tax rates. Your <a href=\"https://whosmy.vga.virginia.gov/\" rel=\"noopener\">state delegate and senator</a> write Virginia's bullying law."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or the <a href=\"https://www.oag.state.va.us/citizen-resources/civil-rights\" rel=\"noopener\">Virginia Office of Civil Rights</a> (804-225-2292), which takes complaints about educational institutions. Its deadline is two years under <a href=\"https://law.lis.virginia.gov/vacode/title2.2/chapter39/section2.2-3907/\" rel=\"noopener\">Va. Code § 2.2-3907</a>.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.doe.virginia.gov/programs-services/special-education/resolving-disputes/resolving-disputes\" rel=\"noopener\">state special education complaint</a> with the Virginia Department of Education within one year. It has 60 calendar days to investigate and decide.",
+            "<strong>Threats or assault.</strong> Call 911. Fairfax County Police non-emergency: 703-691-2131. Anonymous tips: text TIP187 and your message to 274637.",
+            "<strong>A staff member hurt or abused your child.</strong> Fairfax County Child Protective Services, 24 hours a day: 703-324-7400."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Medical, Emotional, or Social Adjustment transfer",
+      "blocks": [
+        {
+          "p": "Bullying isn't a transfer reason of its own. Apply under \"Medical, Emotional, or Social Adjustment\" (Regulation 2230)."
+        },
+        {
+          "ul": [
+            "You must show a severe hardship tied to the school, that Tier 2 or Tier 3 school supports were tried and failed, and that a new school should fix it. Attach a signed letter from an independent licensed doctor, psychologist, social worker or counselor.",
+            "Give <a href=\"https://www.fcps.edu/sites/default/files/media/forms/se328.pdf\" rel=\"noopener\">the transfer form</a> to your child's school first. Apply online the next business day.",
+            "New requests open March 1 to June 1 for the next school year. Later requests need a bona fide emergency that couldn't be foreseen, with documents.",
+            "The fee is $100, waived for families with free or reduced-price meals. You provide transportation, and approval lasts one year.",
+            "Only schools open to transfers with room in the grade are offered. The decision comes by email, with no set timeline.",
+            "A denial can be appealed in writing to the senior manager of Student Registration within 15 calendar days of the notice. That decision is final."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.fcps.edu/about-fcps/registration/student-transfer-information\" rel=\"noopener\">FCPS transfer page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in FCPS getting better or worse?",
+    "verdict": "Better than in 2015, but up a little since 2021. About 1 in 10 Fairfax 8th, 10th and 12th graders say they were bullied on school property in the past year.",
+    "tiles": [
+      {
+        "label": "Since 2015",
+        "value": "↓ to 10.0%",
+        "detail": "of 8th, 10th and 12th graders bullied on school property, down from 14.3%"
+      },
+      {
+        "label": "Since 2021",
+        "value": "↑ from 8.9%",
+        "detail": "10.2% in 2023 and 10.0% in 2024"
+      },
+      {
+        "label": "By grade, 2024",
+        "value": "8th grade highest",
+        "detail": "16.4% of 8th graders, 7.7% of 10th, 5.9% of 12th"
+      }
+    ],
+    "chart_title": "Students who say they were bullied on school property in the past year",
+    "chart_subtitle": "\"During the past 12 months, have you ever been bullied on school property?\" Grades 8, 10 and 12, Fairfax County, 2015 to 2024",
+    "chart_source": "Source: Fairfax County Youth Survey reports. The question changed in 2015 and was replaced in 2025. The county's tables have no 2020 value.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "labels": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "tickEvery": 1,
+      "ymax": 20,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of Fairfax County 8th, 10th and 12th graders who say they were bullied on school property in the past year. It fell from 14.3% in 2015 to 8.9% in 2021, then rose to 10.2% in 2023 and was 10.0% in 2024.",
+      "series": [
+        {
+          "k": "Fairfax County",
+          "me": 1,
+          "v": [
+            14.3,
+            12.6,
+            13.2,
+            11.6,
+            11.4,
+            8.9,
+            9.9,
+            10.2,
+            10.0
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and\" rel=\"noopener\"><strong>FCPS bullying procedures</strong></a> and the <a href=\"https://www.fcps.edu/system/files/forms/2026-07/sy26-27-srr_1.pdf\" rel=\"noopener\"><strong>Student Rights and Responsibilities</strong></a> (Regulation 2601): the deadlines in step 3.",
+    "<a href=\"https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-279.6/\" rel=\"noopener\"><strong>Va. Code § 22.1-279.6</strong></a>: every school board must ban bullying, notify parents within 24 hours and address off-campus cyberbullying.",
+    "<a href=\"https://go.boarddocs.com/vsba/fairfax/Board.nsf/goto?open&amp;id=867SJK2A8972\" rel=\"noopener\"><strong>FCPS Regulation 2230</strong></a>: student transfers, in step 8.",
+    "<a href=\"https://go.boarddocs.com/vsba/fairfax/Board.nsf/goto?open&amp;id=BSUHQB4993A8\" rel=\"noopener\"><strong>FCPS Regulation 2118</strong></a>: the Title IX process for sexual harassment by students.",
+    "<a href=\"https://law.lis.virginia.gov/vacode/title22.1/chapter7/section22.1-87/\" rel=\"noopener\"><strong>Va. Code § 22.1-87</strong></a>: your right to ask a circuit court to review a School Board action within 30 days.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions FCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in FCPS anonymously?",
+      "a": "Yes. Use your school's anonymous bullying reporting tool or the FCPS Safety Tipline: 571-423-2020, the online form, or text TIP FCPS to 888-777. The person who answers a text can't see your name or number. The principal can't send you the 24-hour notice or the five-day update if they don't know who you are."
+    },
+    {
+      "q": "The school says it's \"peer conflict\", not bullying. Now what?",
+      "a": "FCPS uses Virginia's definition: aggressive and unwanted behavior, a real or perceived power imbalance, and either repeated over time or causing severe emotional trauma. Ordinary teasing, horseplay, arguments and peer conflict are excluded. Ask the principal in writing which part of the definition was not met, and list every dated incident so the pattern is on record."
+    },
+    {
+      "q": "Does FCPS handle cyberbullying that happens off campus?",
+      "a": "Yes. Virginia law requires every school board's conduct code to address cyberbullying between students in the division even when it happens off school property. Report it the same way, with screenshots."
+    },
+    {
+      "q": "The school wants a restorative justice meeting. Do we have to?",
+      "a": "No. FCPS says participation in a Restorative Justice conference is always voluntary. Families meet a trained facilitator first and then decide. The school can still discipline the other student either way."
+    }
+  ],
+  "sources": "FCPS <a href=\"https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and\" rel=\"noopener\">Bullying Prevention and Intervention</a>, <a href=\"https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights\" rel=\"noopener\">Student Rights and Responsibilities</a> (2026-27), <a href=\"https://www.fcps.edu/ombuds\" rel=\"noopener\">Office of the Ombuds</a>, <a href=\"https://www.fcps.edu/title-ix\" rel=\"noopener\">Title IX</a>, <a href=\"https://www.fcps.edu/about-fcps/registration/student-transfer-information\" rel=\"noopener\">Student Transfer Information</a> and School Board pages. Code of Virginia §§ 22.1-279.6, 22.1-87 and 2.2-3907, and 8VAC20-81-200. Fairfax County Government <a href=\"https://www.fairfaxcounty.gov/youthsurvey\" rel=\"noopener\">Youth Survey</a>, police and hotline pages. Virginia Office of the Attorney General. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Title IX coordinator phone: the Title IX page and the Regulation 2601 text inside the 2026-27 SR&R show 571-423-4074; the booklet's contact page for Title IX complaints shows 571-423-3153. The page uses 571-423-4074 and also gives the email.",
+    "Va. Code § 2.2-3907 sets a two-year filing limit \"unless otherwise stated\"; whether a student-on-student harassment complaint against a public school is within the Virginia Office of Civil Rights' reach was not confirmed beyond its statement that it takes complaints about educational institutions.",
+    "The survey chart shows Fairfax County alone. Virginia and U.S. YRBS values exist only for odd years, so they don't match the county's annual series."
+  ],
+  "facts": [
+    {
+      "claim": "FCPS staff must report bullying immediately to the principal or designee; students, parents and others can report by in-person appointment, phone call, email, or the school's anonymous bullying reporting tool.",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "All bullying allegations, founded or not, are recorded in the Bullying and Harassment Management System (BHMS).",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "Within five school days of the initial report, the principal shall furnish notice of the status of the investigation to the parent of each student allegedly involved.",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "Before fully investigating, the principal or designee assesses safety; responses may include a personal safety or intervention plan, pre-determined seating in class, at lunch or on the bus, a staff 'trusted adult', and modifying the perpetrator's schedule.",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "The principal or designee will promptly investigate and promptly notify parents of the results and, if bullying is found, what actions are being taken.",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "Restorative Justice conference participation is always voluntary; families meet a trained facilitator first; administration may also assign a disciplinary consequence.",
+      "url": "https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and"
+    },
+    {
+      "claim": "SR&R footnote (Regulation 2601.40P p.170): per Va. Code 22.1-279.6 principals must notify the parent of any student involved in an alleged bullying incident within 24 hours of learning of the allegation; status notice within five school days 'barring significant extenuating circumstances'.",
+      "url": "https://www.fcps.edu/system/files/forms/2026-07/sy26-27-srr_1.pdf"
+    },
+    {
+      "claim": "SR&R bullying definition (VDOE): aggressive and unwanted behavior intended to harm, intimidate or humiliate; real or perceived power imbalance; repeated over time or causes severe emotional trauma; excludes ordinary teasing, horseplay, argument, or peer conflict.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights"
+    },
+    {
+      "claim": "To learn more on how FCPS addresses bullying, contact 571-423-4270 (Student Safety and Wellness).",
+      "url": "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights"
+    },
+    {
+      "claim": "SR&R: concerns regarding actions of teachers or other school personnel should be directed to the appropriate region assistant superintendent.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights"
+    },
+    {
+      "claim": "Region assistant superintendents: Region 1 571-423-1110, Region 2 571-423-1120, Region 3 571-423-1130, Region 4 571-423-1140, Region 5 571-423-1150, Region 6 571-423-1160.",
+      "url": "https://www.fcps.edu/system/files/forms/2026-07/sy26-27-srr_1.pdf"
+    },
+    {
+      "claim": "SR&R vs Title IX table: SR&R process does not require a formal complaint and is investigated and decided by school administrators; Title IX has a formal process with an opportunity to appeal.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights"
+    },
+    {
+      "claim": "Regulation 2601 VIII (Right to Voice Concerns): a parent not satisfied may request a meeting with the principal, who shall promptly inform the parent in writing of the decision; the decision may be submitted in writing to the region assistant superintendent within two school days of receipt, who shall promptly review it and inform the parent in writing.",
+      "url": "https://www.fcps.edu/system/files/forms/2026-07/sy26-27-srr_1.pdf"
+    },
+    {
+      "claim": "Regulation 2601: Sexual Harassment issues may be presented to the Title IX coordinator (titleixcoordinator@fcps.edu), 571-423-4074.",
+      "url": "https://www.fcps.edu/system/files/forms/2026-07/sy26-27-srr_1.pdf"
+    },
+    {
+      "claim": "Regulation 2230 IX: a denial or revocation of a student transfer may be appealed in writing to the senior manager of Student Registration within 15 calendar days after receipt of notification; that appeal decision is final.",
+      "url": "https://go.boarddocs.com/vsba/fairfax/Board.nsf/goto?open&id=867SJK2A8972"
+    },
+    {
+      "claim": "Discrimination and Harassment Reporting system (Onflo) at the Submit Discrimination and Harassment Report link.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights"
+    },
+    {
+      "claim": "Submit Discrimination and Harassment Report page hosts the online reporting form.",
+      "url": "https://www.fcps.edu/submit-discrimination-and-harassment-report"
+    },
+    {
+      "claim": "Office of the Ombuds: 571-423-4014, text 571-496-8284, ombuds@fcps.edu; response within 2 business days; does not complete investigations or serve as a channel for formal complaints.",
+      "url": "https://www.fcps.edu/ombuds"
+    },
+    {
+      "claim": "FCPS Safety Tipline: anonymous; online Quick Tip form, phone 571-423-2020, or text TIP FCPS to 888-777 including the school name; responder cannot see your name or phone number.",
+      "url": "https://www.fcps.edu/tipline"
+    },
+    {
+      "claim": "Title IX Coordinator: 571-423-4074, titleixcoordinator@fcps.edu; formal complaints may be filed at any time with the online form; investigator strives to finish information gathering within 30 days; each party has 10 calendar days to respond to the evidence summary and again to the preliminary report; dismissals are subject to appeal.",
+      "url": "https://www.fcps.edu/title-ix"
+    },
+    {
+      "claim": "Title IX online complaint form.",
+      "url": "https://fcps.guardianconduct.com/incident-reporting"
+    },
+    {
+      "claim": "Va. Code § 22.1-279.6: school board policies must direct the principal to notify the parent of any student involved in an alleged incident of bullying within 24 hours of learning of the allegation, and address cyberbullying outside school property between students enrolled in the division.",
+      "url": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-279.6/"
+    },
+    {
+      "claim": "Va. Code § 22.1-87: a parent aggrieved by an action of the school board may within thirty days petition the circuit court to review it.",
+      "url": "https://law.lis.virginia.gov/vacode/title22.1/chapter7/section22.1-87/"
+    },
+    {
+      "claim": "12 School Board members elected for four-year terms: one per each of nine magisterial districts and three at large; current term ends December 31, 2027.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
+    },
+    {
+      "claim": "FCPS directs parents to the county's My Neighborhood lookup to find their School Board member.",
+      "url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
+    },
+    {
+      "claim": "Find your district by address (Fairfax County My Neighborhood).",
+      "url": "https://www.fairfaxcounty.gov/myneighborhood/"
+    },
+    {
+      "claim": "Submit a question to the School Board.",
+      "url": "https://www.fcps.edu/about-fcps/contact-us/school-board"
+    },
+    {
+      "claim": "Register to speak at regular School Board meetings online.",
+      "url": "https://www.fcps.edu/school-board/community-participation"
+    },
+    {
+      "claim": "Call the School Board office at 571-423-1075 (also in the BoardDocs page header).",
+      "url": "https://www.fcps.edu/school-board/community-participation"
+    },
+    {
+      "claim": "The Board of Supervisors approves the budget and sets local tax rates.",
+      "url": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+    },
+    {
+      "claim": "Who's My Legislator lookup for Virginia General Assembly members.",
+      "url": "https://whosmy.vga.virginia.gov/"
+    },
+    {
+      "claim": "OCR complaint must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Virginia Office of Civil Rights receives complaints of discrimination in educational institutions; phone 804-225-2292.",
+      "url": "https://www.oag.state.va.us/citizen-resources/civil-rights"
+    },
+    {
+      "claim": "Va. Code § 2.2-3907: complaint to the Office of Civil Rights no later than two years from the alleged discriminatory practice (unless otherwise stated).",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter39/section2.2-3907/"
+    },
+    {
+      "claim": "VDOE special education complaint page and State Special Education Complaint Form.",
+      "url": "https://www.doe.virginia.gov/programs-services/special-education/resolving-disputes/resolving-disputes"
+    },
+    {
+      "claim": "8VAC20-81-200: a special education complaint must address an action that occurred not more than one year before it is received; VDOE has 60 calendar days to investigate and resolve.",
+      "url": "https://law.lis.virginia.gov/admincode/title8/agency20/chapter81/section200/"
+    },
+    {
+      "claim": "Fairfax County Police non-emergency 703-691-2131; emergencies 911; anonymous tips: text TIP187 plus message to CRIMES (274637).",
+      "url": "https://www.fairfaxcounty.gov/police/"
+    },
+    {
+      "claim": "Child Protective Services (24/7): 703-324-7400.",
+      "url": "https://www.fairfaxcounty.gov/topics/contact/hotlines-and-emergency-numbers"
+    },
+    {
+      "claim": "Transfers considered for reasons in Regulation 2230; Medical, Emotional, or Social Adjustment criteria: exceptional hardship tied to school environment, Tier 2 or Tier 3 interventions attempted and unsuccessful, change of school expected to alleviate it; signed documentation from independent licensed healthcare provider; transfer not the sole or default intervention.",
+      "url": "https://www.fcps.edu/about-fcps/registration/student-transfer-information"
+    },
+    {
+      "claim": "Medical/Emotional/Social transfer process: deliver form to enrolled school, then submit online application the following business day; decision by email.",
+      "url": "https://www.fcps.edu/about-fcps/registration/student-transfer-information"
+    },
+    {
+      "claim": "Transfer application windows: initial (new) requests March 1 to June 1; late applications only for bona fide unforeseeable emergencies with documentation.",
+      "url": "https://www.fcps.edu/about-fcps/registration/student-transfer-information"
+    },
+    {
+      "claim": "$100 non-refundable processing fee, waived for students who qualify for free and reduced-price meals (with consent form); FCPS does not provide transportation; approval valid one year; schools closed or at capacity are not offered.",
+      "url": "https://www.fcps.edu/about-fcps/registration/student-transfer-information"
+    },
+    {
+      "claim": "Student Transfer Request Form – Medical, Emotional, or Social Adjustment (SE328).",
+      "url": "https://www.fcps.edu/sites/default/files/media/forms/se328.pdf"
+    },
+    {
+      "claim": "Regulation 2230 Student Transfer Process, last revised January 13, 2026.",
+      "url": "https://go.boarddocs.com/vsba/fairfax/Board.nsf/goto?open&id=867SJK2A8972"
+    },
+    {
+      "claim": "Regulation 2118 Title IX: Sexual Harassment by Students.",
+      "url": "https://go.boarddocs.com/vsba/fairfax/Board.nsf/goto?open&id=BSUHQB4993A8"
+    },
+    {
+      "claim": "Survey question: 'During the past 12 months, have you ever: been bullied on school property?' asked of 8th, 10th and 12th graders.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/survey%20reports/2024_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "Bullied on school property in past year, grades 8/10/12 overall: 2017 13.2, 2018 11.6, 2019 11.4, 2021 8.9, 2022 9.9, 2023 10.2, 2024 10.0 (Table 113, 2024 report).",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/survey%20reports/2024_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "2024 by grade: 8th 16.4%, 10th 7.7%, 12th 5.9%.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/survey%20reports/2024_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "The bullying definition and response options changed in 2015; comparing with years before 2015 is not advised.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/survey%20reports/2024_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "2024 survey conducted November 2024 through January 2025.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/survey%20reports/2024_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "2015 survey (administered November 2015): 14.3% bullied on school property in the past year.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/Youth%20Survey/Survey%20Reports/2015-2016%20Fairfax%20County%20Youth%20Survey%20Report.pdf"
+    },
+    {
+      "claim": "2016 survey (administered November 2016): 12.6% bullied on school property in the past year.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/Youth%20Survey/Survey%20Reports/2016-2017%20Fairfax%20County%20Youth%20Survey%20Report.pdf"
+    },
+    {
+      "claim": "2017 survey: 13.2% bullied on school property in the past year.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/Youth%20Survey/Survey%20Reports/2017-2018%20Fairfax%20County%20Youth%20Survey%20Report.pdf"
+    },
+    {
+      "claim": "2023 survey: 10.2% bullied on school property in the past year.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/Documents/youth%20survey/survey%20reports/2023_Fairfax_8_12th_FINAL.pdf"
+    },
+    {
+      "claim": "2025 survey (November 2025 to February 2026) replaced the bullying questions with new 'harmful peer behavior' items.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/Documents/youth%20survey/survey%20reports/Youth%20Survey_8th_12th%20grade_final.pdf"
+    },
+    {
+      "claim": "2024-25 fact sheet: 10% of 8th, 10th and 12th graders reported being bullied at school, same as 2023.",
+      "url": "https://www.fairfaxcounty.gov/data/sites/data/files/Assets/documents/youth%20survey/fact%20sheets/Bullying%20Fact%20Sheet%20FINAL%2010.21.25.pdf"
+    },
+    {
+      "claim": "Virginia and U.S. YRBS H23 values exist only for odd years (2011-2025).",
+      "url": "https://yrbs-explorer.services.cdc.gov/api"
+    }
+  ]
+}

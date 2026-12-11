@@ -1,0 +1,638 @@
+{
+  "key": "lausd",
+  "state_code": "ca",
+  "state_name": "California",
+  "slug": "lausd-los-angeles",
+  "index_label": "LAUSD (Los Angeles Unified)",
+  "district_name": "Los Angeles Unified School District",
+  "alternate_names": [
+    "LAUSD",
+    "LA Unified",
+    "Los Angeles Unified"
+  ],
+  "locality": "Los Angeles",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in LAUSD",
+  "meta_description": "The LAUSD bullying complaint form (BUL-5212.3, Attachment A), the deadlines the school must meet, and eight steps to escalate if Los Angeles Unified doesn't act, up to the Board of Education and the state.",
+  "og_description": "The LAUSD bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Los Angeles Unified parents.",
+  "search_summary": "A sample parent guide to reporting bullying in the Los Angeles Unified School District, California. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The LAUSD bullying complaint form, the deadlines the school must meet, and eight escalation steps, from the school to the Board of Education.",
+  "breadcrumb_name": "LAUSD (Los Angeles Unified School District)",
+  "crumb": "LAUSD",
+  "eyebrow": "Los Angeles Unified School District · California",
+  "h1": "How to report bullying in LAUSD",
+  "quick": {
+    "heading": "The LAUSD bullying form is Attachment A to Bulletin BUL-5212.3",
+    "body": "Give it to the principal or the school's Title IX/Bullying Complaint Manager. Allow at least two school days for a first response. The investigation should typically be finished within 60 calendar days.",
+    "buttons": [
+      {
+        "label": "Complaint form (PDF)",
+        "href": "https://media.edlio.net/fb2ae46f/44ef25c8/c1c901d8/fae36204dc2a499288a86703bebdaa50?_=Attachment%20A%20-%20Complaint%20Form.pdf"
+      },
+      {
+        "label": "Bullying policy BUL-5212.3",
+        "href": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "The form PDF also has Spanish, Armenian, Chinese and Korean versions. More on the <a href=\"https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&amp;type=d&amp;pREC_ID=2646097\" rel=\"noopener\">LAUSD bullying page</a>."
+  },
+  "steps_heading": "The LAUSD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · Title IX/Bullying Complaint Manager",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the school's Title IX/Bullying Complaint Manager and ask what will change. Every school must display the complaint manager poster. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the form",
+      "toc": "File the form",
+      "who": "Attachment A → principal or complaint manager",
+      "blocks": [
+        {
+          "ul": [
+            "Fill in the <a href=\"https://media.edlio.net/fb2ae46f/44ef25c8/c1c901d8/fae36204dc2a499288a86703bebdaa50?_=Attachment%20A%20-%20Complaint%20Form.pdf\" rel=\"noopener\">bullying complaint form</a> and return it to the principal, the complaint manager or school staff. The district bullying page offers no online form.",
+            "Ask for the iSTAR incident number if the school enters it in iSTAR, the district's incident system.",
+            "File a new form for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Bulletin BUL-5212.3",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Secure your child's safety",
+                "Right away"
+              ],
+              [
+                "Give a first response",
+                "Allow at least 2 school days (LAUSD bullying page)"
+              ],
+              [
+                "Investigate, decide whether it was bullying, and document it",
+                "Typically 60 calendar days. The clock stops over breaks of 5 days or more."
+              ],
+              [
+                "Tell you the findings and what it is doing",
+                "\"In a timely manner\". No set date."
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The bulletin offers a sample Letter of Findings for the school to send you. Ask for it in writing. Also ask for an <a href=\"https://media.edlio.net/fb2ae46f/bd10804f/9d55a760/aac739164c4c4700979a306c547e593e?_=Attachment%20C%20-%20Individual%20Student%20Success%20Plan.pdf\" rel=\"noopener\">Individual Student Success Plan</a> (Attachment C): a written record of the supports and check-ins agreed for your child."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying complaint (BUL-5212.3) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I gave the school a bullying complaint (Attachment A to Bulletin BUL-5212.3) about my child, [NAME]. Please confirm by email:\n\n1. Who is investigating, and the iSTAR number if the incident was entered in iSTAR.\n2. What is in place now to keep [NAME] safe, and whether the school will write an Individual Student Success Plan (Attachment C).\n3. The date I will receive the findings in writing. BUL-5212.3 says the investigation should typically be finished within 60 calendar days.\n\nSince my complaint: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two school days pass with no reply, the school says it wasn't bullying and you disagree, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Region office · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your Region's Administrator of Operations</strong> hears the first appeal of a school's bullying decision. Region East 323-224-3100, North 818-654-3600, South 310-354-3400, West 310-914-2100. <a href=\"https://schooldirectory.lausd.net/schooldirectory/\" rel=\"noopener\">Find your school's region</a> or see the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Region contacts</a>.",
+            "<strong>Office of Human Relations, Diversity and Equity</strong>, the central office that hears bullying appeals: humanrelations@lausd.net, 213-241-0754 (the 2022 bulletin lists 213-241-8719).",
+            "<strong>Office of Student Civil Rights</strong>, if the bullying is about race, religion, sex, gender identity, sexual orientation, disability, immigration status or another protected trait: EquityCompliance@lausd.net, 213-241-7682."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "File a formal complaint, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Two routes, depending on the bullying",
+      "blocks": [
+        {
+          "p": "<strong>Bullying not based on a protected trait.</strong> Bulletin BUL-5212.3 lets you appeal the school's decision. It sets no deadline for you or the district and names no appeal outside LAUSD."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Region Administrator of Operations</strong>",
+                "Write to your Region office (step 4)",
+                "None set",
+                "None set"
+              ],
+              [
+                "<strong>Office of Human Relations, Diversity and Equity</strong>",
+                "humanrelations@lausd.net",
+                "None set",
+                "None set"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "<strong>Bullying based on a protected trait.</strong> Use the Uniform Complaint Procedures (UCP), which have deadlines and a state appeal."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>UCP complaint</strong>",
+                "<a href=\"https://media.edlio.net/2b2b221a/5ef2546c/040c0342/3fc98edc9c304068af31ab2a4f17d5c1?_=Attachment%20A%20-%20Complaint%20Form%20English.pdf\" rel=\"noopener\">UCP complaint form</a> to the Office of Student Civil Rights: EquityCompliance@lausd.net, fax 213-241-3312",
+                "6 months from the incident or from when you learned of it",
+                "Written report 60 calendar days after they receive it"
+              ],
+              [
+                "<strong>Office of Student Civil Rights</strong> (if a Region decided your complaint)",
+                "Written appeal with a copy of the Region's decision",
+                "15 days",
+                "None set"
+              ],
+              [
+                "<strong>California Department of Education</strong>",
+                "Written appeal with your complaint and the district's report, to 1430 N Street, Sacramento, CA 95814",
+                "30 calendar days after the district's report",
+                "60 days"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "You can ask the Superintendent in writing for up to 90 more days to file a late UCP complaint."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "LAUSD has a seven-member <strong>Board of Education</strong>, elected by board district."
+        },
+        {
+          "ul": [
+            "Email your board member. Find your school's board district in the <a href=\"https://schooldirectory.lausd.net/schooldirectory/\" rel=\"noopener\">School Directory</a>. <a href=\"https://boe.lausd.org/meet-the-board\" rel=\"noopener\">All members' emails</a>. Board office: secretariat@lausd.net, 213-241-7002.",
+            "<a href=\"https://boe.lausd.org/meetings/public-participation\" rel=\"noopener\">Sign up to speak</a> at a Board meeting. Sign-up opens 24 hours before each meeting. You can also <a href=\"https://boe.lausd.org/meetings/public-comment/submit-a-written-public-comment\" rel=\"noopener\">send a written comment</a>.",
+            "The Board has a <a href=\"https://boe.lausd.org/meetings/committees/school-safety-school-climate\" rel=\"noopener\">School Safety and School Climate Committee</a>."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://findyourrep.legislature.ca.gov/\" rel=\"noopener\">state senator and Assembly member</a> write California's school bullying and anti-discrimination laws."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. The state route is the UCP appeal to the California Department of Education in step 5.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.cde.ca.gov/sp/se/cmplntproc.asp\" rel=\"noopener\">state special education complaint</a> within one year: speceducation@cde.ca.gov. The state decides within 60 days.",
+            "<strong>Threats, assault or crimes.</strong> Los Angeles School Police: 213-625-6631. In an emergency call 911.",
+            "<strong>A teacher or other credentialed staff member is involved.</strong> File a <a href=\"https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/\" rel=\"noopener\">complaint affidavit</a> with the Commission on Teacher Credentialing."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Intra-district permit",
+      "blocks": [
+        {
+          "p": "Ask for an intra-district permit under \"Safety and Protection\". A victim of bullying gets priority."
+        },
+        {
+          "ul": [
+            "For priority you need a written complaint with a finding of bullying from a district UCP investigation, or a written complaint you filed with the police. The bullying must have been by a student at your assigned school.",
+            "Take the <a href=\"https://media.edlio.net/995cd386/ef3ca6ad/74f1be6e/882d4749b3384013890e319a137b0904?_=Initial%20IntraDistrict%20Permit%20Packet%20Eng.pdf\" rel=\"noopener\">permit packet</a> to your assigned school first, then to the school you want. Both must approve. Permits can be issued at any time of year.",
+            "There is no set decision time. Approval depends on space and staffing, and you provide transportation.",
+            "If either school says no, appeal to the Region Administrator of Operations for the school that denied it. Your child stays at the current school until then."
+          ]
+        },
+        {
+          "p": "<a href=\"https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&amp;type=d&amp;pREC_ID=2642787\" rel=\"noopener\">LAUSD permit page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in LAUSD getting better or worse?",
+    "verdict": "Worse than before the pandemic. 16.0% of LAUSD high schoolers said they were bullied at school in 2025, the highest in any survey since 2011, though still below the U.S. rate.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "Slightly up",
+        "detail": "15.3% in 2011, 16.0% in 2025"
+      },
+      {
+        "label": "Since 2019",
+        "value": "↑ to 16.0%",
+        "detail": "of high schoolers say they were bullied at school, up from 12.8% before the pandemic"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally, 16.9% in New York City, 15.3% in San Diego"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Los Angeles and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Los Angeles fell from 15.3% in 2011 to 12.8% in 2019, dipped to 10.1% in 2021, then rose to 15.3% in 2023 and 16.0% in 2025. The United States was 19.7% in 2025.",
+      "series": [
+        {
+          "k": "Los Angeles",
+          "me": 1,
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "San Diego",
+          "v": [
+            15.6,
+            15.4,
+            16.7,
+            16.0,
+            13.6,
+            11.6,
+            17.7,
+            15.3
+          ]
+        },
+        {
+          "k": "San Francisco",
+          "v": [
+            10.6,
+            13.0,
+            13.3,
+            13.5,
+            14.3,
+            8.6,
+            11.0,
+            10.2
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf\" rel=\"noopener\"><strong>LAUSD Bulletin BUL-5212.3</strong></a>: the district's bullying policy, the 60-day timeline in step 3 and the appeal route in step 5.",
+    "<a href=\"https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf\" rel=\"noopener\"><strong>LAUSD Reference Guide REF-103784.0</strong></a>: the Uniform Complaint Procedures for bullying based on a protected trait, with the deadlines in step 5.",
+    "<a href=\"https://media.edlio.net/995cd386/ef3ca6ad/74f1be6e/882d4749b3384013890e319a137b0904?_=Initial%20IntraDistrict%20Permit%20Packet%20Eng.pdf\" rel=\"noopener\"><strong>LAUSD Bulletin BUL-5347.2</strong></a>: intra-district permits, including bullying priority, in step 8.",
+    "<a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=234.1\" rel=\"noopener\"><strong>Cal. Education Code § 234.1</strong></a>: the state checks that every district has a complaint process, timeline and appeal for discrimination, harassment and bullying based on protected traits.",
+    "<a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=48900\" rel=\"noopener\"><strong>Cal. Education Code § 48900(r)</strong></a> defines bullying, including online acts. <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=46600\" rel=\"noopener\"><strong>§ 46600(b)</strong></a> gives bullied students priority for a transfer to another district.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions LAUSD parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in LAUSD anonymously?",
+      "a": "Yes, but BUL-5212.3 says anonymous reports are not recommended. The school investigates them only if there is enough information, and it can't come back to you for more details. A UCP complaint can also be anonymous if it includes evidence."
+    },
+    {
+      "q": "The school wants my child to sit down with the other student. Is that allowed?",
+      "a": "BUL-5212.3 says conflict resolution and peer mediation are not suitable for bullying, because the two students don't have equal power and facing the other student can traumatize the target. You can say no."
+    },
+    {
+      "q": "Does LAUSD handle bullying that happens online or off campus?",
+      "a": "Yes, if it meets the bullying definition and affects the school community. California law covers texts, posts, fake profiles and burn pages, wherever they were sent from. Report it on the same form with screenshots."
+    },
+    {
+      "q": "Will the school tell me how the other student was disciplined?",
+      "a": "Usually not. BUL-5212.3 lets the school share only general findings and the steps it is taking with each family. Ask for the Letter of Findings and for what will change for your child."
+    }
+  ],
+  "sources": "LAUSD <a href=\"https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&amp;type=d&amp;pREC_ID=2646097\" rel=\"noopener\">bullying page</a>, Bulletin BUL-5212.3 and its attachments, the Office of Student Civil Rights <a href=\"https://generalcounsel.lausd.org/apps/pages/index.jsp?uREC_ID=4428912&amp;type=d&amp;pREC_ID=2666696\" rel=\"noopener\">UCP page</a> and Reference Guide REF-103784.0, the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Regions page</a>, the <a href=\"https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&amp;type=d&amp;pREC_ID=2642787\" rel=\"noopener\">intra-district permits page</a> and Bulletin BUL-5347.2, and the <a href=\"https://boe.lausd.org/\" rel=\"noopener\">Board of Education</a> site. California Department of Education, California Education Code, Commission on Teacher Credentialing. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Human Relations, Diversity and Equity phone: the LAUSD bullying page shows 213-241-0754; Bulletin BUL-5212.3 (2022) lists 213-241-8719. The page shows both.",
+    "cde.ca.gov showed a bot check on the UCP appeals page, so the CDE UCP appeal address and 60-day CDE decision time come from LAUSD's REF-103784.0 (August 2026), not a CDE page.",
+    "Whether the California Civil Rights Department takes complaints about public school bullying was not confirmed, so it is left out."
+  ],
+  "facts": [
+    {
+      "claim": "LAUSD's bullying and hazing policy is Bulletin BUL-5212.3, Bullying and Hazing Policy (Student-to-Student), dated March 11, 2022.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "The bullying complaint form is Attachment A to BUL-5212.3, available in English, Spanish, Armenian, Chinese and Korean.",
+      "url": "https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&type=d&pREC_ID=2646097"
+    },
+    {
+      "claim": "The complaint form says to return it to the school administrator or school staff.",
+      "url": "https://media.edlio.net/fb2ae46f/44ef25c8/c1c901d8/fae36204dc2a499288a86703bebdaa50?_=Attachment%20A%20-%20Complaint%20Form.pdf"
+    },
+    {
+      "claim": "Parents should report bullying to the school administration or complaint manager and allow at least two school days for a preliminary response; they may also contact the Region.",
+      "url": "https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&type=d&pREC_ID=2646097"
+    },
+    {
+      "claim": "Investigating, resolving and documenting allegations should typically be done within 60 calendar days of notification; the timeline is suspended over school breaks of five days or more.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Schools must first secure student safety when responding to allegations.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Findings and resolution must be documented and communicated to the complainant (Sample Letter of Findings, Attachment D); general findings and interventions are communicated to parents in a timely manner.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "The Individual Student Success Plan (Attachment C) documents agreements and interventions for the parties.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Principals must display the Title IX/Bullying Complaint Manager posters (Attachments G and H) in prominent locations.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Incidents may be documented in iSTAR (Incident System Tracking Accountability Report); the complaint form has an iSTAR number field.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "A new allegation between the same parties is a new report.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Complainants who disagree with a bullying determination may appeal to the local district Administrator of Operations, then to the Office of Human Relations, Diversity and Equity; protected-class bullying can go through the Uniform Complaint Procedures.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Office of Human Relations, Diversity and Equity: humanrelations@lausd.net, (213) 241-0754 (current bullying page).",
+      "url": "https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&type=d&pREC_ID=2646097"
+    },
+    {
+      "claim": "Region phones: North (818) 654-3600, South (310) 354-3400, East (323) 224-3100, West (310) 914-2100; non-protected bullying complaints go to the school's Title IX/Bullying Complaint Manager, site administrator or Region Administrator of Operations.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/3fc98edc9c304068af31ab2a4f17d5c1?_=Attachment%20A%20-%20Complaint%20Form%20English.pdf"
+    },
+    {
+      "claim": "Each Region has an Administrator of Operations; Region office addresses and phones.",
+      "url": "https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&type=d&pREC_ID=2648904"
+    },
+    {
+      "claim": "The School Directory can be searched by Region and Board District.",
+      "url": "https://schooldirectory.lausd.net/schooldirectory/"
+    },
+    {
+      "claim": "Office of Student Civil Rights: (213) 241-7682, fax (213) 241-3312, EquityCompliance@lausd.net; UCP complaints are submitted in writing to the Director, 333 S. Beaudry Ave., 18th Floor.",
+      "url": "https://generalcounsel.lausd.org/apps/pages/index.jsp?uREC_ID=4428912&type=d&pREC_ID=2666696"
+    },
+    {
+      "claim": "UCP covers discrimination, harassment, intimidation or bullying based on protected characteristics, including immigration status and disability.",
+      "url": "https://generalcounsel.lausd.org/apps/pages/index.jsp?uREC_ID=4428912&type=d&pREC_ID=2666696"
+    },
+    {
+      "claim": "A UCP complaint of discrimination, harassment, intimidation or bullying must be filed within six months of the incident or of first learning of it; the Superintendent may extend this by up to 90 days on written request.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "The district must issue a written investigation report within 60 calendar days of receiving the written complaint.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "Appeals of Region decisions on protected-group bullying may be filed in writing within 15 days to the Office of Student Civil Rights.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "District investigation reports may be appealed to the California Department of Education within 30 calendar days; CDE issues a decision within 60 days; address 1430 N Street, Sacramento, CA 95814.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "A UCP complaint may be filed anonymously if it provides evidence or information leading to evidence.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "REF-103784.0 Uniform Complaint Procedures is dated August 3, 2026.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/a02b1492153c4deb9f905ec75838ab3a?_=REF-103784.0%20-%20Uniform%20Complaint%20Procedures%20(UCP).pdf"
+    },
+    {
+      "claim": "BUL-5212.3 sets no deadline for the bullying appeal to the Region or to Human Relations, Diversity and Equity.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Board of Education has seven board districts; member emails are listed on Meet the Board.",
+      "url": "https://boe.lausd.org/meet-the-board"
+    },
+    {
+      "claim": "Board of Education Executive Office: secretariat@lausd.net, (213) 241-7002 (also on the Public Comment page).",
+      "url": "https://boe.lausd.org/executive-office/contact-us"
+    },
+    {
+      "claim": "Speakers must register on the Speaker Sign Up site; registration opens 24 hours before each meeting; written public comment can be submitted.",
+      "url": "https://boe.lausd.org/meetings/public-participation"
+    },
+    {
+      "claim": "The Board has a School Safety & School Climate Committee.",
+      "url": "https://boe.lausd.org/meetings/committees/school-safety-school-climate"
+    },
+    {
+      "claim": "Find Your California Representatives looks up State Senate and Assembly members by address.",
+      "url": "https://findyourrep.legislature.ca.gov/"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Special education state complaints must allege a violation within one year; email speceducation@cde.ca.gov; CDE completes investigations within 60 days.",
+      "url": "https://www.cde.ca.gov/sp/se/cmplntproc.asp"
+    },
+    {
+      "claim": "Los Angeles School Police Communications Center: (213) 625-6631.",
+      "url": "https://laspd.lausd.org/"
+    },
+    {
+      "claim": "Members of the public can file a complaint affidavit about educator misconduct with the Commission on Teacher Credentialing.",
+      "url": "https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/"
+    },
+    {
+      "claim": "Intra-district permit criteria include Safety and Protection; permits can be issued any time during the school year; space and staffing are considered; no transportation; renewed annually.",
+      "url": "https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&type=d&pREC_ID=2642787"
+    },
+    {
+      "claim": "Denied permits may be appealed to the Region Office Operations Administrator for the school that denied it; the student stays at the current school pending the decision.",
+      "url": "https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&type=d&pREC_ID=2642787"
+    },
+    {
+      "claim": "A victim of bullying may request and receive priority for an intra-district permit with a written complaint showing a bullying determination under the UCP, or a written complaint filed with local law enforcement, for bullying by a student at the school of residence (BUL-5347.2, Attachment A-2).",
+      "url": "https://media.edlio.net/995cd386/ef3ca6ad/74f1be6e/882d4749b3384013890e319a137b0904?_=Initial%20IntraDistrict%20Permit%20Packet%20Eng.pdf"
+    },
+    {
+      "claim": "The permit application goes to the school of residence first, then the requested school; both must approve.",
+      "url": "https://media.edlio.net/995cd386/ef3ca6ad/74f1be6e/882d4749b3384013890e319a137b0904?_=Initial%20IntraDistrict%20Permit%20Packet%20Eng.pdf"
+    },
+    {
+      "claim": "Anonymous bullying reports are not recommended but should be investigated if sufficient information exists.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Conflict resolution and peer mediation are contra-indicated for bullying response.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Electronic acts originated on or off the school site, including posts, burn pages, credible impersonation and false profiles, are covered; schools may intervene on off-campus incidents that meet the impact criteria and affect the school community.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Confidentiality: schools communicate general findings and interventions to the parents of the involved parties.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "Ed Code 234.1: the California Department of Education assesses whether each district has adopted a complaint process for discrimination, harassment, intimidation and bullying based on protected characteristics, with a timeline and an appeal process.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=234.1"
+    },
+    {
+      "claim": "Ed Code 46600(b): a pupil determined to be a victim of bullying by a pupil of the district of residence shall be given priority for interdistrict attendance at the parent's request.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=46600"
+    },
+    {
+      "claim": "Ed Code 48900(r) defines bullying and electronic acts (as quoted in BUL-5212.3).",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "LAUSD high school students bullied on school property: 15.3% (2011), 14.2%, 14.6%, 13.2%, 12.8% (2019), 10.1% (2021), 15.3% (2023), 16.0% (2025); U.S. 19.7% in 2025; NYC 16.9%, San Diego 15.3% in 2025.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "BUL-5212.3 (2022) lists Human Relations, Diversity and Equity at (213) 241-8719 and the Educational Equity Compliance Office at (213) 241-7682, EquityCompliance@lausd.net.",
+      "url": "https://media.edlio.net/fb2ae46f/bd10804f/fbcdd849/2ab2ee4e61c248129e03477316e0c63b?_=BUL%205212.3%20Bullying%20and%20Hazing.pdf"
+    },
+    {
+      "claim": "The current UCP form (REF-103784.0, August 3, 2026) names the Office of Student Civil Rights at (213) 241-7682, EquityCompliance@lausd.net, fax (213) 241-3312.",
+      "url": "https://media.edlio.net/2b2b221a/5ef2546c/040c0342/3fc98edc9c304068af31ab2a4f17d5c1?_=Attachment%20A%20-%20Complaint%20Form%20English.pdf"
+    },
+    {
+      "claim": "The bullying page links the complaint form (Attachment A) and the Individualized Student Success Plan (Attachment C); it offers no online report form.",
+      "url": "https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&type=d&pREC_ID=2646097"
+    },
+    {
+      "claim": "LAUSD Board of Education members are elected by board district (2026 Primary Nominating Election included LAUSD Board of Education Districts 2, 4 and 6).",
+      "url": "https://clerk.lacity.gov/elections/municipal-elections"
+    },
+    {
+      "claim": "Board office contact on the Public Comment page: secretariat@lausd.net or (213) 241-7002.",
+      "url": "https://boe.lausd.org/meetings/public-participation"
+    },
+    {
+      "claim": "Region office phones: East (323) 224-3100, South (310) 354-3400, North (818) 654-3600, West (310) 914-2100; each Region lists an Administrator of Operations.",
+      "url": "https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&type=d&pREC_ID=2648904"
+    },
+    {
+      "claim": "Permit appeals go to the Region Office Operations Administrator for the school that denied or cancelled the permit; the student may remain at the current school pending the final decision.",
+      "url": "https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&type=d&pREC_ID=2642787"
+    },
+    {
+      "claim": "Local YRBS surveys are administered by local school districts (21 local school districts in 2023).",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/su/su7304a1.htm"
+    },
+    {
+      "claim": "YRBS location 'Los Angeles, CA' (code LO) is a local site; H23 Total 2025 = 16.0%.",
+      "url": "https://yrbs-explorer.services.cdc.gov/api/ChartData?QuestionId=H23&LocationId=LO&Yr=2025"
+    },
+    {
+      "claim": "The Board's School Safety & School Climate Committee page and the written public comment page load (the latter is a form).",
+      "url": "https://boe.lausd.org/meetings/public-comment/submit-a-written-public-comment"
+    }
+  ]
+}

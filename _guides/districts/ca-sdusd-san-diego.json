@@ -1,0 +1,587 @@
+{
+  "key": "sdusd",
+  "state_code": "ca",
+  "state_name": "California",
+  "slug": "sdusd-san-diego",
+  "index_label": "SDUSD (San Diego Unified)",
+  "district_name": "San Diego Unified School District",
+  "alternate_names": [
+    "SDUSD",
+    "San Diego Unified",
+    "San Diego City Schools"
+  ],
+  "locality": "San Diego",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in San Diego Unified (SDUSD)",
+  "meta_description": "The SDUSD online bullying report form, the deadlines the school must meet under AR 5131.2, and eight steps to escalate if San Diego Unified doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The San Diego Unified bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for San Diego parents.",
+  "search_summary": "A sample parent guide to reporting bullying in San Diego Unified School District, California. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The SDUSD bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "SDUSD (San Diego Unified School District)",
+  "crumb": "SDUSD",
+  "eyebrow": "San Diego Unified School District · California",
+  "h1": "How to report bullying in San Diego Unified",
+  "quick": {
+    "heading": "Report SDUSD bullying online, any time",
+    "body": "Anyone can use the online form, and you can stay anonymous. It goes straight to the principal, who must send you a summary of findings and actions within 10 calendar days.",
+    "buttons": [
+      {
+        "label": "Online bullying report form",
+        "href": "https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d"
+      },
+      {
+        "label": "Bullying by staff: Guardian report",
+        "href": "https://sdusd.guardianconduct.com/incident-reporting?incident_type=General%20Concern"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or tell any staff member. Anonymous 24-hour hotline: Students Speaking Out, (888) 580-8477. Details on the <a href=\"https://www.sandiegounified.org/about/anti-bullying/online_bullying_reporting_form\" rel=\"noopener\">SDUSD bullying page</a>."
+  },
+  "steps_heading": "The SDUSD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Online form → principal, Youth Advocacy, ICA",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d\" rel=\"noopener\">Online Student Bullying Reporting Form</a>. It goes to the principal, the Office of Youth Advocacy and the district's compliance office.",
+            "For a formal complaint, also ask the principal for the Bullying and Intimidation Complaint Form, (E)(1) 5131.2. That starts the formal timeline in step 3.",
+            "If the bullying is by a teacher, the principal or other staff, use the <a href=\"https://sdusd.guardianconduct.com/incident-reporting?incident_type=General%20Concern\" rel=\"noopener\">Guardian Reporting System</a> instead.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · AR 5131.2",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Confirm the online report with the school (Office of Youth Advocacy)",
+                "1 school day"
+              ],
+              [
+                "Send you a summary of findings and actions (online report)",
+                "10 calendar days"
+              ],
+              [
+                "Tell you in writing how an informal resolution turned out",
+                "10 school days, or as soon as possible after"
+              ],
+              [
+                "Start investigating a formal written complaint",
+                "10 school days, or as soon as possible after"
+              ],
+              [
+                "Send you a written decision on a formal complaint",
+                "60 calendar days. Longer only for good cause, with notice and reasons"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "While the case is open the principal must decide on interim protections, such as separate classes. If the bullying targets race, sex, gender identity, disability, religion or another protected trait, the principal must tell you about your right to file a Uniform Complaint."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (SDUSD AR 5131.2) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under SDUSD Administrative Regulation 5131.2. Please confirm by email:\n\n1. Who is investigating and the date the investigation started.\n2. What interim measures are in place now to keep [NAME] safe.\n3. The date I will receive the summary of findings and actions, due within 10 calendar days of an online report. For my formal complaint on Form (E)(1) 5131.2, the written decision is due within 60 calendar days.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "10 calendar days pass with no summary, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Area Superintendent · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your Area Superintendent</strong>, responsible for every school in the area. <a href=\"https://sites.google.com/sandi.net/areasuperintendents/home\" rel=\"noopener\">Find yours by high school cluster</a>.",
+            "<strong>Office of Investigations, Compliance and Accountability (ICA)</strong>, which runs bullying reporting: 619-725-7211, ICA@sandi.net. File a district concern through <a href=\"https://sdusd.guardianconduct.com/incident-reporting?incident_type=General%20Concern\" rel=\"noopener\">Guardian</a>.",
+            "<strong>Department of Youth Advocacy</strong>, which receives every online bullying report: youthadvocacy@sandi.net.",
+            "<strong>Uniform Complaint Compliance Office</strong> for bias-based bullying: 619-725-7457, UniformComplaints@sandi.net."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written decision you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "Youth Advocacy · Uniform Complaint · State",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>School bullying decision</strong>",
+                "Written appeal to the Office of Youth Advocacy, youthadvocacy@sandi.net, saying which facts or procedures were wrong. The district's ICA office says it now handles bullying appeals, so copy ICA@sandi.net",
+                "15 calendar days after you receive the decision",
+                "60 calendar days"
+              ],
+              [
+                "<strong>Uniform Complaint</strong> (bullying based on a protected trait)",
+                "<a href=\"https://sdusd.guardianconduct.com/incident-reporting?incident_type=UCP-Formal%20Complaint\" rel=\"noopener\">Guardian</a>, marked as a Uniform Complaint",
+                "6 months after the bullying, or after you learned of it",
+                "60 calendar days, unless you agree in writing to extend"
+              ],
+              [
+                "<strong>California Department of Education</strong>",
+                "Written appeal with a copy of the complaint and the district's report",
+                "30 calendar days after you receive the report, or once the district misses its 60 days. The district's web page still says 15 days, so file within 15 to be safe",
+                "Not stated in district policy"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "For state-law discrimination claims, you must wait 60 days after a state appeal before suing, except to ask a court for an injunction or for federal claims."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>San Diego Unified Board of Education</strong> sets the bullying policy. Its five members are elected by sub-district for four-year terms."
+        },
+        {
+          "ul": [
+            "<a href=\"https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/About/Board%20of%20Education/Board%20Sub-District%20Wall%20Map%2026-27.pdf\" rel=\"noopener\">Find your sub-district on the board map</a>. You may contact any member. Board office: (619) 725-5550, board@sandi.net, 4100 Normal Street, Room 2231.",
+            "<a href=\"https://www.sandiegounified.org/about/board_of_education/public_testimony_request\" rel=\"noopener\">Request to speak</a> at a Board meeting, in person or by Zoom. Meetings are at the Eugene Brucker Education Center, 4100 Normal Street."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://findyourrep.legislature.ca.gov/\" rel=\"noopener\">state senator and Assembly member</a> write California's bullying and school-transfer laws."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex, disability or age.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. California's state route is the Uniform Complaint appeal in step 5.",
+            "<strong>Your child has an IEP.</strong> File a special education complaint with the California Department of Education within 1 year of the violation.",
+            "<strong>A staff member is involved.</strong> Report to ICA through <a href=\"https://sdusd.guardianconduct.com/incident-reporting?incident_type=General%20Concern\" rel=\"noopener\">Guardian</a>. Someone with firsthand knowledge can also file a sworn <a href=\"https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/\" rel=\"noopener\">complaint affidavit</a> with the Commission on Teacher Credentialing.",
+            "<strong>Threats or assault.</strong> Call 911. San Diego Unified Police, 24 hours: (619) 291-7678. San Diego Police non-emergency: 619-531-2000.",
+            "<strong>Anonymous help.</strong> Students Speaking Out hotline, 24 hours: (888) 580-8477."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Bullying transfer under state law",
+      "blocks": [
+        {
+          "p": "Ask the principal or your Area Superintendent for a transfer as a victim of bullying under California Education Code 46600."
+        },
+        {
+          "ul": [
+            "The district must approve a transfer to another SDUSD school. If the school you ask for is full, it must accept a request for a different one.",
+            "It needs an investigation finding your child was bullied by another SDUSD student, and a written complaint from you to the school, the district or the police.",
+            "Another district: bullying victims get priority for an Interdistrict Attendance Permit (Form 341), iap@sandi.net, (619) 260-2410.",
+            "SDUSD publishes no bullying-transfer form or timeline. A School Choice application filed after the November 15 window gets no priority and no transportation."
+          ]
+        },
+        {
+          "p": "<a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=46600\" rel=\"noopener\">Education Code 46600 ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in SDUSD getting better or worse?",
+    "verdict": "About the same as in 2011, and below the national rate. 15.3% of San Diego high schoolers said they were bullied at school in 2025, down from 17.7% in 2023.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↓ to 15.3%",
+        "detail": "of high schoolers say they were bullied at school, from 15.6%. The peak was 17.7% in 2023"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ from 17.7%",
+        "detail": "to 15.3% in 2025. The 11.6% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below U.S.",
+        "detail": "19.7% nationally, 16.0% in Los Angeles, 10.2% in San Francisco"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, San Diego and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. California has no state figure after 2019, so it is not shown. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. San Diego was 15.6% in 2011, dipped to 11.6% in 2021, peaked at 17.7% in 2023 and was 15.3% in 2025. The United States was 19.7% in 2025.",
+      "series": [
+        {
+          "k": "San Diego",
+          "me": 1,
+          "v": [
+            15.6,
+            15.4,
+            16.7,
+            16.0,
+            13.6,
+            11.6,
+            17.7,
+            15.3
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "San Francisco",
+          "v": [
+            10.6,
+            13.0,
+            13.3,
+            13.5,
+            14.3,
+            8.6,
+            11.0,
+            10.2
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d\" rel=\"noopener\"><strong>SDUSD Administrative Regulation 5131.2</strong></a>, Bullying: the report routes and deadlines in step 3 and the appeal in step 5.",
+    "<a href=\"https://www.sandiegounified.org/about/anti-bullying/bullying_and_intimidation_prohibition_policy\" rel=\"noopener\"><strong>SDUSD bullying and intimidation policy</strong></a>: covers school, school events, buses, and acts outside school hours meant to be carried out there.",
+    "<a href=\"https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/26-27/BP%201312.3%20Uniform%20Complaint%20Procedures.pdf\" rel=\"noopener\"><strong>SDUSD Board Policy 1312.3</strong></a>, Uniform Complaint Procedures: the 6-month filing limit, 60-day report and 30-day state appeal.",
+    "<a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=234.1\" rel=\"noopener\"><strong>California Education Code 234.1</strong></a> (Seth's Law): districts must have a complaint process with a timeline and an appeal for bias-based bullying.",
+    "<a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=46600\" rel=\"noopener\"><strong>California Education Code 46600</strong></a>: transfers for victims of bullying, in step 8.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions SDUSD parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in SDUSD anonymously?",
+      "a": "Yes. The online form takes anonymous reports. The school decides whether to investigate based on how specific, reliable and serious the report is, and without contact details it can't send you the summary."
+    },
+    {
+      "q": "The school wants my child to sit down with the other student. Do we have to?",
+      "a": "No. Under AR 5131.2, mediation or restorative practices need both families to agree, and your child can't be required to meet directly with the student accused."
+    },
+    {
+      "q": "What if a teacher or the principal is the one bullying?",
+      "a": "AR 5131.2 covers adults who bully students. Reports about a principal go to the district's Office of Investigations, Compliance and Accountability (ICA), not the school. Use the Guardian Reporting System for any staff member."
+    },
+    {
+      "q": "Will the school tell me how the other student was disciplined?",
+      "a": "Not always. AR 5131.2 says discipline is not reported to the family that complained when that would violate the other student's privacy. The decision must still list remedies for your child."
+    }
+  ],
+  "sources": "SDUSD <a href=\"https://www.sandiegounified.org/about/anti-bullying\" rel=\"noopener\">Anti-Bullying page</a>, <a href=\"https://www.sandiegounified.org/about/anti-bullying/online_bullying_reporting_form\" rel=\"noopener\">bullying reporting page</a> and <a href=\"https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d\" rel=\"noopener\">online form</a>, AR 5131.2, <a href=\"https://www.sandiegounified.org/departments/uniform_complaints\" rel=\"noopener\">Uniform Complaints page</a>, BP 1312.3 and the <a href=\"https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/Annual%20Notice%2026-27/ENG%20-%20UCP%20Annual%20Notice%2026-27.pdf\" rel=\"noopener\">2026-27 UCP annual notice</a>. SDUSD <a href=\"https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&amp;pageId=28009416\" rel=\"noopener\">Office of Investigations, Compliance and Accountability</a> and <a href=\"https://www.sandiegounified.org/about/board_of_education\" rel=\"noopener\">Board of Education</a> pages. California Education Code <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=234.1\" rel=\"noopener\">§ 234.1</a> and <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=46600\" rel=\"noopener\">§ 46600</a>. <a href=\"https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-B/subject-group-ECFR0d0f2bd2c9fb4ce/section-300.153\" rel=\"noopener\">34 CFR 300.153</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "AR 5131.2 (revised 2018) sends bullying appeals to the Office of Youth Advocacy; the current ICA page says ICA handles bullying appeals. The page names Youth Advocacy and tells parents to copy ICA. The new-format AR 5131.2 on the district's Simbli policy site could not be loaded to check for a newer version.",
+    "AR 5131.2 gives the online form address as sandiegounified.org/forms/online-bullying-reporting-form; the district's pages now link a Smartsheet form, which the page uses.",
+    "The Bullying and Intimidation Complaint Form (E)(1) 5131.2 was not found online; the page tells parents to ask the principal for it.",
+    "The SDUSD Uniform Complaints web page says the CDE appeal deadline is 15 days; BP 1312.3 (revised September 29, 2026) and the 2026-27 annual notice say 30 calendar days. The page gives 30 and tells parents to file within 15 to be safe.",
+    "CDE's own pages (UCP appeals and special education complaints) block automated and browser access with a CAPTCHA. The CDE appeal rules come from SDUSD BP 1312.3, the one-year special education limit from 34 CFR 300.153, and filing special education complaints with CDE from BP 1312.3. The page no longer links a CDE special education URL, because none could be opened.",
+    "The CDE's deadline to decide a UCP appeal was not confirmed.",
+    "No SDUSD page describes how to request an intradistrict bullying transfer under Education Code 46600(d)(2) or how long it takes.",
+    "Area superintendent office phone numbers were not found complete on the district's pages; the page links the area superintendents' site instead."
+  ],
+  "facts": [
+    {
+      "claim": "Report Bullying links to the Smartsheet Online Student Bullying Reporting Form; AR 5131.2 linked from the anti-bullying page.",
+      "url": "https://www.sandiegounified.org/about/anti-bullying"
+    },
+    {
+      "claim": "Online Student Bullying Reporting Form: for students on student bullying; employee concerns go to the Guardian Reporting System; Students Speaking Out anonymous 24-hour hotline (888) 580-8477.",
+      "url": "https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d"
+    },
+    {
+      "claim": "Bullying reporting page links the Report Bullying form and AR 5131.2.",
+      "url": "https://www.sandiegounified.org/about/anti-bullying/online_bullying_reporting_form"
+    },
+    {
+      "claim": "Any person may report orally to any school employee or file a formal written complaint on the Bullying and Intimidation Complaint Form (E)(1) 5131.2.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Staff who receive a report must tell the principal within one school day or as soon as possible.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Online reports can be made 24/7 and anonymously; the report is emailed to the site principal and forwarded to the Office of Youth Advocacy and Office of Quality Assurance; Youth Advocacy contacts the school within one school day to confirm receipt.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Within 10 calendar days the principal will submit a summary of the investigation, findings and actions to the reporter if contact information is included.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Bias-based bullying: principal must advise the complainant of the right to file a Uniform Complaint under BP 1312.3.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Anonymous complaints: principal or QAO decides whether to investigate based on specificity, reliability and seriousness.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Principal must determine interim measures, such as separate classes; burden minimized for the target.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Optional mediation only if both sides agree; the subject may not be asked or required to meet directly with the accused; may file formal complaint at any time.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Informal resolution outcome documented and complainant notified in writing at the conclusion of ten school days or as soon as possible thereafter.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Formal investigation initiated within ten school days of receiving a formal complaint or as soon as possible thereafter.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Written report within 60 calendar days; extension for good cause with notice and reasons; decision includes findings, conclusions, rationale, remedies and notice of right to appeal within 15 calendar days to the Office of Youth Advocacy.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Discipline not reported to the complainant where doing so would violate privacy rights.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Appeal in writing to the Office of Youth Advocacy within 15 calendar days, specifying whether facts are incorrect and/or procedure misapplied; response within 60 calendar days.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Policy covers adult-to-student bullying; reports about the principal go to the Quality Assurance Office.",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "OCR complaints generally within 180 days (AR 5131.2).",
+      "url": "https://www.sandiegounified.org/common/pages/DownloadFileByUrl.aspx?key=olXW6eAAIaQRHIjRwVjvHALBKnJ0pfY0VAjkAraLP3XjnwMhFpRqgE0QWEqIGU3k3S1MLL6BPdwaOI5DsbVmG5aZWrE6MLM5WvvI1HB4hCRb8pvnlQ8UVYQzNduxpWNrrxJJ41lQQGMObvq2oWqJRCnNHS%2buFpNgsO6RVHcc330Wos%2bLKFh0PFPFgRk7nKiVBlcn%2fR81F1Ik79JAarwIt1f0%2biE%3d"
+    },
+    {
+      "claim": "Board policy prohibits bullying at school, school-related events, buses, and outside school hours with the intention to be carried out during them.",
+      "url": "https://www.sandiegounified.org/about/anti-bullying/bullying_and_intimidation_prohibition_policy"
+    },
+    {
+      "claim": "Department of Youth Advocacy contact: youthadvocacy@sandi.net.",
+      "url": "https://www.sandiegounified.org/about/anti-bullying/student_rights"
+    },
+    {
+      "claim": "ICA manages the online bullying reporting system and handles Bullying Appeals; ICA manages the Guardian online reporting system; Equity Compliance Coordinator is the Uniform Complaint Officer.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=28009416"
+    },
+    {
+      "claim": "ICA contact: 619-725-7211, ICA@sandi.net, 4100 Normal Street, Annex 10.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=58758666"
+    },
+    {
+      "claim": "Report concerns via the Guardian Reporting System; staff concerns via Guardian; School Police (619) 291-7678, 24 hours.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=58751380"
+    },
+    {
+      "claim": "Five area superintendents, each responsible for all schools in their area; locate by high school cluster.",
+      "url": "https://sites.google.com/sandi.net/areasuperintendents/home"
+    },
+    {
+      "claim": "Uniform Complaints via Guardian marked as Uniform Complaint; within six months; written decision in 60 calendar days unless extended by written agreement; Equity Compliance Coordinator 619-725-7457, UniformComplaints@sandi.net, 4100 Normal Street, Annex 10.",
+      "url": "https://www.sandiegounified.org/departments/uniform_complaints"
+    },
+    {
+      "claim": "UCP bullying complaints within six months, extendable up to 90 days for good cause; investigation report within 60 calendar days; appeal to CDE within 30 calendar days; may appeal if district misses 60 days; Ed Code 262.3 60-day wait for civil remedies, not for injunctive relief or federal claims.",
+      "url": "https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/26-27/BP%201312.3%20Uniform%20Complaint%20Procedures.pdf"
+    },
+    {
+      "claim": "2026-27 UCP annual notice: appeal to CDE within 30 calendar days of receiving the report.",
+      "url": "https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/Annual%20Notice%2026-27/ENG%20-%20UCP%20Annual%20Notice%2026-27.pdf"
+    },
+    {
+      "claim": "Board members nominated and elected by geographic sub-districts for four-year terms; 3-term limit from November 2022; two student board members; you may contact any board member; sub-district map; Board office 4100 Normal Street Room 2231, (619) 725-5550, board@sandi.net.",
+      "url": "https://www.sandiegounified.org/about/board_of_education"
+    },
+    {
+      "claim": "Board sub-district map 2026-27.",
+      "url": "https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/About/Board%20of%20Education/Board%20Sub-District%20Wall%20Map%2026-27.pdf"
+    },
+    {
+      "claim": "Public testimony at Board meetings by request form in person or Zoom registration; meetings at Eugene Brucker Education Center, 4100 Normal Street.",
+      "url": "https://www.sandiegounified.org/about/board_of_education/public_testimony_request"
+    },
+    {
+      "claim": "California legislator lookup by address.",
+      "url": "https://findyourrep.legislature.ca.gov/"
+    },
+    {
+      "claim": "OCR complaint must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "State special education complaint must allege a violation not more than one year before it is received.",
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-B/subject-group-ECFR0d0f2bd2c9fb4ce/section-300.153"
+    },
+    {
+      "claim": "CTC: person with firsthand knowledge files a Complaint Affidavit Form signed under penalty of perjury.",
+      "url": "https://www.ctc.ca.gov/licensure-enforcement/reporting-educator-misconduct/public-reporting-complaints/"
+    },
+    {
+      "claim": "San Diego Unified Police: (619) 291-7678.",
+      "url": "https://www.sandiegounified.org/departments/police_services"
+    },
+    {
+      "claim": "San Diego Police non-emergency: 619-531-2000.",
+      "url": "https://www.sandiego.gov/police/contact"
+    },
+    {
+      "claim": "Ed Code 46600(d)(2): district of residence shall approve an intradistrict transfer for a victim of bullying unless the school is at capacity, then a different school; (d)(4)(B) definition requires investigation under 234.1 process, bullying by a pupil of the district, and a written complaint to school, district or police; (b) interdistrict priority; (d)(5)(A) transportation assistance for FRPM-eligible pupils.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=46600"
+    },
+    {
+      "claim": "Ed Code 234.1: districts must adopt a complaint process for bias-based bullying with a timeline and an appeal process.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=234.1"
+    },
+    {
+      "claim": "Interdistrict Attendance Permits: Form 341, email iap@sandi.net, (619) 260-2410; 2027-28 applications processed from March 1, 2027.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=28033829"
+    },
+    {
+      "claim": "School Choice priority window October 5 to November 15, 2026; no transportation for standard Choice.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=28033813"
+    },
+    {
+      "claim": "Late Choice applications receive no priority and are processed in time/date order.",
+      "url": "https://docs.google.com/document/d/1wY61iKJHmHPx6O1HzOrAvLHDwelU9paLPujT7qWA4V0/edit?usp=sharing"
+    },
+    {
+      "claim": "Online Student Bullying Reporting Form: name, phone and email of reporter optional; if the alleged aggressor is the site principal the report goes to the SDUSD Office of Investigations, Compliance & Accountability, not the site administrator.",
+      "url": "https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d"
+    },
+    {
+      "claim": "BP 1312.3: complaints alleging violations of special education law shall be submitted to the California Department of Education under AR 6159.1.",
+      "url": "https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/26-27/BP%201312.3%20Uniform%20Complaint%20Procedures.pdf"
+    },
+    {
+      "claim": "SDUSD Uniform Complaints web page: appeal to CDE within 15 days of receiving the decision.",
+      "url": "https://www.sandiegounified.org/departments/uniform_complaints"
+    },
+    {
+      "claim": "School Police (619) 291-7678, 24 hours a day.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=58751380"
+    },
+    {
+      "claim": "Interdistrict Attendance Permit contact: iap@sandi.net, (619) 260-2410.",
+      "url": "https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&pageId=28033829"
+    },
+    {
+      "claim": "An Area Superintendent is responsible for all schools and issues in their area; locate by high school cluster.",
+      "url": "https://sites.google.com/sandi.net/areasuperintendents/home"
+    },
+    {
+      "claim": "CDC YRBS H23 values for San Diego, U.S., Los Angeles, New York City and San Francisco, 2011-2025, match data/yrbs-h23.json.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "key": "aacps",
+  "state_code": "md",
+  "state_name": "Maryland",
+  "slug": "aacps-anne-arundel-county",
+  "index_label": "AACPS (Anne Arundel County)",
+  "district_name": "Anne Arundel County Public Schools",
+  "alternate_names": [
+    "AACPS",
+    "Anne Arundel County Board of Education"
+  ],
+  "locality": "Annapolis",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in AACPS (Anne Arundel County)",
+  "meta_description": "The AACPS online bullying form, the deadlines the school must meet under Regulation JCCA-RA, and eight steps to escalate if Anne Arundel County Public Schools doesn't act, up to the elected Board of Education and the state.",
+  "og_description": "The AACPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Anne Arundel County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Anne Arundel County Public Schools, Maryland. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The AACPS online bullying form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected Board of Education.",
+  "breadcrumb_name": "AACPS (Anne Arundel County Public Schools)",
+  "crumb": "AACPS",
+  "eyebrow": "Anne Arundel County Public Schools · Maryland",
+  "h1": "How to report bullying in AACPS",
+  "quick": {
+    "heading": "The AACPS bullying form is online",
+    "body": "Anyone can file it, including a student, a parent, a close adult relative, school staff or a bystander. It goes straight to the principal, who has to start investigating within two school days.",
+    "buttons": [
+      {
+        "label": "File the form online",
+        "href": "https://secure.aacps.org/webapps/SEFP/OSOS"
+      },
+      {
+        "label": "En español",
+        "href": "https://secure.aacps.org/webapps/SEFP/es-ES/OSOS"
+      }
+    ],
+    "escalate_label": "Already filed? Escalate",
+    "note": "Paper copies are in every school's main office, counseling office, media center and health room. More on the <a href=\"https://www.aacps.org/page/anti-bullying-reporting\" rel=\"noopener\">AACPS anti-bullying page</a>."
+  },
+  "steps_heading": "The AACPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · school counselor · administrator",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, the school counselor or an administrator and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "File the form",
+      "toc": "File the form",
+      "who": "Online form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://secure.aacps.org/webapps/SEFP/OSOS\" rel=\"noopener\">online Bullying, Harassment, or Intimidation Reporting Form</a>. It is emailed to the principal at your child's school.",
+            "If you prefer, a school staff member can fill in and submit the form for you."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Regulation JCCA-RA",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Investigate",
+                "2 school days after the report (2 business days in summer), \"or as soon as administratively practicable\""
+              ],
+              [
+                "Tell you, the target's parent",
+                "\"As soon as practicable\". State law requires district policies to set notice within 3 business days"
+              ],
+              [
+                "Send a follow-up letter by first-class mail",
+                "No set date"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "AACPS rules set no deadline for finishing the investigation and don't require a written outcome. Ask for both by email, and ask for a Safety Plan."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed the AACPS Bullying, Harassment, or Intimidation Reporting Form about my child, [NAME]. Regulation JCCA-RA requires an investigation within 2 school days of the report. Please confirm by email:\n\n1. The date the investigation began and who is conducting it.\n2. What is in place now to keep [NAME] safe, and whether Student Services will set up a Safety Plan.\n3. The date I can expect to hear the outcome, and the possible consequences, interventions and supports, as the regulation requires.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two school days pass with no reply, or the bullying continues after the school says it's handled."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "AACPS central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Assistant Superintendent for Instruction and School Performance</strong> for your school's cluster and level. <a href=\"https://www.aacps.org/o/aacps/page/superintendents-executive-senior-staff\" rel=\"noopener\">Find the office and phone number</a>.",
+            "<strong>Assistant Superintendent of Student Services</strong>: 410-222-5322. Regulation JCCA-RA names the Division of Student Support Services as its responsible office.",
+            "<strong>Office of School Counseling</strong>: 410-222-5280.",
+            "<strong>A staff member is bullying your child, or it is sex-based harassment.</strong> Investigations and Compliance, which includes the Title IX Coordinator: 410-222-5286.",
+            "General AACPS questions: comments@aacps.org, 410-222-5000."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "File a formal complaint, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "Regulation JCH-RA · Six levels, each with a deadline",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Written complaint to the principal</strong>",
+                "Name the rule broken, e.g. <a href=\"https://aptg.co/tVX5X4\" rel=\"noopener\">Regulation JCCA-RA</a>",
+                "10 school days after the informal decision",
+                "Meeting, then a written report in 10 school days"
+              ],
+              [
+                "<strong>Assistant Superintendent for your school</strong>",
+                "Send through the principal's office",
+                "10 school days",
+                "Written decision in 10 school days"
+              ],
+              [
+                "<strong>Associate Superintendent for School Performance</strong>",
+                "This title is no longer in the staff directory. Ask the Assistant Superintendent's office where to send it; the Chief School Performance Officer is 410-222-5829",
+                "10 school days",
+                "Written decision in 10 school days"
+              ],
+              [
+                "<strong>Superintendent</strong>",
+                "Forwarded with the records",
+                "10 school days",
+                "Written decision in 10 school days"
+              ],
+              [
+                "<strong>County Board of Education</strong>",
+                "Written appeal to the Board office, 410-222-5311. <a href=\"https://5il.co/2kclp\" rel=\"noopener\">Board appeal rules</a>",
+                "30 calendar days",
+                "Aims to issue a written order within 30 days of deciding. Five votes needed to overturn"
+              ],
+              [
+                "<strong>Maryland State Board of Education</strong>",
+                "stateboardappeals.msde@maryland.gov. <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">Filing rules</a>",
+                "30 calendar days",
+                "None set"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No decision in 10 school days? Move to the next level. A complaint that the school broke the law, such as disability, race or sex discrimination, goes straight to the Superintendent: file in writing within 90 calendar days. AACPS must answer in writing within 60."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>Board of Education</strong> has seven adult members, elected in presidential election years and each representing a district, and a student member with a full vote. It sets the bullying policy."
+        },
+        {
+          "ul": [
+            "Board districts match County Council districts. Find yours with the county's <a href=\"https://www.aacounty.org/county-council/council-districts/who-my-councilmember\" rel=\"noopener\">Who is my Councilmember? tool</a>, then call or email that member from the <a href=\"https://www.aacps.org/page/boardmembers\" rel=\"noopener\">Board members page</a>. Board office: 410-222-5311, boardoffice@aacps.org.",
+            "Comment at a Board meeting on policy, not your child's case. <a href=\"https://www.aacps.org/page/public-comment-at-board-meetings\" rel=\"noopener\">Registration</a> opens at 3pm the Friday before a meeting and closes at noon Monday."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://mgaleg.maryland.gov/mgawebsite/Members/District\" rel=\"noopener\">state delegates and senator</a> wrote Maryland's bullying law and oversee the state education department."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability</strong> may be unlawful harassment. File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern\" rel=\"noopener\">state special education complaint</a> with the Maryland State Department of Education within 1 year of the violation. It must issue findings within 60 days.",
+            "<strong>Threats, assault or online harassment.</strong> County Police non-emergency: 410-222-8610. Annapolis Police: 410-268-4141. Electronic harassment of a minor is a crime under Grace's Law. For a peace order against another student, go to Department of Juvenile Services intake within 30 days of the act.",
+            "<strong>Anonymous tip.</strong> Safe Schools Maryland: 1-833-632-7233 or the <a href=\"https://www.p3campus.com/tipform.aspx?ID=5008\" rel=\"noopener\">web form</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · A last resort for most families",
+      "blocks": [
+        {
+          "p": "AACPS says it does not grant out-of-area transfers because of bullying. The route left is a transfer based on a professional recommendation about your child's needs."
+        },
+        {
+          "ul": [
+            "A doctor, psychologist or licensed social worker writes a letter on why your child needs to move, without naming a school. Email it with the <a href=\"https://5il.co/2med6\" rel=\"noopener\">transfer form</a> and a consent form to outofarea@aacps.org.",
+            "The window is March 1 to May 1. After May 1 you need proof of an emergency you couldn't foresee. AACPS decides within 30 days.",
+            "Schools at 90% of capacity are closed to transfers. Your child needs a C average, 94% attendance and no suspensions, and you provide transportation.",
+            "An adjustment transfer is requested by two principals for special circumstances. Ask your principal.",
+            "If denied, appeal by email within 7 days, then to the Board within 30 days."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.aacps.org/page/out-of-area-transfers\" rel=\"noopener\">AACPS transfer page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in AACPS getting better or worse?",
+    "verdict": "Better than in 2013. It has edged up since 2021–22, though the state health department rates the latest change as not significant. About 1 in 6 Anne Arundel high schoolers say they were bullied at school in the past year, slightly more than statewide.",
+    "tiles": [
+      {
+        "label": "Last two years",
+        "value": "↑ to 16.8%",
+        "detail": "of high schoolers say they were bullied at school, up from 14.9% (not a significant change, per the state)"
+      },
+      {
+        "label": "Since 2013",
+        "value": "↓ by about a quarter",
+        "detail": "from 21.9% in 2013"
+      },
+      {
+        "label": "Compared with Maryland",
+        "value": "Slightly higher",
+        "detail": "16.8% in Anne Arundel, 15.9% statewide"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Anne Arundel County and Maryland, 2013 to 2024–25",
+    "chart_source": "Source: Maryland Youth Risk Behavior Survey, Maryland Department of Health.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2021.5,
+        2022.5,
+        2024.5
+      ],
+      "labels": [
+        "2013",
+        "2014",
+        "2016",
+        "2018",
+        "2021–22",
+        "2022–23",
+        "2024–25"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Anne Arundel County fell from 21.9% in 2013 to 14.0% in 2021-22, then rose to 14.9% in 2022-23 and 16.8% in 2024-25. Maryland fell from 19.6% to 13.7%, then rose to 15.9%.",
+      "series": [
+        {
+          "k": "Anne Arundel",
+          "me": 1,
+          "v": [
+            21.9,
+            17.5,
+            19.4,
+            16.5,
+            14.0,
+            14.9,
+            16.8
+          ]
+        },
+        {
+          "k": "Maryland",
+          "v": [
+            19.6,
+            17.7,
+            18.2,
+            16.7,
+            13.7,
+            14.2,
+            15.9
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://aptg.co/SfNgTt\" rel=\"noopener\"><strong>AACPS Policy JCCA</strong></a> and <a href=\"https://aptg.co/tVX5X4\" rel=\"noopener\"><strong>Regulation JCCA-RA</strong></a>: the district's bullying rules and the deadlines in step 3.",
+    "<a href=\"https://aptg.co/jVqTZ-\" rel=\"noopener\"><strong>AACPS Regulation JCH-RA</strong></a>: the student complaint and appeal process in step 5.",
+    "<a href=\"https://aptg.co/fTq3Qp\" rel=\"noopener\"><strong>AACPS Regulation JAB-RA</strong></a>: out-of-area, adjustment and administrative transfers in step 8.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.pdf\" rel=\"noopener\"><strong>Md. Education § 7-424</strong></a> and <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf\" rel=\"noopener\"><strong>§ 7-424.1</strong></a>: define bullying, ban retaliation, and require district policies to notify the target's parent within 3 business days.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf\" rel=\"noopener\"><strong>Md. Education § 4-205(c)</strong></a>: your right to appeal to the county Board and then the State Board, 30 days each.",
+    "<a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf\" rel=\"noopener\"><strong>Grace's Law</strong></a> (Md. Criminal Law § 3-805): electronic harassment of a minor, up to 3 years in prison, a $10,000 fine, or both."
+  ],
+  "faq_heading": "Questions AACPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in AACPS anonymously?",
+      "a": "Use the Safe Schools Maryland tip line, 1-833-632-7233, which is anonymous and covers bullying. Tips are passed to school system officials for follow-up."
+    },
+    {
+      "q": "Can I talk about my child's case at a Board meeting?",
+      "a": "No. The Board doesn't take public comment on student-specific matters or pending appeals. Email or call your Board member directly, or file the appeal in <a href=\"#step-5\">step 5</a>."
+    },
+    {
+      "q": "Does AACPS handle bullying that happens online or off campus?",
+      "a": "Yes, in many cases. Regulation JCCA-RA covers school buses, school-sponsored activities, the way to and from school, electronic messages, and conduct anywhere that substantially disrupts the orderly operation of a school. See <a href=\"#step-7\">step 7</a> for when to involve police."
+    },
+    {
+      "q": "Will the school tell me how the other student was disciplined?",
+      "a": "No. Federal student privacy law keeps the other student's discipline private. The principal must tell you the possible consequences and the supports for your child."
+    }
+  ],
+  "sources": "AACPS <a href=\"https://www.aacps.org/page/anti-bullying-reporting\" rel=\"noopener\">Anti-Bullying Reporting page</a>, the <a href=\"https://secure.aacps.org/webapps/SEFP/OSOS\" rel=\"noopener\">online reporting form</a>, Policy JCCA, Regulations JCCA-RA, JCH-RA and JAB-RA on the <a href=\"https://www.aacps.org/o/aacps-policies/page/j-students\" rel=\"noopener\">Board policy site</a>, the <a href=\"https://5il.co/2kclp\" rel=\"noopener\">Board's appeal rules</a>, the <a href=\"https://www.aacps.org/page/out-of-area-transfers\" rel=\"noopener\">out-of-area transfer page</a> and the <a href=\"https://www.aacps.org/o/aacps/page/superintendents-executive-senior-staff\" rel=\"noopener\">senior staff directory</a>. Maryland State Board of Education <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">appeals page</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Regulation JCH-RA (2014) names a 'Regional Assistant Superintendent' (Level II) and an 'Associate Superintendent for School Performance' (Level III). The current staff directory has 'Assistant Superintendent Instruction & School Performance' by cluster and a 'Chief School Performance Officer', but no Associate Superintendent. The page names the regulation's Level III title and tells the parent to ask where to send it.",
+    "Parent notice: Regulation JCCA-RA (2022) says 'as soon as practicable'; Md. Education 7-424.1 requires the model policy, and so district policies, to give notice within 3 business days. The AACPS regulation has not been updated to say 3 business days. The page shows both.",
+    "Regulation JCCA-RA names the 'Division of Student Support Services'; the staff directory lists an 'Assistant Superintendent of Student Services' (410-222-5322). That these are the same office is inferred; no AACPS page names an escalation contact for bullying. The page states only the directory title and the regulation's wording.",
+    "Whether the Maryland Commission on Civil Rights takes complaints about harassment in public schools was not confirmed (the AACPS non-discrimination page lists MCCR among external agencies, without saying what it handles for students), so it is left off the page."
+  ],
+  "facts": [
+    {
+      "claim": "AACPS Anti-Bullying Reporting page links the Bullying, Harassment or Intimidation Reporting Form (online, at secure.aacps.org/webapps/SEFP/OSOS) and a Spanish version; the form is also available in the main office or school counseling office.",
+      "url": "https://www.aacps.org/page/anti-bullying-reporting"
+    },
+    {
+      "claim": "Students, parents/guardians or close relatives may use the form; when completed it is returned to the administrator of the student's school, who will conduct an investigation.",
+      "url": "https://www.aacps.org/page/anti-bullying-reporting"
+    },
+    {
+      "claim": "When the form is submitted it is sent immediately to the principal; actions include conducting an investigation within two school days of receiving the report, notifying the parent/guardian of the target, completing the Investigative Report form, and referring the target to Student Services for support including a Safety Plan if appropriate; information will not be provided about other children involved.",
+      "url": "https://www.aacps.org/page/anti-bullying-reporting"
+    },
+    {
+      "claim": "Online form landing page: students, parents/guardians, close adult relatives or school staff may report; submitted forms will be emailed to the Principal at the student victim's school.",
+      "url": "https://secure.aacps.org/webapps/SEFP/OSOS"
+    },
+    {
+      "claim": "Spanish version of the online form; landing page lists a student, parent/guardian or caregiver, adult relative, school staff member or bystander ('espectador') as reporters.",
+      "url": "https://secure.aacps.org/webapps/SEFP/es-ES/OSOS"
+    },
+    {
+      "claim": "Regulation JCCA-RA: forms may be obtained in the school's main office, counselor's office, media center and health room, and electronically from the school system's or a school's website.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Regulation JCCA-RA: complaints shall be investigated by the principal or designee within 2 school days, or 2 business days if made outside the regular school year, after receipt of the report or as soon as administratively practicable.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Regulation JCCA-RA: the parent(s)/guardian(s) of the alleged victim shall be notified as soon as practicable; the principal shall inform them of potential consequences and potential interventions and supports; FERPA applies to release of student information including the identity of the student alleged to have committed the behavior.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Regulation JCCA-RA: after an initial inquiry, the principal shall make every reasonable effort to contact parents, and a follow-up letter shall be sent by first-class mail.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Regulation JCCA-RA: complaints alleging bullying by an AACPS employee, volunteer or other third party shall be reported to the Office of Investigations; responsible office is the Division of Student Support Services; regulation last revised 02/28/22.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Policy JCCA (adopted 2009, revised 2019) prohibits bullying, cyberbullying, harassment and intimidation and retaliation.",
+      "url": "https://aptg.co/SfNgTt"
+    },
+    {
+      "claim": "Board policies and regulations for students (JCCA, JCCA-RA, JCH, JCH-RA, JAB, JAB-RA) are listed on the AACPS policy site, section J.",
+      "url": "https://www.aacps.org/o/aacps-policies/page/j-students"
+    },
+    {
+      "claim": "Regulation JCH-RA: informal level then formal Level I written complaint to the principal within 10 school days of the decision, principal meets and renders written report within 10 school days; Level II Regional Assistant Superintendent within 10 school days, decision in 10; Level III Associate Superintendent for School Performance, 10/10; Level IV Superintendent, 10/10; Level V appeal to the Board within 30 calendar days; may proceed if no decision in 10 school days.",
+      "url": "https://aptg.co/jVqTZ-"
+    },
+    {
+      "claim": "Regulation JCH-RA: complaints alleging violation of law proceed immediately to the Superintendent; must be filed in writing within 90 calendar days and resolved within 60 calendar days with written notice; Section 504/ADA complaints are referred to Student Support Services.",
+      "url": "https://aptg.co/jVqTZ-"
+    },
+    {
+      "claim": "Policy JCH: student complaints related to policy, regulation, or law; no reprisals against participants.",
+      "url": "https://aptg.co/1gtGc_"
+    },
+    {
+      "claim": "Board Rules of Procedure for Appeals: appeals under 4-205(c)(3) filed in writing within 30 days of the Superintendent's decision; unless at least five Board members vote to overturn, the Superintendent prevails; Board makes reasonable efforts to issue a written order within 30 days of reaching its decision; Board office 410-222-5311. The rules set no deadline for the Board to reach a decision.",
+      "url": "https://5il.co/2kclp"
+    },
+    {
+      "claim": "State Board appeals must be filed within 30 calendar days of the local board's decision; email stateboardappeals.msde@maryland.gov with subject 'Appeal to the Maryland State Board of Education'.",
+      "url": "https://msde.maryland.gov/about/our-organization/state-board/appeals"
+    },
+    {
+      "claim": "Md. Education 4-205(c)(3): superintendent decisions may be appealed to the county board within 30 days and then to the State Board within 30 days.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf"
+    },
+    {
+      "claim": "Md. Education 7-424.1: model policy must include notice to the alleged victim's parent within 3 business days after the act is reported; each county board must establish a policy based on the model policy; bans retaliation.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf"
+    },
+    {
+      "claim": "Md. Education 7-424: defines bullying, harassment or intimidation; standard victim report form; anonymous two-way electronic tip program, whose recipient must complete a report form and pass the transcript to the school.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.pdf"
+    },
+    {
+      "claim": "Md. Criminal Law 3-805 (Grace's Law): misuse of electronic communication to harass a minor; violation of (b)(1)-(5) is a misdemeanor, up to 3 years or a fine up to $10,000 or both.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/3-805.pdf"
+    },
+    {
+      "claim": "Md. Courts & Judicial Proceedings 3-8A-19.1: a DJS intake officer may file a peace order request against a juvenile respondent if the act occurred within 30 days before the complaint, including harassment and misuse of electronic communication under 3-805.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcj/3-8A-19.1.pdf"
+    },
+    {
+      "claim": "Senior staff directory: Assistant Superintendents for Instruction & School Performance are assigned by cluster and level; Chief School Performance Officer 410-222-5829; Assistant Superintendent of Student Services 410-222-5322; Director of Investigations & Compliance 410-222-5286.",
+      "url": "https://www.aacps.org/o/aacps/page/superintendents-executive-senior-staff"
+    },
+    {
+      "claim": "Office of School Counseling coordinators: 410-222-5280.",
+      "url": "https://www.aacps.org/page/school-counseling"
+    },
+    {
+      "claim": "AACPS general information 410-222-5000; general AACPS questions (policy, student issues): comments@aacps.org.",
+      "url": "https://www.aacps.org/page/contact-us"
+    },
+    {
+      "claim": "Non-discrimination notice: Senior Advisor, EEO/ADA Compliance & Title IX Coordinator, office 410-222-5286 (same number as the Director of Investigations & Compliance in the staff directory).",
+      "url": "https://www.aacps.org/page/non-discrimination-notice"
+    },
+    {
+      "claim": "Board of Education: seven adult members and one student member; adult members elected in presidential election years and represent districts whose boundaries mirror County Council districts; student member has full voting rights; Board office 410-222-5311, boardoffice@aacps.org; member contact information on the board members page.",
+      "url": "https://www.aacps.org/page/board-of-education-overview"
+    },
+    {
+      "claim": "Who is my Board Member? page lists the member for each of Districts 1-7 and the student member.",
+      "url": "https://www.aacps.org/page/who-is-my-board-member"
+    },
+    {
+      "claim": "Board members page lists each adult member's phone, email link and County Council district; current terms end Dec. 4, 2028; student member term ends June 30, 2027; Board office 410-222-5311.",
+      "url": "https://www.aacps.org/page/boardmembers"
+    },
+    {
+      "claim": "Who is my Councilmember? page: look up your district and representative using your address.",
+      "url": "https://www.aacounty.org/county-council/council-districts/who-my-councilmember"
+    },
+    {
+      "claim": "County Council has seven districts; 'Who is my Councilmember?' address lookup tool.",
+      "url": "https://www.aacounty.org/county-council/council-districts"
+    },
+    {
+      "claim": "Public comment: registration link posted at 3 p.m. the Friday before a meeting and closes at noon Monday; 2 minutes per speaker; the Board will not accept testimony on student-specific or personnel matters or pending appeals or litigation.",
+      "url": "https://www.aacps.org/page/public-comment-at-board-meetings"
+    },
+    {
+      "claim": "Maryland General Assembly district/legislator lookup.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "MSDE Family Support and Dispute Resolution Branch implements the IDEA State complaint process.",
+      "url": "https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern"
+    },
+    {
+      "claim": "MSDE State Complaint Resolution Procedures: complaint must allege a violation not more than one year prior; Letter of Findings late if not issued within 60 calendar days.",
+      "url": "https://msde.maryland.gov/media/22827"
+    },
+    {
+      "claim": "Anne Arundel County Police non-emergency line: (410) 222-8610.",
+      "url": "https://www.aacounty.org/police-department/crime-information/online-crime-reporting"
+    },
+    {
+      "claim": "Annapolis Police Department non-emergency: (410) 268-4141; Anne Arundel County Police non-emergency (410) 222-8610.",
+      "url": "https://www.aacounty.org/NoHateHere/reporting-crimes"
+    },
+    {
+      "claim": "AACPS Safety Hotlines page: Safe Schools Maryland Tip Line is anonymous and covers bullying and harassment; 'Report An Anonymous Tip Here' links to p3campus.com/5008.",
+      "url": "https://www.aacps.org/page/safety-hotlines"
+    },
+    {
+      "claim": "Safe Schools Maryland phone: 1-833-MD-B-SAFE (1-833-632-7233).",
+      "url": "https://5il.co/2kcd5"
+    },
+    {
+      "claim": "Safe Schools Maryland anonymous web tip form (ID 5008).",
+      "url": "https://www.p3campus.com/tipform.aspx?ID=5008"
+    },
+    {
+      "claim": "Out-of-area transfers: submit March 1 to May 1; professional recommendation requests go to the Office of Pupil Personnel by email (outofarea@aacps.org) with a consent form; letter must not name a specific school; after May 1 requests need documentation of an emergency or unforeseen event; review takes up to 30 days; C average, 94% attendance and no suspensions required; transportation is the parent's responsibility except daycare hardship; if denied, email appeal within seven days.",
+      "url": "https://www.aacps.org/page/out-of-area-transfers"
+    },
+    {
+      "claim": "Out-of-area transfer application form.",
+      "url": "https://5il.co/2med6"
+    },
+    {
+      "claim": "Out-of-area transfer FAQs 2026.",
+      "url": "https://aptg.co/lHp1XJ"
+    },
+    {
+      "claim": "Regulation JAB-RA: closed schools are at 90% or more of state-rated capacity (80% for Title I); written decision within 30 days; adjustment transfer requested by two principals for special circumstances, approved by the Assistant Superintendent for Student Support Services; appeal to the Superintendent within 7 calendar days, then to the Board within 30 calendar days.",
+      "url": "https://aptg.co/fTq3Qp"
+    },
+    {
+      "claim": "Policy JAB: assignment and transfer of students.",
+      "url": "https://aptg.co/DHGfVp"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2013: 21.9% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2014: 17.5% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2016: 19.4% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2018: 16.5% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2021-22 (column 2021): 14.0% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2022-23 (column 2022): 14.9% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anne Arundel County high school students bullied on school property in the past 12 months, 2024-25 (column 2024): 16.8% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Maryland high school students bullied on school property in the past 12 months: 2013 19.6%, 2014 17.7%, 2016 18.2%, 2018 16.7%, 2021 13.7%, 2022 14.2%, 2024 15.9% (sheet BULLY, Total row).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx"
+    },
+    {
+      "claim": "Cross-check: the 2022-23 Anne Arundel trend workbook shows the same values for 2013-2022 (21.9, 17.5, 19.4, 16.5, 14.0, 14.9).",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2022%20YRBS%20YTS%20Reports/County-Level%20Trend%20Reports/AnneArundel/AnneArundel_InjuryandViolence.xls"
+    },
+    {
+      "claim": "2024-25 YRBS/YTS hub page with jurisdiction-level trend workbooks; older county reports on the archived page https://health.maryland.gov/phpa/ccdpc/Reports/Pages/YRBS-Main-Archived.aspx.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx"
+    },
+    {
+      "claim": "MDH labels the Anne Arundel 2022 to 2024 difference 'No Change' and the 2013-2024 trend 'Decrease'.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Anti-Bullying Reporting page: anyone has the right to complete the form; if you do not wish to complete it, a school staff member can complete and submit it.",
+      "url": "https://www.aacps.org/page/anti-bullying-reporting"
+    },
+    {
+      "claim": "Regulation JCCA-RA section D: prohibited on AACPS property, on a school bus or vehicle, at school-sponsored activities, on the way to or from school, via electronic communication, or in any manner that substantially disrupts the orderly operation of a school regardless of where it occurs.",
+      "url": "https://aptg.co/tVX5X4"
+    },
+    {
+      "claim": "Out-of-area transfer FAQ #22: out-of-area transfers are not granted due to bullying.",
+      "url": "https://aptg.co/lHp1XJ"
+    },
+    {
+      "claim": "Out-of-area transfer page: professional recommendation requests by email to outofarea@aacps.org with a consent form; up to 30 days to review; C average, 94% attendance, no suspensions; if denied, email your appeal within seven days.",
+      "url": "https://www.aacps.org/page/out-of-area-transfers"
+    },
+    {
+      "claim": "Safe Schools Maryland flyer: anonymous; in all cases designated school system officials are notified for follow-up.",
+      "url": "https://5il.co/2kcd5"
+    },
+    {
+      "claim": "MDH workbook significance labels: Anne Arundel 2022-2024 'No Change', 2013-2024 'Decrease'; Maryland 2022-2024 'Increase'.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    }
+  ]
+}

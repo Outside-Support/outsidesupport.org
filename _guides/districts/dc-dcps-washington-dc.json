@@ -1,0 +1,598 @@
+{
+  "key": "dcps-dc",
+  "state_code": "dc",
+  "state_name": "District of Columbia",
+  "slug": "dcps-washington-dc",
+  "index_label": "DCPS (DC Public Schools)",
+  "district_name": "District of Columbia Public Schools",
+  "alternate_names": [
+    "DCPS",
+    "DC Public Schools",
+    "Washington DC Public Schools"
+  ],
+  "locality": "Washington",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in DC Public Schools (DCPS)",
+  "meta_description": "The DCPS bullying report form, the deadlines the school must meet under the DCPS Bullying Prevention Policy and DC law, and eight steps to escalate if DC Public Schools doesn't act, up to the Mayor and the DC Council.",
+  "og_description": "The DCPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Washington, DC parents.",
+  "search_summary": "A sample parent guide to reporting bullying in DC Public Schools (DCPS), Washington, DC. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The DCPS bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the Mayor and the DC Council.",
+  "breadcrumb_name": "DCPS (DC Public Schools)",
+  "crumb": "DCPS",
+  "eyebrow": "DC Public Schools · District of Columbia",
+  "h1": "How to report bullying in DC Public Schools",
+  "quick": {
+    "heading": "Report DCPS bullying to the principal or the central CARE Team",
+    "body": "Anyone can report, and you can stay anonymous. Under DCPS policy the principal must start investigating within 1 day and finish within 30 days. If you disagree with the outcome, DC law gives you 30 days to appeal.",
+    "buttons": [
+      {
+        "label": "Report form (policy PDF, Appendix B)",
+        "href": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+      },
+      {
+        "label": "CARE Team online form",
+        "href": "https://dcps.dc.gov/page/grievance-form"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or email dcps.care@k12.dc.gov or call the CARE Team at (202) 442-5405. Details on the <a href=\"https://dcps.dc.gov/bullying\" rel=\"noopener\">DCPS bullying page</a> and the <a href=\"https://dcps.dc.gov/page/studentparentvisitor-grievance-process\" rel=\"noopener\">DCPS grievance page</a>."
+  },
+  "steps_heading": "The DCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · bullying point of contact",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or your school's <a href=\"https://ohr.dc.gov/page/knowyourpolicy\" rel=\"noopener\">bullying point of contact</a> and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Incident report form → principal, or CARE Team",
+      "blocks": [
+        {
+          "ul": [
+            "Fill in the incident report form in Appendix B of the <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf\" rel=\"noopener\">DCPS Bullying Prevention Policy</a> and give it to the principal or the principal's designee.",
+            "Or file with the central Comprehensive Alternative Resolution and Equity (CARE) Team: <a href=\"https://dcps.dc.gov/page/grievance-form\" rel=\"noopener\">online form</a>, dcps.care@k12.dc.gov or (202) 442-5405. Bias-based bullying must go to CARE.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · DCPS Bullying Prevention Policy",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Take steps to keep your child safe, such as a safe adult, schedule changes or a safety plan",
+                "Before the investigation starts"
+              ],
+              [
+                "Start investigating",
+                "1 day after the report (the DC Office of Human Rights says 2 days)"
+              ],
+              [
+                "Finish investigating and decide whether it was bullying",
+                "30 days after the report"
+              ],
+              [
+                "Tell you about the report",
+                "No deadline. The principal decides whether to tell you before or after the investigation"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "If you file with the CARE Team, it must email you a case number within 1 school day, start investigating within 2 school days, and send a Letter of Resolution within 30 calendar days unless you agree to more time."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under the DCPS Bullying Prevention Policy. Please confirm by email:\n\n1. The date the investigation started and who is conducting it.\n2. What is in place now to keep [NAME] safe, including any safety plan.\n3. The date I will receive the outcome. The policy says the investigation concludes within 30 days of my report.\n\nIf the bullying is based on [RACE / SEX / DISABILITY / OTHER TRAIT], please confirm it has been reported to the CARE Team and send me the case number.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "30 days pass with no outcome, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "CARE Team · Office of Integrity · Ombudsman",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>CARE Team</strong>, if you reported only at school: <a href=\"https://dcps.dc.gov/page/grievance-form\" rel=\"noopener\">online form</a>, dcps.care@k12.dc.gov, (202) 442-5405.",
+            "<strong>Office of Integrity</strong>, when the school or another DCPS office doesn't resolve it or stops responding: <a href=\"https://dcps-oi.i-sight.com/portal\" rel=\"noopener\">online form</a>, dcps.cio@k12.dc.gov, (202) 939-4913. It acknowledges within 48 hours.",
+            "<strong>Office of the Ombudsman for Public Education</strong>, an independent office that mediates bullying and safety conflicts: <a href=\"https://educationombudsman.dc.gov/page/contact-us\" rel=\"noopener\">online form</a>, ombudsman@dc.gov, (202) 741-0886."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a Letter of Resolution you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "DCPS appeal panel · DC Office of Human Rights",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>DCPS appeal</strong>",
+                "In writing, after a CARE Letter of Resolution. Only for new information, a procedural error or a conflict of interest",
+                "30 calendar days",
+                "A panel reports in 20 calendar days; the Chief Integrity Officer decides within 20 more. Final"
+              ],
+              [
+                "<strong>DC Office of Human Rights</strong>, if DCPS didn't investigate properly or retaliated",
+                "Youth Bullying Prevention Act complaint: <a href=\"https://forms.dc.gov/ng/fa/Youth_Bullying_Prevention_Act_Complaint_Questionnaire_English\" rel=\"noopener\">online form</a> or OHR.Intake@dc.gov. Questions: bullyingprevention@dc.gov",
+                "None stated",
+                "None published"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "DC's <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">bullying law</a> gives either side 30 days to appeal and the district 30 days, or 45 with written reasons, to finish a second investigation. If you reported only to the principal, ask in writing who hears your appeal."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Mayor · DC Council · State Board of Education",
+      "blocks": [
+        {
+          "p": "DCPS has no elected school board. By <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-172\" rel=\"noopener\">law</a> the <strong>Mayor</strong> governs the public schools, and the Chancellor serves at the Mayor's pleasure. The <a href=\"https://dme.dc.gov/page/about-dme\" rel=\"noopener\">Deputy Mayor for Education</a> oversees DCPS for the Mayor."
+        },
+        {
+          "ul": [
+            "<strong>Your ward Councilmember and the four at-large members.</strong> The Council's Committee of the Whole holds DCPS's performance oversight hearings. <a href=\"https://planning.dc.gov/whatsmyward\" rel=\"noopener\">Find your ward</a>, then <a href=\"https://dccouncil.gov/councilmembers/\" rel=\"noopener\">your Councilmember</a>.",
+            "<strong>State Board of Education</strong>, nine elected members. It does not run DCPS but appoints the Ombudsman. <a href=\"https://sboe.dc.gov/page/meeting-information\" rel=\"noopener\">Sign up to testify</a> at its monthly public meeting, or email sboe@dc.gov."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, sex, disability or another protected trait.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days, or the <a href=\"https://ohr.dc.gov/service/file-discrimination-complaint\" rel=\"noopener\">DC Office of Human Rights</a> within 1 year using its <a href=\"https://ohr.dc.gov/page/educational-institutions-questionnaire-form\" rel=\"noopener\">education complaint form</a> (OHR.Intake@dc.gov, (202) 727-4559).",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://osse.dc.gov/service/specialized-education-state-complaints\" rel=\"noopener\">special education state complaint</a> with OSSE within 1 year, by email to osse.IDEAstatecomplaints@dc.gov, and send a copy to DCPS. OSSE investigates for up to 60 days.",
+            "<strong>A staff member is involved.</strong> DCPS Labor Management and Employee Relations: dcps.lmer@k12.dc.gov. Abuse of a child: the 24-hour CFSA hotline, (202) 671-7233.",
+            "<strong>Threats or assault.</strong> Call 911."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Student Placement · My School DC",
+      "blocks": [
+        {
+          "p": "These are the DCPS transfer routes."
+        },
+        {
+          "ul": [
+            "<strong>Victim transfer.</strong> A student who is the victim of a criminal offense at school, on school grounds, at a school activity or on the way to or from school can transfer. Ask Student Placement: student.placement@k12.dc.gov, (202) 939-2004.",
+            "<strong>Discretionary transfer.</strong> Send the <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Discretionary%20Out-of-Boundary%20Transfers%20Policy_UpdatedForm2018.pdf\" rel=\"noopener\">request form</a> to Student Placement (the form and the DCPS page give different email addresses, so call (202) 939-2004 to confirm) with a written statement and records from a doctor, psychologist, social worker or counselor. A committee recommends within 15 business days, then the Chancellor decides within 7 business days. DCPS approved none of 9 requests in 2025-26.",
+            "<strong>My School DC.</strong> Call (202) 888-6336 to join waitlists at other DCPS and charter schools. The 2026-27 mid-year window closes March 12, 2027."
+          ]
+        },
+        {
+          "p": "<a href=\"https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers\" rel=\"noopener\">DCPS student placement transfers ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in DC public schools getting better or worse?",
+    "verdict": "About the same as a decade ago, and well below the country. About 1 in 9 DC high schoolers said they were bullied at school in 2025, up a little from 10.5% in 2023 and close to 10.9% in 2013.",
+    "tiles": [
+      {
+        "label": "Since 2013",
+        "value": "About level",
+        "detail": "10.9% in 2013, 11.2% in 2025. The peak was 12.7% in 2019"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↑ from 10.5%",
+        "detail": "to 11.2% in 2025. The 7.3% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally, 16.9% in New York City, 10.1% in Boston"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, DC and four comparisons, 2013 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. The DC survey covers DCPS and public charter high schools. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. DC was 10.9% in 2013, peaked at 12.7% in 2019, dipped to 7.3% in 2021, and was 10.5% in 2023 and 11.2% in 2025. The United States was 19.7% in 2025, New York City 16.9%, Los Angeles 16.0% and Boston 10.1%.",
+      "series": [
+        {
+          "k": "DC",
+          "me": 1,
+          "v": [
+            10.9,
+            12.1,
+            11.5,
+            12.7,
+            7.3,
+            10.5,
+            11.2
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "Boston",
+          "v": [
+            12.8,
+            11.8,
+            10.6,
+            11.2,
+            6.0,
+            9.7,
+            10.1
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf\" rel=\"noopener\"><strong>DCPS Bullying Prevention Policy</strong></a>: the report form and step 3 deadlines.",
+    "<a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf\" rel=\"noopener\"><strong>Response to Grievances Filed by Students and the General Public</strong></a>: the CARE process and step 5 appeal.",
+    "<a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.03\" rel=\"noopener\"><strong>Youth Bullying Prevention Act</strong></a> (D.C. Code § 2-1535.01 and following): requires every DC school to investigate and offer an appeal.",
+    "<a href=\"https://ohr.dc.gov/service/file-discrimination-complaint\" rel=\"noopener\"><strong>DC Human Rights Act</strong></a>: bans discrimination by schools, enforced by the DC Office of Human Rights.",
+    "<a href=\"https://dcps.dc.gov/publication/discretionary-out-boundary-transfers-policy\" rel=\"noopener\"><strong>Chancellor's Directive #103</strong></a>: discretionary transfers, in step 8.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions DCPS parents ask",
+  "faq": [
+    {
+      "q": "My child goes to a DC public charter school. Does this guide apply?",
+      "a": "No. Each charter school has its own bullying policy. Go to the head of school, then the school's board, then the DC Public Charter School Board at complaints@dcpcsb.org or 202-963-0968. The Ombudsman and the DC Office of Human Rights cover charter schools too."
+    },
+    {
+      "q": "Can I report bullying in DCPS anonymously?",
+      "a": "Yes. The policy accepts anonymous reports, but no one can be disciplined on an anonymous report alone. The CARE Team doesn't send an acknowledgment or case number for anonymous reports, so give your name if you want updates."
+    },
+    {
+      "q": "Will DCPS tell me how the other student was disciplined?",
+      "a": "No. The DC Office of Human Rights says each family only gets the part of the outcome that concerns their own child."
+    },
+    {
+      "q": "Does DCPS handle bullying online or on the way to school?",
+      "a": "Yes. The DCPS policy covers school events, public and school transportation and stops, walking to and from school, and anywhere a student has access to DCPS-provided technology. DC law also covers messages aimed at a student that substantially interfere with school."
+    }
+  ],
+  "sources": "DCPS <a href=\"https://dcps.dc.gov/bullying\" rel=\"noopener\">Bullying Prevention page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf\" rel=\"noopener\">Bullying Prevention Policy</a>, <a href=\"https://dcps.dc.gov/page/studentparentvisitor-grievance-process\" rel=\"noopener\">grievance process page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf\" rel=\"noopener\">grievance policy</a>, <a href=\"https://dcps.dc.gov/page/office-integrity\" rel=\"noopener\">Office of Integrity</a> and <a href=\"https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers\" rel=\"noopener\">student placement transfers</a>. DC Office of Human Rights <a href=\"https://ohr.dc.gov/page/youth-bullying-prevention-program\" rel=\"noopener\">Youth Bullying Prevention Program</a>. D.C. Code <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.03\" rel=\"noopener\">§ 2-1535.03</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">§ 2-1535.04</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-172\" rel=\"noopener\">§ 38-172</a> and <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-2651\" rel=\"noopener\">§ 38-2651</a>. <a href=\"https://educationombudsman.dc.gov/page/services-support\" rel=\"noopener\">Ombudsman for Public Education</a>. <a href=\"https://osse.dc.gov/service/dc-youth-risk-behavior-survey-yrbs\" rel=\"noopener\">OSSE DC YRBS</a> and the <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "The DCPS Bullying Prevention Policy (November 2013) is still posted as current and sends formal complaints and appeals to the 5-B DCMR § 2405 grievance procedure. The October 2021 grievance policy says it supersedes earlier DCPS guidance and sets the CARE process and 30-day appeal. The page uses the 2021 appeal for CARE decisions, cites the statute's 30 days, and tells parents who reported only to the principal to ask in writing who hears the appeal.",
+    "The 2021 grievance policy does not say where to send a written appeal; the page says only 'in writing'.",
+    "OHR's FAQ (Nov. 2024) says investigations must start within 2 days; DCPS policy says 1 day. The page shows both.",
+    "OHR's FAQ lists (202) 519-3333 for the bullying program; the program web page lists (202) 727-4559 as the OHR desk phone. The page shows no program phone; it uses (202) 727-4559 only as OHR's main number, which the OHR complaint page confirms.",
+    "No filing deadline or response time for an OHR Youth Bullying Prevention Act complaint is published on OHR pages or the form; the table says so.",
+    "The 2018 discretionary transfer form says to send it to student.placement@dc.gov; the DCPS placement page lists student.placement@k12.dc.gov. The page tells parents to call Student Placement to confirm.",
+    "No DCPS page gives a process timeline for victim transfers; the page states none."
+  ],
+  "facts": [
+    {
+      "claim": "Report emails/phones for CARE: dcps.care@k12.dc.gov, (202) 442-5405; online referral form; CARE receives bullying, discrimination, sexual harassment claims.",
+      "url": "https://dcps.dc.gov/page/studentparentvisitor-grievance-process"
+    },
+    {
+      "claim": "CARE online grievance form is on the DCPS Grievance Form page.",
+      "url": "https://dcps.dc.gov/page/grievance-form"
+    },
+    {
+      "claim": "Bullying reportable in person or in writing, including anonymously; no discipline solely on an anonymous report.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "All reports must be written using the DCPS Bullying Incident Reporting form (Appendix B); report to the principal or principal's designee.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "Before investigating, the principal or designee takes steps to ensure the alleged victim's safety, e.g. a 'safe' staff member, altering the alleged bully's seating or schedule, or a safety plan.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "Principal or designee determines whether parents should be informed prior to or after the investigation.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "Investigation initiated no more than one day after a report is received and concluded no later than 30 days after receipt (English PDF text: 'will conclude no later than 30 days after the receipt of such a report').",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "Spanish version of the policy: investigation concludes no later than 30 days after the report.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/SPANISH%20-%20%20DCPS%20Bullying%20Prevention%20Policy.pdf"
+    },
+    {
+      "claim": "Policy applies on school premises, school-sponsored activities, public and school transportation including stops, walking to and from school, and anywhere with DCPS-provided technology.",
+      "url": "https://dcps.dc.gov/publication/bullying-prevention-policy"
+    },
+    {
+      "claim": "All grievance filings alleging a civil rights allegation must be reported to the CARE Team, directly or by the staff member who received it.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "CARE: acknowledgement by email within one school day with a case identifier, investigator's name and anticipated Letter of Resolution date; no acknowledgement for anonymous grievances.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "CARE: investigator initiates within two school days; LOR no later than 30 calendar days after receipt unless parties agree to an extension.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "Appeal by either party only for new information, procedural violation or conflict of interest affecting the outcome; in writing within 30 calendar days of receipt of the LOR; 3-person Appeal Review Panel issues findings within 20 calendar days; Chief Integrity Officer issues final decision within 20 calendar days.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "LMER investigates complaints involving staff: dcps.lmer@k12.dc.gov.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "OCR complaint within 180 days; OHR complaint within one year (per DCPS grievance policy).",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf"
+    },
+    {
+      "claim": "Office of Integrity: online referral form, dcps.cio@k12.dc.gov, (202) 939-4913; acknowledges within 48 hours; response in 3-5 business days; follows up when another office is non-responsive; accepts anonymous complaints.",
+      "url": "https://dcps.dc.gov/page/office-integrity"
+    },
+    {
+      "claim": "Ombudsman contact: online contact form, (202) 741-0886, ombudsman@dc.gov, Monday-Friday 9am-5pm.",
+      "url": "https://educationombudsman.dc.gov/page/contact-us"
+    },
+    {
+      "claim": "Ombudsman serves DC public and public charter families; issues handled include bullying and safety.",
+      "url": "https://educationombudsman.dc.gov/page/services-support"
+    },
+    {
+      "claim": "Office of Ombudsman for Public Education established within the State Board of Education, appointed by the SBOE; public school includes DCPS and public charter schools.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/38-351"
+    },
+    {
+      "claim": "Know Your Policy portal gives each educational institution's bullying policy and point of contact.",
+      "url": "https://ohr.dc.gov/page/knowyourpolicy"
+    },
+    {
+      "claim": "Every public/charter school must have a bullying point of contact; investigation must be started within 2 days; findings within 30 days; each party receives only the outcome pertinent to their involvement; appeal within 30 days.",
+      "url": "https://ohr.dc.gov/sites/default/files/dc/sites/ohr/Youth%20Bullying%20FAQ_English_11.20.2024.pdf"
+    },
+    {
+      "claim": "YBPA complaint form for inadequate investigations, retaliation, or failure to follow required procedures; online form; OHR bullying program email bullyingprevention@dc.gov and desk phone (202) 727-4559.",
+      "url": "https://ohr.dc.gov/page/youth-bullying-prevention-program"
+    },
+    {
+      "claim": "YBPA complaint can be submitted online, by email to ohr.intake@dc.gov, or by mail/in person; initial reports should go to the entity's point of contact first. Form text is dated 'Updated: October 2025'; states no filing deadline.",
+      "url": "https://ohr.dc.gov/sites/default/files/dc/sites/ohr/documents/YBP%20Complaint%20Form%20%28English%29_Updated%20October%202026.pdf"
+    },
+    {
+      "claim": "Each agency and educational institution must adopt a bullying policy including an anonymous reporting procedure, prompt investigation, and an appeal process; applies to electronic communication directed at a youth that substantially interferes.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.03"
+    },
+    {
+      "claim": "Party may request a secondary investigation by written appeal within 30 days of the conclusion of the investigation; completed within 30 days, extendable up to 15 days if set out in writing.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04"
+    },
+    {
+      "claim": "DCPS is a cabinet-level agency subordinate to the Mayor.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/38-171"
+    },
+    {
+      "claim": "The Mayor shall govern the public schools in DC.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/38-172"
+    },
+    {
+      "claim": "The Chancellor is the chief executive of DCPS and serves at the pleasure of the Mayor.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/38-174"
+    },
+    {
+      "claim": "State Board of Education: 9 elected members, one from each of 8 wards and one at-large.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/38-2651"
+    },
+    {
+      "claim": "Committee of the Whole (Chairman Phil Mendelson) held DCPS performance oversight hearings Feb. 18-19, 2026.",
+      "url": "https://dccouncil.gov/wp-content/uploads/2026/02/2-18-2026-2025-2026-Performance-Oversight-Hearing-Schedule-v1.pdf"
+    },
+    {
+      "claim": "Council has 4 at-large members, 8 ward members and a Chairman.",
+      "url": "https://dccouncil.gov/councilmembers/"
+    },
+    {
+      "claim": "What's My Ward page lists DC's eight wards.",
+      "url": "https://planning.dc.gov/whatsmyward"
+    },
+    {
+      "claim": "DME provides oversight and support for DCPS.",
+      "url": "https://dme.dc.gov/page/about-dme"
+    },
+    {
+      "claim": "SBOE public meetings third Wednesday of each month 5:30 p.m.; register to testify at least 48 hours ahead; written testimony to sboe@dc.gov.",
+      "url": "https://sboe.dc.gov/page/meeting-information"
+    },
+    {
+      "claim": "OCR complaint must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "OHR: complaint within one year; education complaint form; OHR.Intake@DC.Gov.",
+      "url": "https://ohr.dc.gov/service/file-discrimination-complaint"
+    },
+    {
+      "claim": "OHR education institutions online questionnaire form.",
+      "url": "https://ohr.dc.gov/page/educational-institutions-questionnaire-form"
+    },
+    {
+      "claim": "OSSE state complaint office; investigation up to 60 days; email osse.IDEAstatecomplaints@dc.gov.",
+      "url": "https://osse.dc.gov/service/specialized-education-state-complaints"
+    },
+    {
+      "claim": "State complaint form: file by mail or email and send a copy to the LEA/school at the same time.",
+      "url": "https://osse.dc.gov/publication/specialized-education-state-complaints-form"
+    },
+    {
+      "claim": "34 CFR 300.153(c): a state complaint must allege a violation that occurred not more than one year before the complaint is received; OSSE page cites 34 CFR 300.151-300.153 (text read via the eCFR API).",
+      "url": "https://www.ecfr.gov/current/title-34/section-300.153"
+    },
+    {
+      "claim": "CFSA child abuse and neglect hotline (202) 671-7233, 24 hours a day.",
+      "url": "https://cfsa.dc.gov/service/report-child-abuse-and-neglect"
+    },
+    {
+      "claim": "Victim transfer for victims of a criminal offense in school, on school grounds, at a school activity or during safe passage; discretionary transfers; Student Placement student.placement@k12.dc.gov, (202) 939-2004.",
+      "url": "https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers"
+    },
+    {
+      "claim": "Discretionary transfer request with written statement and independent documentation (physicians, psychologists, social workers, counselors); Advisory Committee recommendation within 15 business days of receipt; Chancellor decides within 7 business days; decision final. (Policy pages 3-7 are scanned images, read visually.) Form instructions say to submit to student.placement@dc.gov.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Discretionary%20Out-of-Boundary%20Transfers%20Policy_UpdatedForm2018.pdf"
+    },
+    {
+      "claim": "Discretionary transfer requests/approvals SY25-26: 9/0.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/service_content/attachments/06.22.26_Discretionary%20Transfer%20Data.pdf"
+    },
+    {
+      "claim": "Chancellor's Policy on Discretionary Out-of-Boundary Transfers (Directive #103).",
+      "url": "https://dcps.dc.gov/publication/discretionary-out-boundary-transfers-policy"
+    },
+    {
+      "claim": "My School DC mid-year application only by calling (202) 888-6336, 8am-5pm Mon-Fri; 2026-27 mid-year period runs through March 12, 2027; waitlist offers infrequent after October 7.",
+      "url": "https://www.myschooldc.org/midyear"
+    },
+    {
+      "claim": "DC PCSB complaints: complaints@dcpcsb.org, 202-963-0968; go to the school leader then the school board first; school has 5 days to respond to PCSB notice.",
+      "url": "https://dcpcsb.org/community-complaints/"
+    },
+    {
+      "claim": "DC YRBS conducted across DC public and public charter middle and high schools.",
+      "url": "https://osse.dc.gov/sites/default/files/dc/sites/osse/service_content/attachments/2023%20DC%20Youth%20Risk%20Behavior%20Survey%20Report%20%281%29.pdf"
+    },
+    {
+      "claim": "OSSE DC YRBS page with 2025 data files.",
+      "url": "https://osse.dc.gov/service/dc-youth-risk-behavior-survey-yrbs"
+    },
+    {
+      "claim": "CDC YRBS H23 bullied on school property, DC (DCB): 2013 10.9, 2015 12.1, 2017 11.5, 2019 12.7, 2021 7.3, 2023 10.5, 2025 11.2; US, NYC, LA, Boston values as charted.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "DCPS bullying page links the Bullying Prevention Policy and lists the Safety and Belonging office as contact.",
+      "url": "https://dcps.dc.gov/bullying"
+    },
+    {
+      "claim": "OCR complaint must ordinarily be filed within 180 days of the last act of discrimination (opened in a browser; page refuses scripts).",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "OHR main phone (202) 727-4559; complaint within one year of the occurrence or discovery; education institutions questionnaire; OHR.Intake@dc.gov.",
+      "url": "https://ohr.dc.gov/service/file-discrimination-complaint"
+    },
+    {
+      "claim": "OHR online Youth Bullying Prevention Act Complaint Questionnaire (English) loads on forms.dc.gov (checked in a browser); the complaint form PDF says it may be submitted online.",
+      "url": "https://forms.dc.gov/ng/fa/Youth_Bullying_Prevention_Act_Complaint_Questionnaire_English"
+    },
+    {
+      "claim": "Office of Integrity online portal (Case IQ) loads and is linked from the DCPS Office of Integrity page.",
+      "url": "https://dcps-oi.i-sight.com/portal"
+    },
+    {
+      "claim": "Council: eight ward members and five at-large members including the Chairman.",
+      "url": "https://dccouncil.gov/councilmembers/"
+    },
+    {
+      "claim": "DC law: written appeal within 30 days of the conclusion of the investigation; secondary investigation within 30 days, up to 15 more if set out in writing.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04"
+    }
+  ]
+}

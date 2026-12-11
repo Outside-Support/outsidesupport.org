@@ -1,0 +1,457 @@
+{
+  "key": "bcps-broward",
+  "state_code": "fl",
+  "state_name": "Florida",
+  "slug": "bcps-broward-county",
+  "index_label": "BCPS (Broward County Public Schools)",
+  "district_name": "Broward County Public Schools",
+  "alternate_names": [
+    "BCPS",
+    "Broward Schools",
+    "The School Board of Broward County"
+  ],
+  "locality": "Fort Lauderdale",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Broward County Public Schools (BCPS)",
+  "meta_description": "The BCPS Bullying/Harassment Complaint Form, the deadlines the school must meet under Policy 5900, and eight steps to escalate if Broward County Public Schools doesn't act, up to the elected School Board.",
+  "og_description": "The Broward schools bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Broward County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Broward County Public Schools, Florida. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The BCPS bullying complaint form, the deadlines the school must meet, and eight escalation steps, from the principal to the elected School Board.",
+  "breadcrumb_name": "BCPS (Broward County Public Schools)",
+  "crumb": "BCPS",
+  "eyebrow": "Broward County Public Schools · Florida",
+  "h1": "How to report bullying in Broward County Public Schools",
+  "quick": {
+    "heading": "Report BCPS bullying on the Bullying/Harassment Complaint Form",
+    "body": "Anyone can file it, and you can stay anonymous. The school has to notify you within 24 hours, interview the students within 2 school days, and decide within 15 school days.",
+    "buttons": [
+      {
+        "label": "Complaint form (PDF)",
+        "href": "https://www.browardschools.com/fs/resource-manager/view/853db826-e07a-4ed6-8a15-98cbaeb5860c"
+      },
+      {
+        "label": "Anonymous tip",
+        "href": "https://www.browardschools.com/bcps-departments/safety-security-and-emergency-preparedness/department-of-safety-security/report-a-safety-or-security-tip"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Hand the form to the principal or the school's Investigative Designee. Anonymous or confidential tips: 754-321-3500, 24 hours a day, or SecurityTips@browardschools.com. Details on the <a href=\"https://www.browardschools.com/bcps-departments/school-culture-student-support/new-violence-prevention/anti-bullying\" rel=\"noopener\">BCPS anti-bullying page</a>."
+  },
+  "steps_heading": "The BCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · Investigative Designee",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the school's Investigative Designee (the administrator who handles bullying complaints) and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the complaint form",
+      "toc": "File the complaint form",
+      "who": "Complaint form → principal or Investigative Designee",
+      "blocks": [
+        {
+          "ul": [
+            "Fill in the <a href=\"https://www.browardschools.com/fs/resource-manager/view/853db826-e07a-4ed6-8a15-98cbaeb5860c\" rel=\"noopener\">Bullying/Harassment Complaint Form</a> and give it to the principal, an assistant principal or the Investigative Designee. Paper copies are at every school's front office. To stay anonymous, write \"Anonymous\" in the name box."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · School Board Policy 5900",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Notify you, and mail you the Hope Scholarship Notification Form",
+                "24 hours after the complaint"
+              ],
+              [
+                "Start investigating by interviewing your child and the accused student",
+                "2 school days"
+              ],
+              [
+                "Update you on what it is doing to protect your child",
+                "At least every other school day during the investigation"
+              ],
+              [
+                "Decide whether the bullying happened",
+                "15 school days"
+              ],
+              [
+                "Mail you the written decision and your right to appeal",
+                "15 days after the complaint"
+              ],
+              [
+                "Offer a transfer to another public school with space (Hope Scholarship)",
+                "15 days after the report, or when the investigation ends if sooner"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Your child and the accused student must be interviewed separately, never together. You can ask in writing for your child to be referred to the school's Collaborative Problem-Solving Team for counseling and support."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying complaint (Policy 5900) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I filed a Bullying/Harassment Complaint Form reporting bullying of my child, [NAME], under School Board Policy 5900. Please confirm by email:\n\n1. The name of the Investigative Designee and the date the interviews began. Policy 5900 requires them within 2 school days.\n2. What is in place now to keep [NAME] safe.\n3. The date I will receive the written decision and my appeal rights. Policy 5900 requires a finding within 15 school days and the written notice to be mailed within 15 days of my complaint.\n4. That the Hope Scholarship Notification Form has been sent to me.\n\nSince my complaint: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "15 school days pass with no written decision, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Regional office · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's regional office</strong> supervises principals. North: 754-321-3600. Central: 754-321-3000. South: 754-321-3200. School Transformation Office: 754-321-3800. Or use the <a href=\"https://www.browardschools.com/bcpscaresform\" rel=\"noopener\">BCPS CARES concern form</a>. <a href=\"https://www.browardschools.com/directory/regional-superintendents-and-assistant-superintendent-offices\" rel=\"noopener\">Find your school's office</a>.",
+            "<strong>School Culture and Student Supports</strong>, which runs the anti-bullying program: 754-321-1655.",
+            "<strong>Bullying about race, sex, disability, religion or another protected trait:</strong> Equal Educational Opportunities/ADA Compliance, which is also the Title IX office. 754-321-2150, EEO@browardschools.com.",
+            "<strong>The complaint is about the principal.</strong> Policy 5900 says the principal's supervisor investigates instead. Contact the regional office."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get a written decision you disagree with."
+    },
+    {
+      "title": "Appeal the decision",
+      "toc": "Appeal the decision",
+      "who": "Three district levels",
+      "blocks": [
+        {
+          "p": "Policy 5900 sends bullying appeals through the \"Right to Appeal\" process in the Code of Student Conduct (Policy 5090). Each appeal must be in writing and explain why the decision is wrong."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>1. Principal</strong>",
+                "Written appeal to the principal",
+                "5 school days after the decision",
+                "Meeting within 5 school days, written decision 5 school days later"
+              ],
+              [
+                "<strong>2. Regional Superintendent</strong>",
+                "Written appeal to your regional office, with the school's decision attached",
+                "5 school days after the school's answer",
+                "Meeting within 5 school days, written decision 5 school days later. Missing the meeting ends the appeal"
+              ],
+              [
+                "<strong>3. Superintendent's Office</strong>",
+                "Written appeal with all earlier letters",
+                "5 school days after the regional decision",
+                "Written answer 5 school days after a meeting. This decision is final"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "For disability discrimination, use the Section 504 grievance instead: a Grievance Filing Form to the principal, who must answer within 15 school days. After that you can ask for an impartial hearing through Equal Educational Opportunities (754-321-2150). At charter schools that use the BCPS Code of Student Conduct, the second and final level is the charter's own governing board."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "School Board of Broward County · State legislators",
+      "blocks": [
+        {
+          "p": "The <strong>School Board of Broward County</strong> has nine members, elected in nonpartisan elections for four-year terms: seven from single-member districts and two countywide. The Board adopted Policy 5900."
+        },
+        {
+          "ul": [
+            "Call or email your district member and the two countywide members. Each office's number is on the <a href=\"https://www.browardschools.com/school-board\" rel=\"noopener\">School Board page</a> (754-321-2001 for District 1 through 754-321-2009 for Seat 9). The whole Board: schoolboard@browardschools.com.",
+            "<a href=\"https://browardvotes.gov/sites/default/files/2026-precinct-map-school-board-districts.pdf\" rel=\"noopener\">School Board district map</a> from the Broward Supervisor of Elections.",
+            "<a href=\"https://www.browardschools.com/school-board/school-board-policies/speak-at-a-board-meeting\" rel=\"noopener\">Speak at a Board meeting</a>: call the School Board Office at 754-321-2390. Public speakers must sign up at least 5 days before the meeting."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://www.flsenate.gov/Senators/Find\" rel=\"noopener\">state senator</a> and <a href=\"https://www.flhouse.gov/FindYourRepresentative\" rel=\"noopener\">state representative</a> wrote Florida's bullying law and the Hope Scholarship."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. The Florida Department of Education's <a href=\"https://www.fldoe.org/schools/equal-edual-opportunity/services.stml\" rel=\"noopener\">Office of Equal Educational Opportunity</a> gives advice on discrimination and harassment: 850-245-0511, OEEO@fldoe.org.",
+            "<strong>Your child has an IEP.</strong> BCPS Dispute Resolution and Compliance Services: 754-321-3411. You can also file a <a href=\"https://www.fldoe.org/academics/exceptional-student-edu/dispute-resolution/\" rel=\"noopener\">state complaint</a> with the Florida Department of Education within 1 year of the problem: BEESScomplaints@fldoe.org. The state decides within 60 days.",
+            "<strong>A staff member is involved.</strong> Report educator misconduct to the BCPS Special Investigative Unit: 754-321-0725. Suspected abuse: Florida Abuse Hotline, 1-800-962-2873.",
+            "<strong>Threats or assault.</strong> Call 911. Non-emergency safety concerns: the BCPS 24/7 tipline, 754-321-3500, or the <a href=\"https://getfortifyfl.com/\" rel=\"noopener\">FortifyFL</a> app, which goes to police and the school."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Hope Scholarship",
+      "blocks": [
+        {
+          "p": "Florida's Hope Scholarship lets a student who reports bullying at school move to another public school with space, or apply for a scholarship to a private school."
+        },
+        {
+          "ul": [
+            "Reporting the incident is enough. The district does not have to find that the bullying happened.",
+            "Email the Hope Scholarship Notification Form the school gives you to SchoolChoice@browardschools.com. The Office of School Choice then sends you the BCPS Hope application.",
+            "The new school must have space. BCPS does not provide transportation for Hope transfers.",
+            "For a private school, apply for a Family Empowerment or Florida Tax Credit scholarship through Step Up For Students, and tell the district when you withdraw.",
+            "Only the Superintendent can move the student who bullied your child, and then BCPS provides that student's transportation."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.browardschools.com/bcps-departments/school-choice123/choiceexplore/state-scholarship-options\" rel=\"noopener\">BCPS Hope Scholarship page ↗</a>"
+        }
+      ]
+    }
+  ],
+  "laws": [
+    "<a href=\"https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53\" rel=\"noopener\"><strong>School Board Policy 5900</strong></a>, Anti-Bullying (formerly 5.9): the deadlines in step 3. Also in <a href=\"https://www.browardschools.com/fs/resource-manager/view/33afebe3-fd67-437d-8466-b28ba0ed9239\" rel=\"noopener\">Spanish</a>, <a href=\"https://www.browardschools.com/fs/resource-manager/view/49536fd8-640e-40c2-8769-8ce201783f56\" rel=\"noopener\">Haitian Creole</a> and <a href=\"https://www.browardschools.com/fs/resource-manager/view/3b8a3414-c6c7-417b-9bc2-51173ae5c3ba\" rel=\"noopener\">Portuguese</a>.",
+    "<a href=\"https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe\" rel=\"noopener\"><strong>School Board Policy 5090</strong></a>, Code of Student Conduct: the appeal levels in step 5 and the Section 504 grievance.",
+    "<a href=\"http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=1000-1099/1006/Sections/1006.147.html\" rel=\"noopener\"><strong>Fla. Stat. § 1006.147</strong></a>, the Jeffrey Johnston Stand Up for All Students Act: requires every district policy to allow anonymous reports, notify parents immediately, investigate promptly and report regularly to the victim's parents.",
+    "<a href=\"http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=1000-1099/1002/Sections/1002.40.html\" rel=\"noopener\"><strong>Fla. Stat. § 1002.40</strong></a>, the Hope Scholarship Program: the transfer in step 8.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions Broward parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in Broward schools anonymously?",
+      "a": "Yes. Write \"Anonymous\" on the complaint form, call the 24-hour tipline at 754-321-3500, or use FortifyFL. Florida law does not allow formal discipline based only on an anonymous report."
+    },
+    {
+      "q": "Is there a deadline to report?",
+      "a": "Yes. Policy 5900 says a complaint must be filed within 90 school days of the last incident, or it may be treated as abandoned. Discrimination complaints under Policy 4001.1 can have a different timeline."
+    },
+    {
+      "q": "The school wants my child to sit down with the other student. Is that allowed?",
+      "a": "Only if you agree in writing. Policy 5900 bans mediation between the students unless both sides ask for it in writing. An \"informal resolution\" also needs a written request and ends with no finding of bullying."
+    },
+    {
+      "q": "Does BCPS handle bullying that happens online or off campus?",
+      "a": "Sometimes. Policy 5900 covers district computers and networks, buses, bus stops, and threats made outside school hours to be carried out at school. Off-campus or online bullying is covered when it substantially interferes with your child's schooling or disrupts the school."
+    }
+  ],
+  "sources": "BCPS <a href=\"https://www.browardschools.com/bcps-departments/school-culture-student-support/new-violence-prevention/anti-bullying\" rel=\"noopener\">anti-bullying page</a>, Policies 5900 and 5090, the Bullying/Harassment Complaint Form, <a href=\"https://www.browardschools.com/bcps-departments/safety-security-and-emergency-preparedness/department-of-safety-security/report-a-safety-or-security-tip\" rel=\"noopener\">safety tip page</a>, <a href=\"https://www.browardschools.com/directory/regional-superintendents-and-assistant-superintendent-offices\" rel=\"noopener\">regional offices</a>, <a href=\"https://www.browardschools.com/bcps-departments/human-resources/labor-relations/equal-educational-opportunities/student-harassment\" rel=\"noopener\">Equal Educational Opportunities</a>, <a href=\"https://www.browardschools.com/bcps-departments/exceptional-student-education/dispute-resolution-and-compliance-services\" rel=\"noopener\">ESE Dispute Resolution</a> and <a href=\"https://www.browardschools.com/school-board\" rel=\"noopener\">School Board</a> pages. Broward Supervisor of Elections. Florida Statutes §§ 1006.147 and 1002.40, Florida Constitution Article IX. Florida Department of Education <a href=\"https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/\" rel=\"noopener\">Hope Scholarship</a> and ESE dispute resolution pages. U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "Policy 5090's Right to Appeal section is written around discipline appeals (\"within five school days from the initial disciplinary notification\"). Policy 5900 sends bullying-finding appeals to it, so the page counts the victim's 5 school days from the written bullying decision."
+  ],
+  "facts": [
+    {
+      "claim": "Bullying/Harassment Complaint Form: turn it in to the principal, assistant principal, Investigative Designee or a district department administrator; to report anonymously write 'Anonymous' under complainant name; attach evidence such as texts and photos.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/853db826-e07a-4ed6-8a15-98cbaeb5860c"
+    },
+    {
+      "claim": "Use the Bullying Complaint Report Form and provide it to the principal/Investigative Designee or district department director; School Culture and Student Supports phone 754-321-1655; Policy 5900 in English, Haitian Creole, Portuguese and Spanish.",
+      "url": "https://www.browardschools.com/bcps-departments/school-culture-student-support/new-violence-prevention/anti-bullying"
+    },
+    {
+      "claim": "Parents may complain verbally, in writing, electronically or on the Bullying Complaint Report Form, available on the district website or at each school's front office.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Each principal designates an Investigative Designee, an administrator who with the principal is the only person to receive and investigate bullying complaints.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Complaints must be filed within 90 school/work days after the last alleged act or may be deemed abandoned; protected categories under Policy 4001.1 may have a different timeline. Complaints can be anonymous.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Administrators must notify parents of the alleged victim and accused within 24 hours of complaint receipt and mail the victim's parents the Hope Scholarship Notification Form.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Investigation begins by interviewing the alleged victim and accused within 2 school/work days; interviews are separate; conflict mediation not conducted unless both parties request in writing.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Every reasonable effort to contact the victim's parent must be made at least every other school day during the investigation about actions taken to protect the student.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Finding within 15 school/work days of receipt of the complaint; written notifications of the decision and the right to appeal mailed within 15 days of receipt.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Parents may request referral to the Collaborative Problem-Solving Team at any time.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "If the complaint is about the principal, the supervisor of the accused investigates.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Informal resolution must be requested in writing by both students, makes no finding of bullying, and the formal process begins immediately if it fails.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Scope: district programs, buses, district computers/networks, threats made outside school hours to be carried out at school, bus stops, and off-campus bullying that substantially interferes with the victim's participation or disrupts the school.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Appeals of bullying findings for students follow the Code of Student Conduct 'Right to Appeal' process.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Only the Superintendent/designee may reassign the perpetrator to a different school, with district transportation; Hope Scholarship recipients do not receive district transportation.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Policy 5900 former number 5.9; adopted 7/22/08, amended through 9/13/2022.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Right to Appeal: written request within 5 school days stating what happened, when, who was involved and why; Level 1 principal meets within 5 school days and decides in writing within 5 school days; Level 2 to the Regional Superintendent's Office within 5 school days, meeting within 5 and written decision within 5, missing the meeting abandons the appeal; Level 3 to the Superintendent's Office within 5 school days, written response 5 school days after the meeting, decision final.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Charter schools adopting the SBBC code: Level 2 appeal is to the charter's governing board, whose decision is final.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Discrimination or harassment: Department of Equal Educational Opportunities, 754-321-2150, EEO@browardschools.com.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Section 504 grievance: Grievance Filing Form to the principal, Grievance Resolution Notice within 15 school days, then impartial hearing request to EEO/ADA Compliance (754-321-2150, eeo@browardschools.com).",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Hope Scholarship in the Code: no district substantiation needed to offer transfer; email the Hope Scholarship Notification Form to schoolchoice@browardschools.com; parents must inform the district when withdrawing to a private school. Policy 5090 last amended 6/9/26.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Regional offices: North 754-321-3600, Central 754-321-3000, South 754-321-3200, School Transformation Office 754-321-3800; supervise schools; Submit a School-Related Concern form (bcpscaresform).",
+      "url": "https://www.browardschools.com/directory/regional-superintendents-and-assistant-superintendent-offices"
+    },
+    {
+      "claim": "BCPS CARES concern form for families to share a concern with the regional offices.",
+      "url": "https://www.browardschools.com/bcpscaresform"
+    },
+    {
+      "claim": "District Title IX Coordinator is in Equal Educational Opportunities/ADA Compliance, phone 754-321-2150; Broward District Schools Police/Professional Standards 754-321-0725.",
+      "url": "https://www.browardschools.com/bcps-departments/human-resources/labor-relations/equal-educational-opportunities/student-harassment"
+    },
+    {
+      "claim": "Anonymous or confidential tips: FortifyFL, browardschools.com/SecurityTips, 24/7 tipline 754-321-3500, SecurityTips@browardschools.com.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/932fe842-fd35-46c0-8357-cb62fb03ecf7"
+    },
+    {
+      "claim": "Tip tools: FortifyFL, SaferWatch, SecurityTips@BrowardSchools.com; call 911 in an emergency. The page labels the Security Operations Center 754-321-0911 but its link dials 754-321-3500, so the guide uses the 754-321-3500 tipline.",
+      "url": "https://www.browardschools.com/bcps-departments/safety-security-and-emergency-preparedness/department-of-safety-security/report-a-safety-or-security-tip"
+    },
+    {
+      "claim": "Report educator misconduct to the special investigative unit (BCPS school police) 754-321-0725; child abuse hotline 1-800-962-2873.",
+      "url": "https://www.browardschools.com/bcps-departments/office-of-student-services/student-services-mental-health/mandatory-reporting-of-child-abuse-or-educator-misconduct"
+    },
+    {
+      "claim": "School Board: seven district members and two countywide at-large seats (8 and 9); member phones 754-321-2001 to 754-321-2009; email schoolboard@browardschools.com.",
+      "url": "https://www.browardschools.com/school-board"
+    },
+    {
+      "claim": "School board members are chosen by vote of the electors in a nonpartisan election for staggered four-year terms.",
+      "url": "https://www.flsenate.gov/Laws/Constitution"
+    },
+    {
+      "claim": "Supervisor of Elections lists each School Board member with a 4-year term and the precincts in each school board district.",
+      "url": "https://browardvotes.gov/candidates/elected-officials"
+    },
+    {
+      "claim": "2026 precinct map of school board districts.",
+      "url": "https://browardvotes.gov/sites/default/files/2026-precinct-map-school-board-districts.pdf"
+    },
+    {
+      "claim": "Public speakers call the School Board Office at 754-321-2390 and contact the Superintendent's office at least 5 days before the meeting; 3-minute limit.",
+      "url": "https://www.browardschools.com/school-board/school-board-policies/speak-at-a-board-meeting"
+    },
+    {
+      "claim": "Find your Florida senator.",
+      "url": "https://www.flsenate.gov/Senators/Find"
+    },
+    {
+      "claim": "Find your Florida representative.",
+      "url": "https://www.flhouse.gov/FindYourRepresentative"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "FDOE Office of Equal Educational Opportunity provides consultative services on discrimination or harassment concerns: 850-245-0511, OEEO@fldoe.org.",
+      "url": "https://www.fldoe.org/schools/equal-edual-opportunity/services.stml"
+    },
+    {
+      "claim": "BCPS Dispute Resolution and Compliance Services: 754-321-3411.",
+      "url": "https://www.browardschools.com/bcps-departments/exceptional-student-education/dispute-resolution-and-compliance-services"
+    },
+    {
+      "claim": "FDOE ESE state complaints: violation not more than one year before the complaint; file at BEESScomplaints@fldoe.org; decision within 60 days.",
+      "url": "https://cdn.fldoe.org/core/fileparse.php/7675/urlt/StateCompInfo2021.pdf"
+    },
+    {
+      "claim": "FDOE dispute resolution page with the state complaint form.",
+      "url": "https://www.fldoe.org/academics/exceptional-student-edu/dispute-resolution/"
+    },
+    {
+      "claim": "Hope Scholarship: student who reported an incident including bullying or harassment at school may transfer to another public school with capacity or request a scholarship under ss. 1002.394 and 1002.395; district must notify parent at the end of the investigation or within 15 days of the report, whichever is first; principal sends report copy within 24 hours to the alleged offender's parent and the superintendent.",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.40.html"
+    },
+    {
+      "claim": "BCPS Hope process: email the Hope Scholarship Initial Notification form to SchoolChoice@browardschools.com; the Office of School Choice provides the BCPS Hope Scholarship Application.",
+      "url": "https://www.browardschools.com/bcps-departments/school-choice123/choiceexplore/state-scholarship-options"
+    },
+    {
+      "claim": "For a private school, contact Step Up For Students; no proof of the incident needed.",
+      "url": "https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/"
+    },
+    {
+      "claim": "Florida law: Jeffrey Johnston Stand Up for All Students Act; district policies must allow anonymous reports but no formal discipline based solely on an anonymous report; immediate parent notification; prompt investigation; regular reports to the victim's parents; covers off-campus bullying that substantially interferes with the victim or disrupts school.",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1006/Sections/1006.147.html"
+    },
+    {
+      "claim": "Complaint form gives the BCPS Tipline (754) 321-3500, SecurityTips@browardschools.com and browardschools.com/SecurityTips for non-urgent reports.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/853db826-e07a-4ed6-8a15-98cbaeb5860c"
+    },
+    {
+      "claim": "FortifyFL tips can be anonymous or confidential and immediately reach law enforcement and Broward Schools; Broward Schools 24/7 Tipline 754-321-3500; email tips are confidential.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/932fe842-fd35-46c0-8357-cb62fb03ecf7"
+    },
+    {
+      "claim": "Any member of the school community with credible information may file a report of bullying.",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/4fb697dc-e41d-4fa4-8bd6-1e7129971a53"
+    },
+    {
+      "claim": "Hope Scholarship: report the incident, no proof needed; private school via Family Empowerment or Florida Tax Credit Scholarship through Step Up For Students; parent must notify the district of withdrawal to private school.",
+      "url": "https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/"
+    },
+    {
+      "claim": "Code of Student Conduct Section X covers appeals and grievance procedures for discrimination, bullying and harassment offenses: Level 1 principal, Level 2 Regional Superintendent's Office, Level 3 Superintendent's Office (final).",
+      "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    }
+  ]
+}

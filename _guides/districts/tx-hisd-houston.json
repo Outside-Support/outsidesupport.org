@@ -1,0 +1,639 @@
+{
+  "key": "hisd",
+  "state_code": "tx",
+  "state_name": "Texas",
+  "slug": "hisd-houston",
+  "index_label": "HISD (Houston ISD)",
+  "district_name": "Houston Independent School District",
+  "alternate_names": [
+    "HISD",
+    "Houston ISD"
+  ],
+  "locality": "Houston",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in HISD",
+  "meta_description": "How to report bullying in Houston ISD under Board Policy FFI, the deadlines the school must meet, and eight steps to escalate if HISD doesn't act, up to the state-appointed Board of Managers and the Texas Education Agency.",
+  "og_description": "The HISD bullying report, the deadlines the school must meet, and every step above the principal. Independent guide for Houston ISD parents.",
+  "search_summary": "A sample parent guide to reporting bullying in the Houston Independent School District, Texas. It lists eight escalation steps from the school to the state, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "How to report bullying in Houston ISD, the deadlines the school must meet, and eight escalation steps, from the classroom to the Texas Education Agency.",
+  "breadcrumb_name": "HISD (Houston Independent School District)",
+  "crumb": "HISD",
+  "eyebrow": "Houston Independent School District · Texas",
+  "h1": "How to report bullying in HISD",
+  "quick": {
+    "heading": "In HISD you report bullying to the school, in person or in writing",
+    "body": "You or your child can report to a teacher, counselor or the principal. Board policy says the principal must tell the victim's parent within 24 hours and should finish the investigation within 10 district business days.",
+    "buttons": [
+      {
+        "label": "Student complaint form (PDF)",
+        "href": "https://resources.finalsite.net/images/v1749319403/houstonisdorg/dcvs0ca9iatidsjsccsw/sexualharrasment_datingviolencecomplaintform.pdf"
+      },
+      {
+        "label": "Report anonymously",
+        "href": "https://www.p3campus.com/tipform.aspx?ID=3000&HF=1&Logo=0&X=1&H=0"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "The rules are HISD Board Policy <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FFI\" rel=\"noopener\">FFI(LOCAL)</a>. Anonymous reports also go to the Say Something line, 1-844-5-SAYNOW, and are sent on to the campus."
+  },
+  "steps_heading": "The HISD escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · Campus Behavior Coordinator",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or your school's <a href=\"https://resources.finalsite.net/images/v1749060139/houstonisdorg/izehouc5bf0adyeiaucy/_Campus_Behavior_Coordinators_-_Houston_ISD-_Campus_Behavior_Coordinators___Master.pdf\" rel=\"noopener\">Campus Behavior Coordinator</a> and ask what will change. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "Make the report",
+      "toc": "Make the report",
+      "who": "Student Complaint Form → principal",
+      "blocks": [
+        {
+          "ul": [
+            "Ask the counselor or an administrator for the <a href=\"https://resources.finalsite.net/images/v1749319403/houstonisdorg/dcvs0ca9iatidsjsccsw/sexualharrasment_datingviolencecomplaintform.pdf\" rel=\"noopener\">Student Complaint Form</a> (bullying, sexual harassment, dating violence), or email the principal. An oral report counts; the principal must put it in writing.",
+            "Report each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Board Policy FFI(LOCAL)",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Tell you about the report",
+                "24 hours after it is made, under Policy FFI (the Student Handbook says by the third district business day)"
+              ],
+              [
+                "Take interim steps to stop the bullying",
+                "Promptly, during the investigation"
+              ],
+              [
+                "Finish the investigation and write a final report",
+                "10 district business days, unless there are extenuating circumstances"
+              ],
+              [
+                "Tell you if bullying was confirmed",
+                "24 hours after it is confirmed"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The written report must say whether bullying occurred and whether your child used reasonable self-defense. It goes to the Superintendent's office. The policy does not say you get a copy, so ask for one."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Policy FFI) made [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], to [STAFF MEMBER] [in person / by phone / on the Student Complaint Form]. Under HISD Board Policy FFI(LOCAL), please confirm by email:\n\n1. That my report has been put in writing, and who is investigating.\n2. What interim steps are in place now to keep [NAME] safe.\n3. The date the investigation will be finished. The policy says 10 district business days from my report, which is [DATE].\n4. That I will be told the finding, including whether bullying occurred.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\nI would appreciate a reply by [DATE, 2 SCHOOL DAYS OUT].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "10 district business days pass with no finding, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Division office · Family Connections Center",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Your school's deputy chief.</strong> Each school's division deputy chief is listed in the <a href=\"https://www.houstonisd.org/schools-academics/our-schools\" rel=\"noopener\">HISD school directory</a>.",
+            "<strong>Family Connections Center</strong>, the central office for parent concerns. 713-556-7121 (the Student Handbook lists 713-556-FACE, 3223), ParentAssistance@houstonisd.org, or the <a href=\"https://forms.office.com/Pages/ResponsePage.aspx?id=Zpnr9TaTM0uIlZmCQlsT7fwwoycb_MNIgZiQe9Hg3MVUNjZTM0VKOEM0NEM4M1FMUE01QkpaWjdHTy4u&amp;origin=QRCode\" rel=\"noopener\">online concern form</a>. Monday to Friday, 8am to 4:30pm.",
+            "<strong>HISD Police safety concerns:</strong> pdconcerns@houstonisd.org."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you want a written decision you can appeal."
+    },
+    {
+      "title": "File a grievance, then appeal",
+      "toc": "Grievance and appeals",
+      "who": "Board Policy FNG(LOCAL) · three levels, then the Commissioner",
+      "blocks": [
+        {
+          "p": "Policy FFI lets you appeal a bullying outcome through the student and parent grievance policy, <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FNG\" rel=\"noopener\">FNG(LOCAL)</a>. Use the district's grievance form (FNG exhibit on Policy Online). \"Days\" means district business days unless marked."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Level One</strong>",
+                "Grievance form to the principal",
+                "60 days from when you knew. If you tried to settle it informally, the later of 90 days, or 30 days after HISD told you how to file",
+                "Conference in 10 days, written decision 20 days later"
+              ],
+              [
+                "<strong>Level Two</strong>",
+                "Appeal form to the Superintendent's office",
+                "20 days after the Level One decision",
+                "Written decision 20 days after the conference"
+              ],
+              [
+                "<strong>Level Three</strong>",
+                "Appeal form to the Board of Managers",
+                "20 days after the Level Two decision",
+                "Hearing within 60 days of the Level Two decision, decision 30 days after the hearing"
+              ],
+              [
+                "<strong>Texas Commissioner of Education</strong>",
+                "Petition for review to TEA Hearings and Appeals: <a href=\"https://form.jotform.com/200514538968159\" rel=\"noopener\">online form</a> or HearingsandAppeals@tea.texas.gov",
+                "45 calendar days after the Board's decision",
+                "Decision within 240 calendar days"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Miss a deadline and HISD can dismiss the grievance. You then have 20 days to appeal the dismissal, on timeliness only."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people who run HISD",
+      "toc": "Who is accountable",
+      "who": "Board of Managers · Commissioner · State legislators",
+      "blocks": [
+        {
+          "p": "HISD is under state control. Since June 1, 2023 a nine-member <strong>Board of Managers</strong>, appointed by the Texas Commissioner of Education, has run the district. In June 2025 TEA extended its authority to June 1, 2027. The nine elected trustees still hold office but have no governing power. The Commissioner decides when they return."
+        },
+        {
+          "ul": [
+            "<strong>Board of Managers.</strong> Email BoardServices@HoustonISD.org. To speak at a meeting, <a href=\"https://www.houstonisd.org/board-governance/board-meetings\" rel=\"noopener\">register on eComment</a> by noon the day before. Since October 2025 the Board only hears comments on agenda items.",
+            "<strong>Commissioner of Education</strong>, appointed by the Governor. TEA main line: 512-463-9734.",
+            "<strong>Your state representative and senator</strong> set the takeover law and fund TEA. <a href=\"https://wrm.capitol.texas.gov/\" rel=\"noopener\">Find yours by address</a>.",
+            "<strong>Your elected trustee.</strong> <a href=\"https://www.houstonisd.org/board-governance/trustees\" rel=\"noopener\">Trustee district maps</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability</strong> may be unlawful harassment. File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. Inside HISD, the Title IX office takes sex-based reports: TitleIXComplaints@houstonisd.org, 713-556-7333.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://tea.texas.gov/special-populations-and-support/special-education/dispute-resolution/special-education-complaints-process\" rel=\"noopener\">special education complaint</a> with TEA within one calendar year of the violation: spedcomplaints@tea.texas.gov or the <a href=\"https://form.jotform.com/TXEd/specialedcomplaint?language=en\" rel=\"noopener\">online form</a>. Send a copy to HISD.",
+            "<strong>A staff member is involved.</strong> HISD Ethics Hotline: 1-800-455-9551 or <a href=\"https://houstonisd.ethicspoint.com\" rel=\"noopener\">online</a>. For educator misconduct, use TEA's <a href=\"https://tea.co1.qualtrics.com/jfe/form/SV_cTQhQQ0A0uN3FmS\" rel=\"noopener\">Parent Complaint Navigator</a>; TEA does not take anonymous educator complaints.",
+            "<strong>Threats, assault or online harassment.</strong> Call 911. HISD Police: 713-892-7777 (713-842-3715 from 8am to 4pm), anonymous tip line 713-641-7446. Houston Police non-emergency, inside city limits: 713-884-3131."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Bullying transfer under state law",
+      "blocks": [
+        {
+          "p": "Texas law requires HISD to move a bullied student to another classroom or another HISD campus when the parent asks."
+        },
+        {
+          "ul": [
+            "HISD must first verify that your child was bullied, so ask for the written finding from step 3.",
+            "Put the request in writing to the principal and cite Education Code § 25.0342. Enrollment help: Enroll@houstonisd.org.",
+            "HISD's decision is final and cannot be appealed. HISD does not have to provide a bus.",
+            "Bullying is not one of the hardship reasons on HISD's Specialized Transfer application.",
+            "State law and HISD policy set no deadline for the decision."
+          ]
+        },
+        {
+          "p": "<a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FDB\" rel=\"noopener\">HISD transfer policy FDB ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in HISD getting better or worse?",
+    "verdict": "About the same as 15 years ago, and down from a 2023 high. About 13 in 100 Houston high schoolers say they were bullied at school in the past year, well below the U.S. rate.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↑ to 13.3%",
+        "detail": "of high schoolers say they were bullied at school, up from 12.0%"
+      },
+      {
+        "label": "Since 2023",
+        "value": "↓ to 13.3%",
+        "detail": "down from 15.7% in 2023, the highest year on record"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Below the U.S.",
+        "detail": "19.7% nationally, 16.9% in New York City, 16.0% in Los Angeles"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Houston and four comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. The 2021 survey was given during the pandemic. Texas has no 2015 or 2025 value, so it is not shown.",
+    "chart": {
+      "h": 320,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Houston stayed between 12.0% and 13.4% from 2011 to 2019, dipped to 9.2% in 2021, rose to 15.7% in 2023 and was 13.3% in 2025. The United States was 19.7% in 2025.",
+      "series": [
+        {
+          "k": "Houston",
+          "me": 1,
+          "v": [
+            12.0,
+            13.4,
+            13.1,
+            13.1,
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "San Diego",
+          "v": [
+            15.6,
+            15.4,
+            16.7,
+            16.0,
+            13.6,
+            11.6,
+            17.7,
+            15.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FFI\" rel=\"noopener\"><strong>HISD Policy FFI(LOCAL)</strong></a>: the district's bullying rules and the deadlines in step 3.",
+    "<a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FNG\" rel=\"noopener\"><strong>HISD Policy FNG(LOCAL)</strong></a>: the grievance and appeal levels in step 5.",
+    "<a href=\"https://statutes.capitol.texas.gov/Docs/ED/htm/ED.37.htm#37.0832\" rel=\"noopener\"><strong>Tex. Education Code § 37.0832</strong></a>: defines bullying and cyberbullying, requires anonymous reporting, and bans discipline for reasonable self-defense.",
+    "<a href=\"https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.0342\" rel=\"noopener\"><strong>Tex. Education Code § 25.0342</strong></a>: the bullying transfer in step 8. <a href=\"https://statutes.capitol.texas.gov/Docs/ED/htm/ED.7.htm#7.057\" rel=\"noopener\"><strong>§ 7.057</strong></a> is the appeal to the Commissioner.",
+    "<strong>David's Law</strong>: <a href=\"https://statutes.capitol.texas.gov/Docs/PE/htm/PE.42.htm#42.07\" rel=\"noopener\">Penal Code § 42.07</a> makes repeated harassing electronic messages a crime, and <a href=\"https://statutes.capitol.texas.gov/Docs/CP/htm/CP.129A.htm\" rel=\"noopener\">Civil Practice and Remedies Code ch. 129A</a> lets a parent ask a court to order cyberbullying to stop.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions HISD parents ask",
+  "faq": [
+    {
+      "q": "Can my child report bullying in HISD anonymously?",
+      "a": "Yes. Students can use Sandy Hook Promise's Say Something line, 1-844-5-SAYNOW, or its <a href=\"https://www.p3campus.com/tipform.aspx?ID=3000&amp;HF=1&amp;Logo=0&amp;X=1&amp;H=0\" rel=\"noopener\">web form</a>, choosing their campus. The tip is sent to the campus to investigate. The school can't update an anonymous reporter, so report by name if you want the finding."
+    },
+    {
+      "q": "My child fought back. Can they be punished?",
+      "a": "Not for reasonable self-defense. Texas law and Policy FFI bar discipline of a student found to be a bullying victim for using reasonable self-defense, and the investigation report must say whether your child did."
+    },
+    {
+      "q": "Does HISD handle cyberbullying that happens off campus?",
+      "a": "Yes, if it interferes with your child's education or substantially disrupts a class, school or school activity. Report it the same way, with screenshots. Under David's Law you can also ask a court for an order against the student or their parents."
+    },
+    {
+      "q": "Can I speak to the Board about my child's case?",
+      "a": "Not during open comment. Since October 2025 the Board of Managers only takes comments on agenda items, and speakers are told not to name students other than their own child. A Level Three grievance is how your case goes before the Board."
+    }
+  ],
+  "sources": "HISD <a href=\"https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources\" rel=\"noopener\">Anti-Bullying Resources</a>, <a href=\"https://www.houstonisd.org/contact-hisd\" rel=\"noopener\">Contact HISD</a>, <a href=\"https://www.houstonisd.org/families-students/family-support-services/continuum-of-care/family-connections-center\" rel=\"noopener\">Family Connections Center</a>, <a href=\"https://www.houstonisd.org/board-governance/board-meetings\" rel=\"noopener\">Board Meetings</a> and <a href=\"https://www.houstonisd.org/board-governance/trustees\" rel=\"noopener\">Elected Trustees</a> pages, the <a href=\"https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf\" rel=\"noopener\">2026–27 Student Handbook</a>, and Board Policies FFI, FFH, FNG and FDB on <a href=\"https://pol.tasb.org/PolicyOnline?key=592\" rel=\"noopener\">Policy Online</a>. Texas Education Agency <a href=\"https://tea.texas.gov/about-tea/newsroom/tea-announces-extension-houston-isd-intervention-and-new-appointments-houston-isd-board-managers\" rel=\"noopener\">June 2025 release</a>, <a href=\"https://tea.texas.gov/about-tea/government-relations-and-legal/hearings-and-appeals/texas-education-code-ss-7057-grievance-appeals\" rel=\"noopener\">grievance appeals</a> and <a href=\"https://tea.texas.gov/special-populations-and-support/special-education/dispute-resolution/special-education-complaints-process\" rel=\"noopener\">special education complaints</a> pages. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "Parent-notice deadline: Policy FFI(LOCAL) and the HISD bullying page say 24 hours; the 2026–27 Student Handbook says by the third district business day (the state-law minimum). The page gives 24 hours and notes the handbook figure.",
+    "Family Connections Center phone: the FCC web page and Contact HISD page say 713-556-7121; the 2026–27 Student Handbook says 713-556-FACE (3223). The page shows both.",
+    "No HISD web page with an online version of the FNG grievance form was found, though Education Code ch. 26A requires one; the page points to the FNG exhibit on Policy Online, which still lists old levels (Regional Superintendent, Board of Education).",
+    "When elected trustees regain control is unsettled. TEA's June 2025 release sets June 1, 2027; news reports from fall 2026 say the takeover could end sooner and that trustees would return in phases. No official 2026 TEA statement on the timeline was found."
+  ],
+  "facts": [
+    {
+      "claim": "Anyone can report bullying to a teacher, school counselor, principal or other district employee.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "A report may be oral or written; the principal or designee must put oral reports in writing.",
+      "url": "https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources"
+    },
+    {
+      "claim": "The principal or designee must notify a parent of the alleged victim within 24 hours after the incident is reported (FFI(LOCAL), issued 4/29/2024).",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "The investigation should be completed within 10 district business days of the report, absent extenuating circumstances.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "The principal must promptly take interim action to prevent bullying during the investigation, if appropriate.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "The final written report must state whether bullying occurred and whether the victim used reasonable self-defense; a copy goes to the Superintendent or designee.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "If bullying is confirmed, the principal must notify the parents of the victim and of the student who bullied within 24 hours.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "A student dissatisfied with the outcome may appeal through FNG(LOCAL).",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "Victims who used reasonable self-defense shall not be disciplined.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "Students can report anonymously through Sandy Hook Promise Say Something by campus; submissions go to the campus designee.",
+      "url": "https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources"
+    },
+    {
+      "claim": "Say Something hotline is 1-844-5-SAYNOW.",
+      "url": "https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf"
+    },
+    {
+      "claim": "HISD has campus bullying protocols available to principals and Campus Behavior Coordinators.",
+      "url": "https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources"
+    },
+    {
+      "claim": "Campus Behavior Coordinator list (posted under Public Postings).",
+      "url": "https://www.houstonisd.org/public-postings"
+    },
+    {
+      "claim": "The Bullying/Harassment Reporting Form is listed on HISD's Frequently Requested Forms page and opens the Student Complaint Form (bullying, sexual harassment, dating violence).",
+      "url": "https://www.houstonisd.org/families-students/frequently-requested-forms"
+    },
+    {
+      "claim": "Student Complaint Form: available from any counselor or administrator; the principal or designee handles all complaints.",
+      "url": "https://resources.finalsite.net/images/v1749319403/houstonisdorg/dcvs0ca9iatidsjsccsw/sexualharrasment_datingviolencecomplaintform.pdf"
+    },
+    {
+      "claim": "Family Connections Center: 713-556-7121, ParentAssistance@HoustonISD.org, online form, 4400 West 18th Street, Monday to Friday 8:00 a.m. to 4:30 p.m.",
+      "url": "https://www.houstonisd.org/families-students/family-support-services/continuum-of-care/family-connections-center"
+    },
+    {
+      "claim": "HISD Police: safety concerns pdconcerns@houstonisd.org; business hours 713-842-3715; after hours 713-892-7777; anonymous tip line 713-641-7446.",
+      "url": "https://www.houstonisd.org/contact-hisd"
+    },
+    {
+      "claim": "HISD Ethics Hotline 1-800-455-9551 and online reporting at houstonisd.ethicspoint.com.",
+      "url": "https://www.houstonisd.org/contact-hisd"
+    },
+    {
+      "claim": "School directory lists each principal and the division deputy chief.",
+      "url": "https://www.houstonisd.org/schools-academics/our-schools"
+    },
+    {
+      "claim": "Enrollment and transfer questions: Enroll@houstonisd.org.",
+      "url": "https://www.houstonisd.org/contact-hisd"
+    },
+    {
+      "claim": "FNG(LOCAL): 'days' means district business days; filing is day zero.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG Level One: file within 60 days, or if informal resolution was sought, the later of 90 days or 30 days after the district explained how to file; with the principal in most cases.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG Level One: conference within 10 days of filing; written response within 20 days after the conference.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG Level Two: appeal within 20 days of the Level One response to the Superintendent or designee; written response within 20 days after the Level Two hearing.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG Level Three: appeal to the Board within 20 days of the Level Two response; Board hearing within 60 days of the Level Two decision; notice of decision within 30 days after the hearing.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG: untimely grievances may be dismissed; the dismissal can be appealed in writing within 20 days, limited to timeliness.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "FNG: grievances must be filed on a district form (FNG exhibit).",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "Commissioner appeal: petition for review within 45 calendar days; file online, by email to HearingsandAppeals@tea.texas.gov, by mail or fax; decision no later than 240 calendar days after filing.",
+      "url": "https://tea.texas.gov/about-tea/government-relations-and-legal/hearings-and-appeals/texas-education-code-ss-7057-grievance-appeals"
+    },
+    {
+      "claim": "As of June 1, 2023, TEA suspended the governance responsibilities of HISD's elected trustees.",
+      "url": "https://www.houstonisd.org/board-governance/trustees"
+    },
+    {
+      "claim": "The Board of Managers is the official policy-making body of HISD and has nine members.",
+      "url": "https://www.houstonisd.org/board-governance/our-board"
+    },
+    {
+      "claim": "Commissioner Morath's decision extends the authority of the Board of Managers until June 1, 2027.",
+      "url": "https://tea.texas.gov/about-tea/newsroom/tea-announces-extension-houston-isd-intervention-and-new-appointments-houston-isd-board-managers"
+    },
+    {
+      "claim": "TEA appointed a replacement Board of Managers member in July 2026 (TEA appoints the managers).",
+      "url": "https://tea.texas.gov/about-tea/newsroom/tea-announces-houston-isd-school-board-changes"
+    },
+    {
+      "claim": "Board speakers must register on eComment by noon the day before the meeting; BoardServices@HoustonISD.org.",
+      "url": "https://www.houstonisd.org/board-governance/board-meetings"
+    },
+    {
+      "claim": "Under BED(LOCAL) revised October 9, 2025, the board no longer holds a Hearing of the Community for comment on non-agenda items; speakers should not name students other than their own child.",
+      "url": "https://www.houstonisd.org/board-governance/board-meetings"
+    },
+    {
+      "claim": "TEA main phone (512) 463-9734.",
+      "url": "https://tea.texas.gov/about-tea/contact-us/general-education-complaints/raising-concerns-your-school-local-grievance-process"
+    },
+    {
+      "claim": "Who Represents Me finds Texas legislators by address.",
+      "url": "https://wrm.capitol.texas.gov/"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "HISD Title IX Coordinator: TitleIXComplaints@houstonisd.org, (713) 556-7333.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFH"
+    },
+    {
+      "claim": "TEA special education complaint: violation must be not more than one calendar year before TEA receives the complaint; email spedcomplaints@tea.texas.gov or online form; copy to the district.",
+      "url": "https://tea.texas.gov/special-populations-and-support/special-education/dispute-resolution/special-education-complaints-process"
+    },
+    {
+      "claim": "TEA educator misconduct reports go through the Parent Complaint Navigator.",
+      "url": "https://tea.texas.gov/educators/investigations/educator-misconduct-investigations"
+    },
+    {
+      "claim": "TEA does not accept anonymous complaints for educator investigations.",
+      "url": "https://tea.texas.gov/families-students/resolving-concerns-and-complaints"
+    },
+    {
+      "claim": "Houston Police non-emergency: (713) 884-3131 for locations within city limits.",
+      "url": "https://www.houstontx.gov/police/contact/"
+    },
+    {
+      "claim": "On a parent's request, the board or designee shall transfer a bullying victim to another classroom or another district campus; the district must verify the student was bullied; the decision is final and not appealable; no transportation required.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FDB"
+    },
+    {
+      "claim": "Texas Education Code § 25.0342, transfer of students who are victims of bullying.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.0342"
+    },
+    {
+      "claim": "HISD Student Handbook: the district will honor a transfer request if it has determined the child was a victim of bullying.",
+      "url": "https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf"
+    },
+    {
+      "claim": "HISD Specialized Transfer hardship markers do not include bullying.",
+      "url": "https://schoolchoice.houstonisd.org/resources/additional-enrollment-options"
+    },
+    {
+      "claim": "Education Code § 37.0832 requires notice to the victim's parent by the third business day and anonymous reporting procedures.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.37.htm#37.0832"
+    },
+    {
+      "claim": "Ed. Code § 37.0832(a-1)(3): bullying rules apply to off-campus cyberbullying that interferes with a student's educational opportunities or substantially disrupts a classroom, school or school activity.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.37.htm#37.0832"
+    },
+    {
+      "claim": "Penal Code § 42.07(a)(7)-(8): repeated harassing electronic communications are an offense.",
+      "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.42.htm#42.07"
+    },
+    {
+      "claim": "Civil Practice and Remedies Code § 129A.002: a parent of a cyberbullied minor may seek an injunction against the cyberbully or their parent.",
+      "url": "https://statutes.capitol.texas.gov/Docs/CP/htm/CP.129A.htm"
+    },
+    {
+      "claim": "Houston YRBS H23 (bullied on school property): 2011 12.0, 2013 13.4, 2015 13.1, 2017 13.1, 2019 12.5, 2021 9.2, 2023 15.7, 2025 13.3; US 2025 19.7; Texas missing 2015 and 2025.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "2026–27 Student Handbook: notice to the alleged victim's parent on or before the third district business day after the incident is reported.",
+      "url": "https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf"
+    },
+    {
+      "claim": "2026–27 Student Handbook: Family Connections Center phone 713-556-FACE (3223), Parentassistance@houstonisd.org.",
+      "url": "https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf"
+    },
+    {
+      "claim": "Contact HISD lists Family Connections Center 713-556-7121, ParentAssistance@houstonisd.org, Ethics & Compliance hotline and Enroll@houstonisd.org (enrollment assistance).",
+      "url": "https://www.houstonisd.org/contact-hisd"
+    },
+    {
+      "claim": "The Bullying/Harassment Reporting Form on the Frequently Requested Forms page resolves to the Student Complaint Form PDF; the Anti-Bullying Resources page links the Say Something tip form (p3campus ID=3000).",
+      "url": "https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources"
+    },
+    {
+      "claim": "FFI(LOCAL): the principal or designee refers to FDB for transfer provisions.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "Ed. Code § 25.0342 and FDB(LEGAL)/FDB(LOCAL) set no deadline for deciding a bullying transfer request.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FDB"
+    },
+    {
+      "claim": "The Campus Behavior Coordinators list linked in step 1 is the one currently posted on HISD's Public Postings page.",
+      "url": "https://www.houstonisd.org/public-postings"
+    },
+    {
+      "claim": "The Board of Managers page lists nine members; the Elected Trustees page has nine trustee district maps.",
+      "url": "https://www.houstonisd.org/board-governance/trustees"
+    },
+    {
+      "claim": "Ed. Code § 39A.202: trustees' powers are suspended while a board of managers is appointed; § 39A.208: the commissioner sets when the board of managers' appointment expires, with elected trustees phased back in.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.39A.htm"
+    },
+    {
+      "claim": "Ed. Code § 7.051: the governor, with Senate consent, appoints the commissioner of education.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.7.htm#7.051"
+    },
+    {
+      "claim": "Ed. Code § 7.057(c): in an appeal against a school district the commissioner decides within 240 days.",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.7.htm#7.057"
+    }
+  ]
+}

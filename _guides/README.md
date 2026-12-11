@@ -1,0 +1,115 @@
+# District bullying guides
+
+One page per school district at `/report-bullying/<state>/<slug>/`, built from a data file.
+
+```
+_guides/districts/<state>-<slug>.json   one file per district (the only thing you write)
+_guides/guide.css, guide.js             shared styling and chart code
+_guides/build.py                        builds every page, the index and the sitemap entries
+```
+
+Build: `python3 _guides/build.py`. Never edit files under `report-bullying/` by hand; they are overwritten.
+
+## Adding a district
+
+1. Copy `districts/ny-nyc-doe-new-york-city.json` (no internal appeal, mayor-run) or
+   `districts/md-mcps-montgomery-county.json` (elected board, four appeal levels) and rename it.
+2. Research the district and replace every value. Rules below.
+3. Run the build and open the page.
+4. Second pass by someone else: open every URL in `facts` and confirm the claim is on that page.
+
+`slug` is `<abbreviation parents search for>-<place>`, lower case, e.g. `lausd-los-angeles`.
+`key` is the short analytics label, e.g. `lausd`.
+
+## Research rules
+
+- Every phone number, email, form name, deadline and URL must come from an official page opened during
+  the research. Nothing from memory. If it cannot be confirmed, leave it out.
+- Record each one in `facts` as `{"claim": "...", "url": "..."}`. A page with no `facts` is not ready.
+- Anything used but not confirmed on an official page goes in `unverified`, in plain words. The build
+  prints a note for each file that has any. Clear the list before publishing.
+- Prefer the district's current regulation or policy over its summary web pages when they disagree, and
+  note the conflict in `unverified`.
+- Show phone numbers and email addresses as text. Link forms, lookups and regulations.
+
+## Writing rules
+
+- Only district-specific facts and actions. No advice that would be true in any district, no sentences
+  that explain why a step matters, no reassurance.
+- Steps 1 and 2 stay as short as they are in the two examples.
+- Plain words, short sentences, sentence-case headings. No em dashes used as asides.
+- Never name staff other than elected officials whose office is the contact, and prefer the office.
+- Do not mention Outside Support's researchers or university partners.
+
+## The eight steps
+
+The frame is fixed; the content is whatever is true for the district.
+
+| # | Step | Must contain |
+|---|------|--------------|
+| 1 | Collect evidence and talk to the school | One paragraph. Name the district's own role if it has one (e.g. a bullying liaison). |
+| 2 | File the form or report | The official form or portal, who receives it, phone alternative if any. |
+| 3 | Hold the school to its deadlines | A table of what the school must do and by when, from the regulation. The copyable email. |
+| 4 | Go above the school | The offices above the principal, with contacts and any escalation form. |
+| 5 | Formal complaint and appeals | Every level, with the parent's deadline and the agency's deadline. Say so if none exists. |
+| 6 | Go to the people you elect | Who is actually accountable: elected board, mayor, council, state legislators. Lookup links. |
+| 7 | Use agencies outside the district | Civil rights, special education, police, staff-misconduct bodies, with deadlines. |
+| 8 | Change schools | The transfer route a bullied student can use, what it needs, how long it takes. |
+
+Block types inside a step: `{"p": html}`, `{"ul": [html, ...]}`, `{"table": {"head": [...], "rows": [[...]]}}`,
+`{"email": {"summary": text, "text": text}}`, `{"note": html}`. `move_on` is optional.
+
+## The data section
+
+One measure only: the share of students who say they were bullied at school, from a student survey.
+
+- First choice is the CDC Youth Risk Behavior Survey, question H23, which covers about 45 large districts.
+  `https://yrbs-explorer.services.cdc.gov/api/locations` lists them, and
+  `.../api/ChartData?QuestionId=H23&LocationId=<code>&Yr=<year>` returns each year (use the `Total` row).
+- Otherwise use a state survey that publishes the same question for the district or county.
+- Compare with the state, the U.S. and a few other large districts that have every year in the range.
+- The verdict answers "better or worse?" in one sentence from the numbers. Three tiles: long-run change,
+  recent change, comparison.
+- If there is no student survey for the district, delete the `data` key and the section is left out.
+  Do not substitute counts of reports filed.
+
+## Before publishing a batch
+
+- `unverified` is empty in every file and a second pass has checked `facts`.
+- Link check every outbound URL (some state sites block scripts; open those in a browser).
+- The homepage or site footer links to `/report-bullying/`.
+- Re-verify each page at least twice a year and update `updated`; that date is shown on the page.
+
+## Launch shortlist (23 districts, plus the two built)
+
+Chosen by size and by whether a student survey trend exists. Search volume was not measured; reorder with keyword data.
+Survey values for the CDC group are already in `data/yrbs-h23.json`.
+
+| # | District | State | Trend data |
+|---|----------|-------|------------|
+| 1 | LAUSD (Los Angeles) | CA | CDC, 2011–2025 |
+| 2 | CPS (Chicago) | IL | CDC, 2011–2025 (no 2015) |
+| 3 | HISD (Houston) | TX | CDC, 2011–2025 |
+| 4 | School District of Philadelphia | PA | CDC, 2011–2025 (no 2021) |
+| 5 | SDUSD (San Diego) | CA | CDC, 2011–2025 |
+| 6 | SFUSD (San Francisco) | CA | CDC, 2011–2025 |
+| 7 | BPS (Boston) | MA | CDC, 2011–2025 |
+| 8 | DCPS (District of Columbia) | DC | CDC, 2013–2025 |
+| 9 | SPS (Seattle) | WA | CDC, 2011–2025 (no 2015, 2017) |
+| 10 | HIDOE (Hawaii, one statewide district) | HI | CDC state series, 2011–2025 |
+| 11 | MNPS (Nashville) | TN | CDC, 2019–2025 |
+| 12 | PPS (Portland) | OR | CDC, 2019–2025 |
+| 13 | APS (Albuquerque) | NM | CDC, 2019–2025 |
+| 14 | NPS (Newark) | NJ | CDC, 2019–2025 |
+| 15 | CMSD (Cleveland) | OH | CDC, 2015–2023 |
+| 16 | PGCPS (Prince George's County) | MD | Maryland survey by county, as used for MCPS (to pull) |
+| 17 | BCPS (Baltimore County) | MD | Maryland survey by county (to pull) |
+| 18 | AACPS (Anne Arundel County) | MD | Maryland survey by county (to pull) |
+| 19 | FCPS (Fairfax County) | VA | Fairfax County Youth Survey (to confirm) |
+| 20 | CCSD (Clark County / Las Vegas) | NV | Nevada survey by county (to confirm) |
+| 21 | GCPS (Gwinnett County) | GA | Georgia Student Health Survey (to confirm) |
+| 22 | M-DCPS (Miami-Dade) | FL | CDC ends 2017; likely no chart |
+| 23 | BCPS (Broward County) | FL | CDC ends 2021; likely no chart |
+
+Large districts left out because no survey trend was found: Dallas ISD, Wake County, Charlotte-Mecklenburg,
+Hillsborough, Orange and Palm Beach counties (FL, CDC ends 2021), Cypress-Fairbanks.

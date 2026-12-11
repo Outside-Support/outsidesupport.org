@@ -1,0 +1,604 @@
+{
+  "key": "bps-boston",
+  "state_code": "ma",
+  "state_name": "Massachusetts",
+  "slug": "bps-boston",
+  "index_label": "BPS (Boston Public Schools)",
+  "district_name": "Boston Public Schools",
+  "alternate_names": [
+    "BPS",
+    "Boston School Committee"
+  ],
+  "locality": "Boston",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Boston Public Schools (BPS)",
+  "meta_description": "The BPS bullying report form and hotline, the deadlines the school must meet under Superintendent's Circular SSS-18, and eight steps to escalate if Boston Public Schools doesn't act, up to the Mayor and the state.",
+  "og_description": "The BPS bullying form, the deadlines the school must meet, and every step above the principal. Independent guide for Boston parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Boston Public Schools, Massachusetts. It lists eight escalation steps from the school to elected officials, with forms, deadlines and contacts, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "The BPS bullying report form, the deadlines the school must meet, and eight escalation steps, from the principal to the Mayor and the state.",
+  "breadcrumb_name": "BPS (Boston Public Schools)",
+  "crumb": "BPS",
+  "eyebrow": "Boston Public Schools · Massachusetts",
+  "h1": "How to report bullying in Boston Public Schools",
+  "quick": {
+    "heading": "BPS takes bullying reports online or through its 24/7 hotline",
+    "body": "Anyone can report, and you can stay anonymous. The school has to confirm your report within 24 hours, then finish investigating and tell you the findings within 5 school days.",
+    "buttons": [
+      {
+        "label": "Report online",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLScc20qbOhar8dIsRsc1UEx_M-Ho6cEVrCDItrkziZZpwnqQTw/viewform"
+      },
+      {
+        "label": "Bullying plan SSS-18 (PDF)",
+        "href": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Or call or text the Safe Space and Bullying Prevention Hotline, 617-592-2378, staffed 24/7, or email saws@bostonpublicschools.org. To report in another language, call the hotline and ask for translation. Details on the <a href=\"https://www.bostonpublicschools.org/students-families/bullying-prevention-resources/about\" rel=\"noopener\">BPS bullying page</a>."
+  },
+  "steps_heading": "The BPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, save screenshots and photos, then tell a teacher, counselor or the principal and ask what will change. Every BPS school must have at least two staff trained as Bullying Intervention Specialists; ask who they are. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or one school day passes with no reply."
+    },
+    {
+      "title": "File the report",
+      "toc": "File the report",
+      "who": "Online form or hotline → principal and Succeed Boston",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScc20qbOhar8dIsRsc1UEx_M-Ho6cEVrCDItrkziZZpwnqQTw/viewform\" rel=\"noopener\">Safe Space and Bullying Prevention Reporting Form</a>, or call or text the hotline at 617-592-2378. Reports go to the principal and to Succeed Boston, the district office that runs the bullying plan.",
+            "If the bullying targets a protected trait such as race, disability or gender identity, or involves sexual misconduct, say so on the form. Those reports go to the BPS Office of Civil Rights: 617-635-9650, ocr@bostonpublicschools.org.",
+            "File a new report for each new incident."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its deadlines",
+      "toc": "Hold the school to its deadlines",
+      "who": "Principal · Superintendent's Circular SSS-18",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Put a safety or support plan in place if your child is at risk",
+                "Immediately, before the investigation"
+              ],
+              [
+                "Confirm it received your report",
+                "24 hours"
+              ],
+              [
+                "Tell both families about the allegation and that it will interview the students",
+                "24 hours, before any interviews"
+              ],
+              [
+                "Finish investigating and tell you the findings and what is being done",
+                "5 school days"
+              ],
+              [
+                "Tell you how to complain to the state (DESE Problem Resolution System)",
+                "Whatever the outcome"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "You can be present when the school interviews your child. If your child has an IEP, the principal must review it and, where appropriate, call a Team meeting. SSS-18 sends repeated reports, or no response from the principal, to the school's Operational Leader and School Superintendent."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report (Circular SSS-18) filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported bullying of my child, [NAME], under Superintendent's Circular SSS-18. Please confirm by email:\n\n1. That the report was received and who is investigating.\n2. The safety or support plan in place now for [NAME], including the trusted adult.\n3. The date I will receive the written findings, which are due within 5 school days of my report.\n\nI would like to be present if [NAME] is interviewed.\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "5 school days pass with no findings, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Succeed Boston · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Succeed Boston</strong>, which runs the bullying plan: hotline 617-592-2378, office 617-635-8123, saws@bostonpublicschools.org, 515 Hyde Park Ave., Roslindale. Ask that your case be sent to the school's Operational Leader and School Superintendent, as SSS-18 requires when a principal doesn't respond.",
+            "<strong>BPS Helpline</strong> for concerns and complaints: 617-635-8873, helpline@bostonpublicschools.org, Monday to Friday, 8:30am to 5pm.",
+            "<strong>Office of Civil Rights</strong> for bias, discrimination or sexual misconduct: 617-635-9650, ocr@bostonpublicschools.org, 2300 Washington St., 5th floor, Roxbury."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week, or you get findings you disagree with."
+    },
+    {
+      "title": "Appeal the findings",
+      "toc": "Appeal the findings",
+      "who": "One district level · Then the state",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Succeed Boston appeal</strong>",
+                "<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc5fg9FylafDH8ianDQY8kQEZ3KTUvz9F9QdAS65YwBqOJGXQ/viewform\" rel=\"noopener\">Appeal form</a>. Either family can appeal. Succeed Boston staff contact you and review the investigation",
+                "10 school days after you receive the written findings",
+                "None published"
+              ],
+              [
+                "<strong>Massachusetts DESE Problem Resolution System</strong>",
+                "<a href=\"https://www.doe.mass.edu/prs/intake-general/default.html\" rel=\"noopener\">General education complaint</a>, emailed to DESECompliance@mass.gov. Send a copy to BPS. Questions: 781-338-3700",
+                "None published for bullying. Special education complaints: within 1 year",
+                "None published"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "SSS-18 sets no appeal to the School Committee."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Mayor · City Council · State legislators",
+      "blocks": [
+        {
+          "p": "Boston has no elected school board. The <strong>Mayor</strong> appoints the seven members of the <strong>Boston School Committee</strong> from a nominating panel's list. The Committee hires the Superintendent and sets district policy. Mayor's office: 617-635-4500."
+        },
+        {
+          "ul": [
+            "<strong>School Committee.</strong> Email members or the Executive Secretary (lparvex@bostonpublicschools.org) from the <a href=\"https://www.bostonpublicschools.org/school-committee/frequently-asked-questions\" rel=\"noopener\">member list</a>. To speak at a meeting, call 617-635-9014 or use the sign-up form posted on the <a href=\"https://www.bostonpublicschools.org/school-committee/about\" rel=\"noopener\">School Committee page</a> two days before. Written testimony goes to the same email.",
+            "<strong>Your City Councilor.</strong> <a href=\"https://www.boston.gov/departments/city-council/who-my-boston-city-councilor\" rel=\"noopener\">Find yours</a>. The Council's <a href=\"https://www.boston.gov/departments/city-council/education\" rel=\"noopener\">Education Committee</a>: ccc.education@boston.gov. In 2026 councilors filed an order for a hearing on how BPS prevents and responds to bullying and sexual misconduct."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://malegislature.gov/Search/FindMyLegislator\" rel=\"noopener\">state representative and senator</a> wrote the Massachusetts bullying law and oversee the state education department."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days. Threats or intimidation based on a protected trait, or interference with the right to an education: <a href=\"https://www.mass.gov/how-to/file-a-civil-rights-complaint\" rel=\"noopener\">Attorney General's Civil Rights Division</a>, 617-963-2917.",
+            "<strong>Your child has an IEP.</strong> File a <a href=\"https://www.doe.mass.edu/prs/intake/default.html\" rel=\"noopener\">special education complaint</a> with DESE within 1 year of the violation. DESECompliance@mass.gov, 781-338-3000.",
+            "<strong>A staff member is involved.</strong> Sexual misconduct by staff: BPS Office of Civil Rights, 617-635-9650. Concerns about an educator's license: the DESE general education complaint (step 5).",
+            "<strong>Threats or assault.</strong> Call 911. Boston Police headquarters: 617-343-4500. The principal must notify police when criminal charges may be pursued."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Any time · Safety transfer",
+      "blocks": [
+        {
+          "p": "Ask the principal for a safety transfer under Circular AMT-07."
+        },
+        {
+          "ul": [
+            "Targets of a serious physical, emotional or electronic assault are eligible. Meet the principal, sign the request form in the circular, and attach the BPS incident report or a Boston Police report.",
+            "The principal should process it within 10 school days. The Operational Leader approves it, and Welcome Services picks the new school. You can't pick the school.",
+            "If refused, appeal in writing within 10 days to the District Safety Transfer Appeal Committee: Superintendent's Office, Attn: Ombudsperson, 2300 Washington St., Roxbury, MA 02119.",
+            "No safety transfers in summer. Then, or otherwise, ask for a regular transfer in person at a <a href=\"https://www.bostonpublicschools.org/enrollment/welcome-services/welcome-centers-locations\" rel=\"noopener\">Welcome Center</a>. Requests for grades 1 to 12 close November 30. Elementary students get one regular transfer per school year, middle and high schoolers one per school level, and seats are not guaranteed."
+          ]
+        },
+        {
+          "p": "<a href=\"https://drive.google.com/file/d/158Utqa8XW8gth30_BexWoRielUKJuke9/view\" rel=\"noopener\">BPS safety transfer circular AMT-07 ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in BPS getting better or worse?",
+    "verdict": "Better over the long run, and the lowest of the places compared here. About 1 in 10 Boston high schoolers said they were bullied at school in 2025, down from 13.9% in 2011.",
+    "tiles": [
+      {
+        "label": "Since 2011",
+        "value": "↓ to 10.1%",
+        "detail": "of high schoolers say they were bullied at school, down from 13.9%"
+      },
+      {
+        "label": "Since 2019",
+        "value": "↓ from 11.2%",
+        "detail": "to 9.7% in 2023 and 10.1% in 2025. The 6.0% in 2021 was a pandemic-year dip"
+      },
+      {
+        "label": "Compared with others",
+        "value": "Lowest shown",
+        "detail": "12.5% in Massachusetts, 19.7% nationally, 16.9% in New York City"
+      }
+    ],
+    "chart_title": "Students who say they were bullied at school in the past year",
+    "chart_subtitle": "High school students, Boston and five comparisons, 2011 to 2025",
+    "chart_source": "Source: CDC Youth Risk Behavior Survey. The 2021 survey was given during the pandemic.",
+    "chart": {
+      "h": 340,
+      "xs": [
+        2011,
+        2013,
+        2015,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "labels": [
+        "2011",
+        "2013",
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of high school students who say they were bullied at school in the past year. Boston fell from 13.9% in 2011 to 11.2% in 2019, dipped to 6.0% in 2021, and was 9.7% in 2023 and 10.1% in 2025. Massachusetts fell from 18.1% to 12.5% and the United States was 19.7% in 2025.",
+      "series": [
+        {
+          "k": "Boston",
+          "me": 1,
+          "v": [
+            13.9,
+            12.8,
+            11.8,
+            10.6,
+            11.2,
+            6.0,
+            9.7,
+            10.1
+          ]
+        },
+        {
+          "k": "Massachusetts",
+          "v": [
+            18.1,
+            16.6,
+            15.6,
+            14.6,
+            16.3,
+            11.2,
+            15.9,
+            12.5
+          ]
+        },
+        {
+          "k": "United States",
+          "v": [
+            20.1,
+            19.6,
+            20.2,
+            19.0,
+            19.5,
+            15.0,
+            19.2,
+            19.7
+          ]
+        },
+        {
+          "k": "New York City",
+          "v": [
+            11.7,
+            13.9,
+            14.8,
+            15.5,
+            17.1,
+            10.7,
+            18.9,
+            16.9
+          ]
+        },
+        {
+          "k": "Los Angeles",
+          "v": [
+            15.3,
+            14.2,
+            14.6,
+            13.2,
+            12.8,
+            10.1,
+            15.3,
+            16.0
+          ]
+        },
+        {
+          "k": "Houston",
+          "v": [
+            12.0,
+            13.4,
+            13.1,
+            13.1,
+            12.5,
+            9.2,
+            15.7,
+            13.3
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view\" rel=\"noopener\"><strong>Superintendent's Circular SSS-18</strong></a>, Bullying Prevention and Intervention Plan: the deadlines in step 3 and the appeal in step 5.",
+    "<a href=\"https://drive.google.com/file/d/158Utqa8XW8gth30_BexWoRielUKJuke9/view\" rel=\"noopener\"><strong>Superintendent's Circular AMT-07</strong></a>: safety transfers, in step 8.",
+    "<a href=\"https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section37O\" rel=\"noopener\"><strong>M.G.L. c. 71, § 37O</strong></a>: the Massachusetts bullying law. It covers cyberbullying and some off-campus bullying, and requires schools to tell the target's family about the state complaint system.",
+    "<a href=\"https://www.doe.mass.edu/lawsregs/603cmr49.html\" rel=\"noopener\"><strong>603 CMR 49.00</strong></a>: state rules on notifying parents and police about bullying.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions BPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in BPS anonymously?",
+      "a": "Yes. Call or text the hotline, or write \"NA\" for your name on the online form. No student can be disciplined on an anonymous report alone."
+    },
+    {
+      "q": "Does BPS handle bullying that happens online or off campus?",
+      "a": "Yes. SSS-18 counts social media bullying outside school that disrupts the school day, and the BPS family handbook says schools investigate incidents after school, on weekends and over breaks."
+    },
+    {
+      "q": "Can a teacher or other staff member be reported for bullying?",
+      "a": "Yes. BPS defines bullying to include staff, from teachers to bus drivers. Report it the same way. The investigator must be an administrator who is not in the same union as the staff member."
+    },
+    {
+      "q": "Will the school tell me how the other student was disciplined?",
+      "a": "Usually not. SSS-18 says student privacy rules stop the principal from sharing the discipline, except a stay-away order or another directive your child needs to know about to report a violation."
+    }
+  ],
+  "sources": "BPS <a href=\"https://www.bostonpublicschools.org/students-families/bullying-prevention-resources/about\" rel=\"noopener\">Bullying Prevention Resources</a>, <a href=\"https://www.bostonpublicschools.org/about-bps/policies-and-procedures-superintendents-circulars\" rel=\"noopener\">Superintendent's Circulars</a> SSS-18, AMT-06 and AMT-07, the <a href=\"https://resources.finalsite.net/images/v1745611089/bostonpublicschoolsorg/lowlfxzqx4mgqdgyileq/BPSDistrictHandbook-Final.pdf\" rel=\"noopener\">district handbook</a>, <a href=\"https://www.bostonpublicschools.org/bps-departments/succeed-boston/about\" rel=\"noopener\">Succeed Boston</a>, <a href=\"https://www.bostonpublicschools.org/bps-departments/civil-rights/about\" rel=\"noopener\">Office of Civil Rights</a> and <a href=\"https://www.bostonpublicschools.org/enrollment/welcome-services/transferring-schools\" rel=\"noopener\">transfer</a> pages. City of Boston <a href=\"https://www.boston.gov/departments/schools/boston-school-committee-nominating-panel\" rel=\"noopener\">School Committee Nominating Panel</a> and City Council. Massachusetts DESE <a href=\"https://www.doe.mass.edu/sfs/bullying/default.html\" rel=\"noopener\">bullying page</a> and <a href=\"https://www.doe.mass.edu/prs/complaint-processes.html\" rel=\"noopener\">Problem Resolution System</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
+  "unverified": [
+    "The Safety Transfer Appeal Form named in AMT-07 (electronic appeal option) is not linked from the circular or any BPS page found; the page gives only the mailing address.",
+    "SSS-18 names Operational Leaders and School Superintendents as the escalation path but no BPS page found lists their contacts; the page routes parents through Succeed Boston and the BPS Helpline instead.",
+    "SSS-18 says findings are due \"within 5 days\" in its Determinations section but \"not beyond five school days\" elsewhere and in Attachment 1; the current reporting form also says 5 school days. The page uses 5 school days."
+  ],
+  "facts": [
+    {
+      "claim": "Safe Space and Bullying Prevention Hotline 617-592-2378 (call or text), staffed 24/7 by trained counselors; quick links to submit a bullying allegation, families' appeal form, and SSS-18.",
+      "url": "https://www.bostonpublicschools.org/students-families/bullying-prevention-resources/about"
+    },
+    {
+      "claim": "Safe Space and Bullying Prevention Reporting Form SY26-27: allegations go to the school leader immediately; reporter and families contacted within 24 hours; findings shared within 5 school days; bias-based or sexual misconduct reports forwarded to the Office of Civil Rights; contact saws@bostonpublicschools.org and hotline (617) 592-2378; enter NA for anonymous; no discipline solely on an anonymous report; non-BPS and charter schools in Boston contact DESE at 781-338-3700.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScc20qbOhar8dIsRsc1UEx_M-Ho6cEVrCDItrkziZZpwnqQTw/viewform"
+    },
+    {
+      "claim": "SSS-18 (reviewed 6/30/2026): reports by hotline 617-592-2378 or online form; may be anonymous; to report in a native language call the hotline and ask for translation; allegations may also be submitted by email or text.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: all bullying allegations are submitted to Succeed Boston; findings submitted within five school days; Succeed Boston leads the districtwide initiative.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: before investigating, the principal assesses the need to restore safety; responses include a safety or support plan, seating arrangements in class, lunch or bus, a 'safe person', and altering the aggressor's schedule.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: within 24 hours of receipt and before interviewing students, the principal notifies families of the target and aggressor; families have the right to be present for the interview; findings and procedures notified upon completion, not beyond five school days.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18 Attachment 1: principal must confirm receipt of the complaint to families within 24 hours; investigation completed within 5 school days.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: the principal must inform the target's parent about DESE's Problem Resolution System regardless of the outcome.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: for students with disabilities the principal reviews the IEP and, where appropriate, convenes a TEAM meeting.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: repeated allegations from families and/or no response from the head of school are forwarded to the Operational Leader and School Superintendent.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: families of the alleged target or aggressor may appeal a bullying finding within 10 school days of receipt of the documented findings; conducted by Succeed Boston staff; includes contact with families and review of the investigation.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "Safe Space and Bullying Prevention Investigation Appeal Form SY26-27: request must be made within 10 school days of written receipt of the findings.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5fg9FylafDH8ianDQY8kQEZ3KTUvz9F9QdAS65YwBqOJGXQ/viewform"
+    },
+    {
+      "claim": "SSS-18: each school must have at least two staff certified as School-Based Bullying Intervention Specialists.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: bullying includes acts by staff (educators, administrators, nurses, cafeteria workers, custodians, bus drivers, coaches, paraprofessionals); staff-on-student bullying must be investigated by an administrator not in the same union as the alleged aggressor.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: cyberbullying includes use of internet or social media outside school that disrupts the school day.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: the principal cannot report specific disciplinary action to the target's family unless it involves a stay-away order or other directive the target must know to report violations.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "SSS-18: principal consults on law enforcement when there is a reasonable basis to believe criminal charges may be pursued.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "Succeed Boston: bullying reporting and resources; 515 Hyde Park Avenue, Roslindale; phone 617-635-8123.",
+      "url": "https://www.bostonpublicschools.org/bps-departments/succeed-boston/about"
+    },
+    {
+      "claim": "SSS-18 contact: Succeed Boston, 515 Hyde Park Ave, 617-635-8123, saws@bostonpublicschools.org.",
+      "url": "https://drive.google.com/file/d/1RupGYEmtKqazDhe0lbRT702HLPSniNY2/view"
+    },
+    {
+      "claim": "Office of Civil Rights: investigates allegations of bias; 2300 Washington Street 5th Floor, Roxbury; 617-635-9650; ocr@bostonpublicschools.org.",
+      "url": "https://www.bostonpublicschools.org/bps-departments/civil-rights/about"
+    },
+    {
+      "claim": "District handbook: BPS Helpline 617-635-8873, helpline@bostonpublicschools.org, Monday-Friday 8:30am-5:00pm for concerns or complaints; schools investigate incidents during and after school, weekends and breaks; Office of Civil Rights 617-635-9650 investigates discrimination, harassment, bias; sexual misconduct referred to Title IX Coordinator.",
+      "url": "https://resources.finalsite.net/images/v1745611089/bostonpublicschoolsorg/lowlfxzqx4mgqdgyileq/BPSDistrictHandbook-Final.pdf"
+    },
+    {
+      "claim": "M.G.L. c. 71 § 37O: plans allow anonymous reports with no discipline solely on that basis; principal informs victim's parents about DESE's problem resolution system; covers cyberbullying and off-campus bullying that creates a hostile environment at school; no private right of action.",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section37O"
+    },
+    {
+      "claim": "603 CMR 49.00 covers notice to parents (49.04) and to law enforcement (49.05).",
+      "url": "https://www.doe.mass.edu/lawsregs/603cmr49.html"
+    },
+    {
+      "claim": "DESE: complaints that a school or district is not responding appropriately to bullying may be investigated by PRS; DESECompliance@mass.gov, 781-338-3700.",
+      "url": "https://www.doe.mass.edu/sfs/bullying/default.html"
+    },
+    {
+      "claim": "PRS general education process covers incidents of bullying; separate special education process.",
+      "url": "https://www.doe.mass.edu/prs/complaint-processes.html"
+    },
+    {
+      "claim": "General education complaints: intake form required; email DESECompliance@mass.gov or mail/drop off at PRS in Everett; no filing deadline stated.",
+      "url": "https://www.doe.mass.edu/prs/intake-general/default.html"
+    },
+    {
+      "claim": "General Education Complaint Intake Form: covers bullying, discrimination/harassment and educator licensure; complainant must provide a copy to the party complained against; PRS 781-338-3700.",
+      "url": "https://www.doe.mass.edu/prs/intake-general/complaint-form-general-english.docx"
+    },
+    {
+      "claim": "Special education complaint must allege a violation not more than one year before receipt; DESECompliance@mass.gov; voice (781) 338-3000.",
+      "url": "https://www.doe.mass.edu/prs/intake/default.html"
+    },
+    {
+      "claim": "School Committee: 7 seats, 4-year terms; applications go through the Nominating Panel.",
+      "url": "https://www.boston.gov/departments/schools/boston-school-committee"
+    },
+    {
+      "claim": "The nominating panel creates a list of recommended candidates; the Mayor selects new members from its nominations.",
+      "url": "https://www.boston.gov/departments/schools/boston-school-committee-nominating-panel"
+    },
+    {
+      "claim": "Mayor Wu announced appointments to the Boston School Committee (January 2026).",
+      "url": "https://boston.gov/news/mayor-wu-appoints-lydia-torres-and-franklin-peralta-and-reappoints-stephen-alkins-boston"
+    },
+    {
+      "claim": "School Committee is the governing body; hires and evaluates the Superintendent and sets policy; written testimony to lparvex@bostonpublicschools.org; office (617) 635-9014.",
+      "url": "https://www.bostonpublicschools.org/school-committee/about"
+    },
+    {
+      "claim": "Public comment: request by calling (617) 635-9014 or emailing lparvex@bostonpublicschools.org; sign-up form posted two days before the meeting; member emails listed.",
+      "url": "https://www.bostonpublicschools.org/school-committee/frequently-asked-questions"
+    },
+    {
+      "claim": "Mayor's Office contact 617-635-4500.",
+      "url": "https://www.boston.gov/departments/mayors-office"
+    },
+    {
+      "claim": "Who is my Boston City Councilor lookup.",
+      "url": "https://www.boston.gov/departments/city-council/who-my-boston-city-councilor"
+    },
+    {
+      "claim": "City Council Education Committee oversees schools; ccc.education@boston.gov.",
+      "url": "https://www.boston.gov/departments/city-council/education"
+    },
+    {
+      "claim": "City Council order for a hearing to review prevention and response to bullying and sexual misconduct in BPS, offered by several councilors and filed in Council February 25, 2026; asks 'the appropriate committee' to hold it.",
+      "url": "https://content.boston.gov/sites/default/files/file/2026/08/Docket%20%230407.pdf"
+    },
+    {
+      "claim": "Massachusetts Find My Legislator lookup.",
+      "url": "https://malegislature.gov/Search/FindMyLegislator"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "AG Civil Rights Division takes complaints of threats, intimidation or coercion based on protected traits or because of protected activity such as the right to obtain an education; phone (617) 963-2917; online form.",
+      "url": "https://www.mass.gov/how-to/file-a-civil-rights-complaint"
+    },
+    {
+      "claim": "Boston Police Department contact 617-343-4500, listed with Boston Police Headquarters, One Schroeder Plaza.",
+      "url": "https://www.boston.gov/departments/police"
+    },
+    {
+      "claim": "AMT-07: victims of serious physical, emotional and/or electronically transmitted assault are eligible; request must attach BPS incident and/or BPD reports; processed by the building administrator within 10 school days; operational leader approves; Welcome Services assigns; specific school requests not honored; appeal in writing within 10 days to the District Safety Transfer Appeal Committee, Superintendent's Office, Attn: Ombudsperson, 2300 Washington Street, Roxbury MA 02119; no safety transfers in summer.",
+      "url": "https://drive.google.com/file/d/158Utqa8XW8gth30_BexWoRielUKJuke9/view"
+    },
+    {
+      "claim": "AMT-06: elementary students (PK-6) one transfer per academic year; middle (7-8) and high (9-12) one per level; safety changes are not voluntary transfers; grades 1-12 may request a transfer through November 30.",
+      "url": "https://drive.google.com/file/d/1fgaUp4Pn374_lBuJaW1mBZG_JUnWUGy_/view"
+    },
+    {
+      "claim": "To submit a transfer a parent must visit a Welcome Center with photo ID; transfers not guaranteed.",
+      "url": "https://www.bostonpublicschools.org/enrollment/welcome-services/transferring-schools"
+    },
+    {
+      "claim": "Welcome Center locations and phone numbers.",
+      "url": "https://www.bostonpublicschools.org/enrollment/welcome-services/welcome-centers-locations"
+    },
+    {
+      "claim": "SSS-18, AMT-06 and AMT-07 linked from the Superintendent's Circulars list.",
+      "url": "https://www.bostonpublicschools.org/about-bps/policies-and-procedures-superintendents-circulars"
+    },
+    {
+      "claim": "CDC YRBS H23 (bullied on school property), Boston (BO) 2011-2025: 13.9, 12.8, 11.8, 10.6, 11.2, 6.0, 9.7, 10.1; Massachusetts 18.1 to 12.5; U.S. 19.7 in 2025; NYC, Los Angeles and Houston values from the same file.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Reporting form: immediately, if there is a safety concern a safety/support plan must be developed and implemented; within 24 hours the school leader contacts the reporter and families to acknowledge receipt; within 5 school days findings shared with each family.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScc20qbOhar8dIsRsc1UEx_M-Ho6cEVrCDItrkziZZpwnqQTw/viewform"
+    },
+    {
+      "claim": "Appeal form: findings and any action provided in writing on completion of the appeal; no time limit for the appeal decision stated. SSS-18 appeal section likewise states none.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5fg9FylafDH8ianDQY8kQEZ3KTUvz9F9QdAS65YwBqOJGXQ/viewform"
+    },
+    {
+      "claim": "BPS bullying page links the reporting form, the families' appeal form and SSS-18 (same URLs as on this page).",
+      "url": "https://www.bostonpublicschools.org/students-families/bullying-prevention-resources/about"
+    },
+    {
+      "claim": "Transfer period for 2026-2027 ends November 30, 2026 for grades 1-12 and January 31, 2027 for K0-K2.",
+      "url": "https://www.bostonpublicschools.org/enrollment/welcome-services/transferring-schools"
+    },
+    {
+      "claim": "General Education Complaint Intake Form lists Educator Licensure as a complaint type; general education intake page states no filing deadline.",
+      "url": "https://www.doe.mass.edu/prs/intake-general/complaint-form-general-english.docx"
+    },
+    {
+      "claim": "CDC YRBS values on the chart match data/yrbs-h23.json (BO, MA, XX, NYC, LO, HO) for 2011-2025; Boston's 10.1% in 2025 is the lowest of the six.",
+      "url": "https://yrbs-explorer.services.cdc.gov/"
+    }
+  ]
+}

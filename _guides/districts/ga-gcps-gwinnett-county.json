@@ -1,0 +1,549 @@
+{
+  "key": "gcps-gwinnett",
+  "state_code": "ga",
+  "state_name": "Georgia",
+  "slug": "gcps-gwinnett-county",
+  "index_label": "GCPS (Gwinnett County Public Schools)",
+  "district_name": "Gwinnett County Public Schools",
+  "alternate_names": [
+    "GCPS",
+    "Gwinnett County Board of Education",
+    "Gwinnett schools"
+  ],
+  "locality": "Suwanee",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Gwinnett County Public Schools (GCPS)",
+  "meta_description": "How to report bullying in Gwinnett County Public Schools, what Georgia law makes the school do, and eight steps to escalate if GCPS doesn't act, up to the elected Board of Education and the State Board.",
+  "og_description": "Where to report GCPS bullying, what the school must do, and every step above the principal. Independent guide for Gwinnett County parents.",
+  "search_summary": "A sample parent guide to reporting bullying in Gwinnett County Public Schools, Georgia. It lists eight escalation steps from the school to elected officials, with contacts, deadlines and appeal routes, and shows a chart on whether bullying is rising or falling. A long single page in teal and cream; also a district landing page or how-to guide.",
+  "article_description": "Where to report bullying in GCPS, what the school must do under Georgia law, and eight escalation steps, from the assistant principal to the elected Board of Education.",
+  "breadcrumb_name": "GCPS (Gwinnett County Public Schools)",
+  "crumb": "GCPS",
+  "eyebrow": "Gwinnett County Public Schools · Georgia",
+  "h1": "How to report bullying in Gwinnett County Public Schools",
+  "quick": {
+    "heading": "Report GCPS bullying to an administrator, in writing",
+    "body": "Email the assistant principal or principal, or use the anonymous GCPS Tips line. Georgia law makes the school investigate promptly, but GCPS publishes no deadline in days.",
+    "buttons": [
+      {
+        "label": "Anonymous tip (GCPS Tips)",
+        "href": "https://www.p3campus.com/tipform.aspx?ID=5105"
+      },
+      {
+        "label": "GCPS bullying page",
+        "href": "https://www.gcpsk12.org/schools/safety-and-security/bullying"
+      }
+    ],
+    "escalate_label": "Already reported? Escalate",
+    "note": "Tip line: call 770-822-6513 or text GCPS to 738477. To make a police report, call GCPS Safety and Security at 770-513-6715. In an emergency, call 911."
+  },
+  "steps_heading": "The GCPS escalation path",
+  "steps": [
+    {
+      "title": "Collect evidence and talk to the school",
+      "toc": "Collect evidence, talk to the school",
+      "who": "Teacher · counselor · assistant principal",
+      "blocks": [
+        {
+          "p": "Write down what happened and when, and save screenshots and photos. GCPS asks families to start with the teacher or counselor, then the assistant principal, then the principal. Follow up by email so there is a date on it."
+        }
+      ],
+      "move_on": "it happens again, or two school days pass with no reply."
+    },
+    {
+      "title": "Report it in writing",
+      "toc": "Report it in writing",
+      "who": "Email → assistant principal or principal",
+      "blocks": [
+        {
+          "ul": [
+            "GCPS asks you to report bullying to an administrator. Email the assistant principal and principal, call it bullying, and list each incident with dates. Names are in the <a href=\"https://www.gcpsk12.org/schools/about-our-schools\" rel=\"noopener\">school directory</a>.",
+            "Anonymous: the <a href=\"https://www.p3campus.com/tipform.aspx?ID=5105\" rel=\"noopener\">GCPS Tips form</a>, 770-822-6513, or text GCPS to 738477.",
+            "If it targets race, color, religion, sex, national origin or disability, also complain to your school's Title IX Coordinator (Procedure JCE)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hold the school to its duties",
+      "toc": "Hold the school to its duties",
+      "who": "Principal · Georgia law and GCPS rules",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "The school must",
+              "By"
+            ],
+            "rows": [
+              [
+                "Investigate and decide whether bullying happened",
+                "\"Promptly\" (state model policy). No number of days"
+              ],
+              [
+                "Tell you if your child is found to be a target, with counseling referrals",
+                "When an administrator makes that finding"
+              ],
+              [
+                "Send a letter of findings on a discrimination complaint",
+                "No deadline in Procedure JCE"
+              ],
+              [
+                "Send a student in grades 6 to 12 to alternative school",
+                "On the third bullying finding in a school year"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "With no deadline in writing, ask the principal for a date."
+        },
+        {
+          "email": {
+            "summary": "Email to copy: ask the principal where things stand",
+            "text": "Subject: Bullying report filed [DATE] for [CHILD'S NAME], grade [X]\n\nDear [PRINCIPAL],\n\nOn [DATE] I reported that my child, [NAME], is being bullied, as defined in O.C.G.A. 20-2-751.4 and Rule 5 of the GCPS Student Conduct Behavior Code. Please confirm by email:\n\n1. Who is investigating and the date the investigation started.\n2. What is in place now to keep [NAME] safe.\n3. The date you will tell me whether bullying was found, and the counseling or other referrals offered.\n\n[IF IT INVOLVES RACE, RELIGION, NATIONAL ORIGIN, SEX OR DISABILITY: Please also treat this as a discrimination and harassment complaint under Procedure JCE and send me the Title IX Coordinator's written letter of findings.]\n\nSince my report: [NEW INCIDENTS WITH DATES, OR \"nothing further\"].\n\n[YOUR NAME]\n[PHONE]"
+          }
+        }
+      ],
+      "move_on": "two weeks pass with no answer, or the bullying continues."
+    },
+    {
+      "title": "Go above the school",
+      "toc": "Go above the school",
+      "who": "Cluster superintendent · Central office",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Cluster superintendent</strong>, who supervises the principal. Call 678-301-6000 and ask for your school's, or the <a href=\"https://www.gcpsk12.org/schools/cluster-superintendents\" rel=\"noopener\">cluster superintendents' office</a> at 678-301-7255.",
+            "<strong>Chief of Schools for School Improvement and Operations</strong>, after the cluster superintendent.",
+            "<strong>Office of Student Discipline</strong>: 770-513-6607.",
+            "<strong>Title IX Coordinator</strong> for discrimination or sexual harassment: 678-301-6811."
+          ]
+        }
+      ],
+      "move_on": "nothing changes in a week or two, or you get a decision you disagree with."
+    },
+    {
+      "title": "File a formal complaint, then appeal",
+      "toc": "Formal complaint and appeals",
+      "who": "No bullying appeal · Discrimination and board routes",
+      "blocks": [
+        {
+          "p": "GCPS publishes no appeal for an ordinary bullying decision. These formal routes exist."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "How",
+              "Your deadline",
+              "Their deadline"
+            ],
+            "rows": [
+              [
+                "<strong>Discrimination complaint</strong>",
+                "Your school's Title IX Coordinator (<a href=\"https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/student-complaints-and-grievances-procedure\" rel=\"noopener\">Procedure JCE</a>)",
+                "None",
+                "None published"
+              ],
+              [
+                "<strong>Appeal</strong>",
+                "In writing to the Executive Director of Employee Relations and Compliance, 678-301-6811. An older version of Procedure JCE that GCPS still posts names a different office, so confirm at that number.",
+                "10 business days",
+                "Aims for 10 business days. Final"
+              ],
+              [
+                "<strong>Board of Education formal hearing</strong>",
+                "Letter to the Superintendent asking for a formal hearing (<a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\">O.C.G.A. § 20-2-1160</a>)",
+                "None set",
+                "Decision within 15 days of the hearing"
+              ],
+              [
+                "<strong>State Board of Education</strong>",
+                "Written appeal filed with the GCPS Superintendent",
+                "30 days",
+                "Forwarded within 10 days"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Speaking at a Board meeting is not a formal hearing. If the Board refuses one, the State Board can't order it."
+        }
+      ]
+    },
+    {
+      "title": "Go to the people you elect",
+      "toc": "Elected officials",
+      "who": "Board of Education · State legislators",
+      "blocks": [
+        {
+          "p": "The five members of the <strong>Gwinnett County Board of Education</strong> are elected by district to four-year terms. Georgia law makes the Board adopt the district's bullying policy."
+        },
+        {
+          "ul": [
+            "Find your Board district on the <a href=\"https://www.gwinnettcounty.gov/documents/d/gwinnett-county/board-of-education-districts-pdf\" rel=\"noopener\">county's Board of Education district map</a>. It goes by your home address, not your child's school.",
+            "Email MySchoolBoard@gcpsk12.org or call the Coordinator of Board Services at 678-301-6040. <a href=\"https://www.gcpsk12.org/about-us/board\" rel=\"noopener\">All members</a>.",
+            "<a href=\"https://www.gcpsk12.org/about-us/board/how-to-address-the-board\" rel=\"noopener\">Sign up to speak</a> at the monthly Business Meeting by 7 p.m. the Wednesday before. You get three minutes."
+          ]
+        },
+        {
+          "p": "Your <a href=\"https://www.legis.ga.gov/find-my-legislator\" rel=\"noopener\">state representative and senator</a> write Georgia's bullying law, O.C.G.A. § 20-2-751.4."
+        }
+      ]
+    },
+    {
+      "title": "Use agencies outside the district",
+      "toc": "Outside agencies",
+      "who": "Any time",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> within 180 days.",
+            "<strong>Race, ethnicity, national origin or religion.</strong> File a <a href=\"https://gadoe.org/discrimination-harassment-complaint-process/\" rel=\"noopener\">discrimination and harassment complaint</a> with the Georgia Department of Education within 180 days.",
+            "<strong>Your child has an IEP.</strong> File a written <a href=\"https://gadoe.org/special-education/special-education-state-complaint/\" rel=\"noopener\">state special education complaint</a> with both GCPS and the state, within 1 year of the violation. The state decides within 60 days. For a 504 plan, call the GCPS Section 504 Coordinator at 678-301-7104.",
+            "<strong>A staff member is involved.</strong> File a signed <a href=\"https://www.gapsc.com/Ethics/Complaint.aspx\" rel=\"noopener\">ethics complaint</a> with the Georgia Professional Standards Commission.",
+            "<strong>Threats or assault.</strong> Call 911. GCPS Safety and Security takes police reports at 770-513-6715."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Change schools",
+      "toc": "Change schools",
+      "who": "Each semester · Permissive transfer",
+      "blocks": [
+        {
+          "p": "Ask your zoned school for an Application for Student Transfer."
+        },
+        {
+          "ul": [
+            "Bullying is not a listed reason. Transfers only go to schools on the <a href=\"https://www.gcpsk12.org/schools/permissive-transfers/gwinnett-schools-accepting-permissive-transfers\" rel=\"noopener\">permissive transfer list</a>, and you may not get your choice.",
+            "Apply within 7 days of a semester starting. Schools aim to answer within 30 days. Approval lasts one year, and you provide transportation.",
+            "Medical or legal transfers go through the Office of Academic Support, which picks the school.",
+            "Appeal a denial at permissivetransferappeals@gcpsk12.org.",
+            "Students with an IEP or 504 plan may qualify for the Georgia Special Needs Scholarship to a private school."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.gcpsk12.org/schools/permissive-transfers/permissive-transfer-process\" rel=\"noopener\">GCPS permissive transfer process ↗</a>"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "question": "Is bullying in GCPS getting better or worse?",
+    "verdict": "Worse than before the pandemic, though a little below the state. In 2023–24 nearly 1 in 5 Gwinnett students in grades 6 to 12 said they had been bullied or threatened in the past 30 days, up from about 1 in 7 in 2019–20.",
+    "tiles": [
+      {
+        "label": "Last year measured",
+        "value": "↓ to 18.7%",
+        "detail": "of students in grades 6 to 12 in 2023–24, down from 20.1% in 2022–23"
+      },
+      {
+        "label": "Since 2015–16",
+        "value": "↑ from 16.8%",
+        "detail": "and up from 15.0% just before the pandemic, in 2019–20"
+      },
+      {
+        "label": "Compared with Georgia",
+        "value": "Lower",
+        "detail": "18.7% in GCPS, 20.1% statewide"
+      }
+    ],
+    "chart_title": "Students who say they were bullied or threatened in the past 30 days",
+    "chart_subtitle": "Grades 6 to 12, GCPS and Georgia, 2015–16 to 2023–24. \"How often in the last 30 days have I been bullied or threatened by other students?\" (a statement before 2021–22). Any answer but \"Never\". No survey in 2020–21.",
+    "chart_source": "Source: Georgia Student Health Survey, Georgia Department of Education.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "labels": [
+        "2015–16",
+        "2016–17",
+        "2017–18",
+        "2018–19",
+        "2019–20",
+        "2021–22",
+        "2022–23",
+        "2023–24"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "Line chart: share of students in grades 6 to 12 who say they were bullied or threatened by other students in the past 30 days. GCPS went from 16.8% in 2015-16 to 15.0% in 2019-20 and 14.5% in 2021-22, then rose to 20.1% in 2022-23 and was 18.7% in 2023-24. Georgia went from 19.9% to 16.2% in 2019-20, then 19.0%, 20.6% and 20.1%.",
+      "series": [
+        {
+          "k": "GCPS",
+          "me": 1,
+          "v": [
+            16.8,
+            15.8,
+            17.4,
+            15.6,
+            15.0,
+            14.5,
+            20.1,
+            18.7
+          ]
+        },
+        {
+          "k": "Georgia",
+          "v": [
+            19.9,
+            18.8,
+            19.9,
+            16.8,
+            16.2,
+            19.0,
+            20.6,
+            20.1
+          ]
+        }
+      ]
+    }
+  },
+  "laws": [
+    "<a href=\"https://www.legis.ga.gov/api/legislation/document/20232024/228288\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-751.4</strong></a>: defines bullying and cyberbullying, requires parent notice and anonymous reporting, bans retaliation.",
+    "<a href=\"https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/student-and-athlete-conduct-behavior-code\" rel=\"noopener\"><strong>GCPS Student Conduct Behavior Code</strong></a>, Rules 4AE, 5AD and 5AE: bullying and cyberbullying, including off campus.",
+    "<a href=\"https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/student-complaints-and-grievances-procedure\" rel=\"noopener\"><strong>GCPS Procedure JCE</strong></a>: the discrimination complaint and appeal in step 5.",
+    "<a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-1160</strong></a>: your right to a formal hearing before the local Board and an appeal to the State Board.",
+    "<a href=\"https://gadoe.org/discrimination-harassment-complaint-process/\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-324.10</strong></a>: bans discrimination and harassment based on race, ethnicity, national origin or religion.",
+    "<strong>Title VI, Title IX and Section 504</strong> (federal): schools must respond to harassment based on race, national origin, sex or disability."
+  ],
+  "faq_heading": "Questions GCPS parents ask",
+  "faq": [
+    {
+      "q": "Can I report bullying in GCPS anonymously?",
+      "a": "Yes. Use the GCPS Tips app or web form, call 770-822-6513 or text GCPS to 738477. Georgia law requires the state's model bullying policy to let students, parents and school staff report anonymously or by name."
+    },
+    {
+      "q": "What happens to a student who keeps bullying?",
+      "a": "Bullying can lead to a disciplinary tribunal and expulsion. Under Georgia law, a student in grades 6 to 12 found to have bullied for the third time in one school year must go to an alternative school."
+    },
+    {
+      "q": "Does GCPS handle cyberbullying that happens at home?",
+      "a": "Yes. The GCPS conduct code covers cyberbullying off school grounds and bullying through GCPS computers, networks or devices. Georgia law now also requires districts to keep reviewing technology, including monitoring software, that detects cyberbullying on school equipment."
+    },
+    {
+      "q": "If my child changes schools because of bullying, will GCPS provide the bus?",
+      "a": "No. Georgia's bullying law says districts don't have to provide transportation to a student transferred because of bullying, and GCPS makes families transport students on permissive transfers."
+    }
+  ],
+  "sources": "GCPS <a href=\"https://www.gcpsk12.org/schools/safety-and-security/bullying\" rel=\"noopener\">bullying page</a>, <a href=\"https://www.gcpsk12.org/students/report-a-concern\" rel=\"noopener\">Report a Concern</a>, <a href=\"https://www.gcpsk12.org/families/parents-bill-of-rights/addressing-concerns-at-school\" rel=\"noopener\">Addressing Concerns at School</a>, the Student Conduct Behavior Code, Policy and Procedure JCE, <a href=\"https://www.gcpsk12.org/schools/permissive-transfers\" rel=\"noopener\">permissive transfers</a> and the <a href=\"https://www.gcpsk12.org/about-us/board\" rel=\"noopener\">Board of Education</a>. Georgia Department of Education <a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\">formal hearings and appeals</a>, discrimination complaint and special education complaint pages. <a href=\"https://apps.gadoe.org/GSHSSurveyResults/Pages/default.aspx\" rel=\"noopener\">Georgia Student Health Survey results</a>. Georgia General Assembly, SB 351 (2024). U.S. Department of Education Office for Civil Rights.",
+  "unverified": [
+    "No GCPS bullying policy or procedure with investigation deadlines was found online. The handbook points to Policy JCD; its BoardDocs PDF could not be read as text, and the district policy library on Simbli requires a login. Step 3 relies on state law and the conduct code.",
+    "The text of O.C.G.A. § 20-2-751.4 was read in the House Rules Committee substitute to SB 351 (LC 49 1936S) on legis.ga.gov, not the codified section; Justia blocked automated access and the enrolled act was not opened. A bill tracker (not official) says SB 351 was signed in April 2024, effective July 1, 2025.",
+    "Two official versions of Procedure JCE conflict. The handbook version (linked) sends appeals to the Executive Director of Employee Relations and Compliance, decision in 10 business days. The HR page version (https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure) sends appeals to the School Improvement Team member, aims for 5 working days, and says district Title IX investigations take about 30 to 45 working days. The page follows the handbook and tells parents to confirm."
+  ],
+  "facts": [
+    {
+      "claim": "GCPS bullying page: bullying, intimidation, harassment and verbal threats should be reported to an administrator or by calling 770-822-6513 or texting GCPS to 738477; violations may result in a disciplinary tribunal and possible expulsion.",
+      "url": "https://www.gcpsk12.org/schools/safety-and-security/bullying"
+    },
+    {
+      "claim": "GCPS Tips anonymous tip form at www.p3campus.com/5105, tip line 770-822-6513, text GCPS to 738477; to make a police report call 770-513-6715; emergencies 911.",
+      "url": "https://www.gcpsk12.org/students/report-a-concern"
+    },
+    {
+      "claim": "Other reporting numbers: Safety and Security 770-513-6715; Office of Student Discipline 770-513-6607; Title IX Coordinator 678-301-6811 for racial discrimination/sexual harassment.",
+      "url": "https://www.gcpsk12.org/students/report-a-concern"
+    },
+    {
+      "claim": "GCPS concern order: teacher or counselor, assistant principal, principal, cluster superintendent (call 678-301-6000 and ask for the cluster superintendent), then Chief of Schools for School Improvement and Operations; school directory link.",
+      "url": "https://www.gcpsk12.org/families/parents-bill-of-rights/addressing-concerns-at-school"
+    },
+    {
+      "claim": "Cluster superintendents supervise principals; main office (678) 301-7255.",
+      "url": "https://www.gcpsk12.org/schools/cluster-superintendents"
+    },
+    {
+      "claim": "GCPS handbook: bullying as defined in Georgia law is strictly prohibited; see Policy JCD and the Student Behavior Conduct Code.",
+      "url": "https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/gcps-schools-are-no-bullying-zones"
+    },
+    {
+      "claim": "Conduct code: Rule 5AD bullying (Level II or III), 5AE and 4AE cyberbullying; code applies off school grounds for cyberbullying and bullying via GCPS computers/networks; third bullying finding in grades 6-12 means alternative school; retaliation prohibited; bus bullying requires parent meeting for a bus behavioral correction plan.",
+      "url": "https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/student-and-athlete-conduct-behavior-code"
+    },
+    {
+      "claim": "Procedure JCE: discrimination/harassment complaints (race, color, religion, sex, national origin, disability) go to the local school's Title IX Coordinator in person, by phone or in writing; Title IX Coordinator investigates and sends a written letter of findings; sexual harassment goes under Policy JCAC.",
+      "url": "https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/student-complaints-and-grievances-procedure"
+    },
+    {
+      "claim": "Procedure JCE appeal: in writing to the Executive Director of Employee Relations and Compliance, 437 Old Peachtree Road N.W., Suwanee, GA 30024, 678-301-6811, within 10 business days; every effort to respond within 10 business days; decision final; OCR requires filing within 180 days.",
+      "url": "https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/student-complaints-and-grievances-procedure"
+    },
+    {
+      "claim": "Older Procedure JCE posted on the HR site: appeal to the School Improvement Team member within 10 working days, answer within 5 working days; district Title IX investigation about 30-45 working days; GCPS has no time limit for filing.",
+      "url": "https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure"
+    },
+    {
+      "claim": "Policy JCE, Student Complaints and Grievances, effective March 18, 2021.",
+      "url": "https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-policy"
+    },
+    {
+      "claim": "O.C.G.A. 20-2-751.4 (SB 351 text): definitions of bullying and cyberbullying; local policy must notify parent when a student is found to be a target or suspected victim, with referrals to counseling; third offense in grades 6-12 means alternative school; model policy requires prompt investigation, anonymous or named reporting, and no retaliation; technology/monitoring software review; no duty to provide transportation for a student transferred because of bullying.",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/228288"
+    },
+    {
+      "claim": "SB 351 (2024) signed April 23, 2024, Act 463, effective July 1, 2025 (bill tracker, not official).",
+      "url": "https://open.pluralpolicy.com/ga/bills/2023_24/SB351"
+    },
+    {
+      "claim": "O.C.G.A. 20-2-1160: formal hearing before the local board by letter to the superintendent; local board decision in writing within 15 days after the hearing; appeal to State Board filed with the local superintendent within 30 days; superintendent transmits within 10 days; appearing at a board meeting is not a formal hearing; if the board refuses a hearing, consult a private attorney.",
+      "url": "https://gadoe.org/state-board/formal-hearings-and-appeals/"
+    },
+    {
+      "claim": "GCPS Board: five members, each elected for a four-year term; district representation by residential address; contact the Coordinator of Board Services at 678-301-6040 or MySchoolBoard@gcpsk12.org; business meeting third Thursday 7 p.m.",
+      "url": "https://www.gcpsk12.org/about-us/board"
+    },
+    {
+      "claim": "Board of Education members listed by District I to V with four-year terms (Gwinnett County elections office).",
+      "url": "https://www.gwinnettcounty.gov/government/departments/elections/elected-officials/board-of-education"
+    },
+    {
+      "claim": "Board of Education districts map PDF.",
+      "url": "https://www.gwinnettcounty.gov/documents/d/gwinnett-county/board-of-education-districts-pdf"
+    },
+    {
+      "claim": "Public comment: request by 7 p.m. on the Wednesday before the Board meeting; three minutes; speakers asked not to speak about individual students, parents or staff.",
+      "url": "https://www.gcpsk12.org/about-us/board/how-to-address-the-board"
+    },
+    {
+      "claim": "Georgia General Assembly find-your-legislator lookup.",
+      "url": "https://www.legis.ga.gov/find-my-legislator"
+    },
+    {
+      "claim": "OCR complaints must ordinarily be filed within 180 days of the last act of discrimination.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "GaDOE discrimination and harassment complaint (race, ethnicity, national origin, religion) under O.C.G.A. 20-2-324.10, filed with GaDOE's Title VI Coordinator within 180 days; GaDOE decides whether a corrective action plan is required.",
+      "url": "https://gadoe.org/discrimination-harassment-complaint-process/"
+    },
+    {
+      "claim": "Special education state complaint: submit in writing to both the public agency and GaDOE; GaDOE issues a written decision within 60 days.",
+      "url": "https://gadoe.org/special-education/special-education-state-complaint/"
+    },
+    {
+      "claim": "Special education state complaint: violation must have occurred within one calendar year of receipt.",
+      "url": "https://gadoe.org/special-education/mediation-requests-and-state-complaints/"
+    },
+    {
+      "claim": "GCPS District 504 Coordinator, Special Education and Psychological Services, 678-301-7104.",
+      "url": "https://www.gcpsk12.org/about-us/divisions-and-teams/academic-services/special-education-and-psychological-services/section-504"
+    },
+    {
+      "claim": "GaPSC: any Georgia citizen may file a written, signed complaint against a certified educator; mail or fax to the Educator Ethics Division.",
+      "url": "https://www.gapsc.com/Ethics/Complaint.aspx"
+    },
+    {
+      "claim": "Permissive transfer: Application for Student Transfer to the zoned school's principal; only to schools on the permissive transfer list; no later than seven days after a semester starts; one year only; parent provides transportation; no guarantee of requested school; medical/legal transfers through the Office of Academic Support, which selects the school; appeals to permissivetransferappeals@gcpsk12.org.",
+      "url": "https://www.gcpsk12.org/schools/permissive-transfers/permissive-transfer-process"
+    },
+    {
+      "claim": "Schools attempt to respond to transfer requests within 30 days of receipt or no later than 30 days after the semester begins.",
+      "url": "https://www.gcpsk12.org/schools/permissive-transfers/timeline-for-requesting-a-permissive-transfer"
+    },
+    {
+      "claim": "Georgia Special Needs Scholarship is available to students served under an IEP or Section 504 plan.",
+      "url": "https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/georgia-special-needs-scholarship-gsns"
+    },
+    {
+      "claim": "GSHS archive: results 2008-2024 by state, system and school; 2021 results are from the Student Wellness Survey.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/Pages/default.aspx"
+    },
+    {
+      "claim": "GaDOE: the Georgia School Climate Surveys replaced the GSHS from 2024-25; archived GSHS data available 2008-2024.",
+      "url": "https://gadoe.org/whole-child-supports/school-climate/"
+    },
+    {
+      "claim": "GSHS 2015-16, grades 6-12, Q39 'In the last 30 days, I have been bullied or threatened by other students.': GCPS Never 59,922 of 72,050 = 16.8% not Never (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2016/Gwinnett%20County.pdf"
+    },
+    {
+      "claim": "GSHS 2015-16 statewide, grades 6-12, Q39 'In the last 30 days, I have been bullied or threatened by other students.': State Never 531,574 of 663,797 = 19.9%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2016/State%20Report%202016.pdf"
+    },
+    {
+      "claim": "GSHS 2016-17, grades 6-12, Q39 same wording: GCPS Never 62,186 of 73,835 = 15.8% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2017/Gwinnett%20County.pdf"
+    },
+    {
+      "claim": "GSHS 2016-17 statewide, grades 6-12, Q39 same wording: State Never 545,996 of 672,307 = 18.8%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2017/State%20Report%202017.pdf"
+    },
+    {
+      "claim": "GSHS 2017-18, grades 6-12, Q39 same wording: GCPS Never 60,082 of 72,776 = 17.4% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2018/Gwinnett%20County.pdf"
+    },
+    {
+      "claim": "GSHS 2017-18 statewide, grades 6-12, Q39 same wording: State Never 540,184 of 674,354 = 19.9%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2018/State%20Report%202018.pdf"
+    },
+    {
+      "claim": "GSHS 2018-19, grades 6-12, Q33 same wording: GCPS Never 63,398 of 75,078 = 15.6% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2019/Gwinnett%20County.xls"
+    },
+    {
+      "claim": "GSHS 2018-19 statewide, grades 6-12, Q33 same wording: State Never 573,739 of 689,986 = 16.8%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2019/State%20Report%202019.xls"
+    },
+    {
+      "claim": "GSHS 2019-20, grades 6-12, Q33 same wording: GCPS Never 66,502 of 78,253 = 15.0% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2020/Gwinnett%20County.xls"
+    },
+    {
+      "claim": "GSHS 2019-20 statewide, grades 6-12, Q33 same wording: State Never 607,644 of 725,229 = 16.2%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2020/State%20Report%202020.xlsx"
+    },
+    {
+      "claim": "GSHS 2021-22, grades 6-12, Q24 'How often in the last 30 days have I been bullied or threatened by other students?': GCPS Never 12,925 of 15,125 = 14.5% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2022/Gwinnett%20County.xls"
+    },
+    {
+      "claim": "GSHS 2021-22 statewide, grades 6-12, Q24 'How often in the last 30 days have I been bullied or threatened by other students?': State Never 313,269 of 386,700 = 19.0%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2022/State%20Report%202022.xlsx"
+    },
+    {
+      "claim": "GSHS 2022-23, grades 6-12, Q24 same wording: GCPS Never 48,425 of 60,630 = 20.1% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2023/Gwinnett%20County.xls"
+    },
+    {
+      "claim": "GSHS 2022-23 statewide, grades 6-12, Q24 same wording: State Never 332,425 of 418,705 = 20.6%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2023/State%20Report%202023.xlsx"
+    },
+    {
+      "claim": "GSHS 2023-24, grades 6-12, Q24 same wording: GCPS Never 69,218 of 85,096 = 18.7% (share answering anything but Never).",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20System%20Reports/2024/Gwinnett%20County.xls"
+    },
+    {
+      "claim": "GSHS 2023-24 statewide, grades 6-12, Q24 same wording: State Never 600,658 of 751,785 = 20.1%.",
+      "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2024/State%20Report%202024.xlsx"
+    },
+    {
+      "claim": "O.C.G.A. 20-2-751.4(b)(1) (SB 351 text): each local board of education shall adopt a policy that prohibits bullying.",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/228288"
+    },
+    {
+      "claim": "Permissive transfer categories: permissive, childcare/hardship, medical/legal, children of employees, rezoned high school students (no bullying category).",
+      "url": "https://www.gcpsk12.org/schools/permissive-transfers"
+    }
+  ]
+}

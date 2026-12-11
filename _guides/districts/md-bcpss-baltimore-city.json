@@ -1,0 +1,525 @@
+{
+  "key": "bcpss-baltimore-city",
+  "state_code": "md",
+  "state_name": "Maryland",
+  "slug": "bcpss-baltimore-city",
+  "index_label": "BCPSS (Baltimore City Public Schools)",
+  "district_name": "Baltimore City Public Schools",
+  "alternate_names": [
+    "BCPSS",
+    "City Schools",
+    "Baltimore City Board of School Commissioners"
+  ],
+  "locality": "Baltimore",
+  "location": [39.30, -76.61],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "title": "How to Report Bullying in Baltimore City Public Schools (BCPSS)",
+  "meta_description": "File or track a Baltimore City Public Schools bullying report, copy an email asking for a safety plan and reach the CEO Ombudsman if the school hasn’t acted.",
+  "og_description": "Baltimore City’s bullying report form, a safety plan request you can copy, investigation deadlines and the steps to take above the principal.",
+  "article_description": "A guide to reporting bullying in Baltimore City Public Schools, requesting immediate support and taking an unresolved complaint to the district and school board.",
+  "breadcrumb_name": "Baltimore City Public Schools (BCPSS)",
+  "crumb": "Baltimore City",
+  "eyebrow": "Baltimore City Public Schools · Maryland",
+  "h1": "How to report bullying in Baltimore City Public Schools",
+  "quick": {
+    "heading": "File a report or follow up on one you’ve made",
+    "body": "If you’ve told the school and your child still feels unsafe, <a href=\"#safety-plan\">copy the email asking for a safety plan</a>. Ask the principal who will step in and who will cover if that person is away. City Schools can put support in place while it investigates.",
+    "buttons": [
+      {
+        "label": "File a bullying report",
+        "href": "https://sisb.bcps.k12.md.us:4431/Home/Submit"
+      },
+      {
+        "label": "Check report status",
+        "href": "https://sisb.bcps.k12.md.us:4431/Home/CheckStatus"
+      }
+    ],
+    "escalate_label": "Go above the school",
+    "note": "For an unresolved report, call the CEO Ombudsman at <strong>443-984-2020</strong>. If you need a district complaint number, call <strong>443-984-2000</strong>. If your child attends Baltimore County Public Schools, use the <a href=\"/report-bullying/md/bcps-baltimore-county/\">Baltimore County guide</a>."
+  },
+  "steps_heading": "What to do in Baltimore City",
+  "steps": [
+    {
+      "title": "Talk to the school’s Bullying Liaison",
+      "toc": "Talk to the Bullying Liaison",
+      "who": "Principal · School-based Bullying Liaison",
+      "blocks": [
+        {
+          "p": "Give the principal or the school’s Bullying Liaison the dates, places and witnesses for each incident. The liaison helps families report bullying and checks that agreed supports are in place. If you told a staff member in person, ask when they entered the report online."
+        }
+      ]
+    },
+    {
+      "title": "File or check a bullying report",
+      "toc": "File or check a report",
+      "who": "Bullying, Harassment, or Intimidation Reporting Form",
+      "blocks": [
+        {
+          "ul": [
+            "Use the <a href=\"https://sisb.bcps.k12.md.us:4431/Home/Submit\" rel=\"noopener\">online report in English or Spanish</a>. You can name witnesses and attach screenshots. The principal, Schools Office and Department of Fair Practices and Compliance receive it.",
+            "Keep your confirmation number to <a href=\"https://sisb.bcps.k12.md.us:4431/Home/CheckStatus\" rel=\"noopener\">check the report without signing in</a>.",
+            "For paper forms, ask the school office or counselor, or use the <a href=\"https://www.baltimorecityschools.org/page/addressing-bullying-harassment-and-sex-based-discrimination/\" rel=\"noopener\">district’s English and Spanish downloads</a>. Staff must enter oral and paper reports online."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ask for a safety plan and check the deadlines",
+      "toc": "Safety plan and email to copy",
+      "who": "Principal or designee · Regulation JICK-RA, pages 7–11",
+      "blocks": [
+        {
+          "p": "<strong id=\"safety-plan\">Ask for a safety plan now.</strong> Options include an adult escort, limits on contact or extra supervision where incidents happen. Under JICK-RA, the school must provide the specific support your child requests if it is reasonably available. If the school decides against providing supports, it must document why."
+        },
+        {
+          "email": {
+            "summary": "Copy an email asking who will keep your child safe",
+            "text": "Subject: Safety plan requested for [CHILD’S NAME] at [SCHOOL], report [NUMBER IF KNOWN]\n\nDear [PRINCIPAL] and Bullying Liaison,\n\nI reported bullying on [DATES]. Since then, [BRIEF UPDATE, INCLUDING WHERE AND WHEN IT HAPPENS].\n\nUnder the “Supportive Measures” section of City Schools Regulation JICK-RA, I’m asking for safety planning and additional supervision at [LOCATION AND TIME] now. Please send me a written plan that answers these questions before my child returns:\n\n1. Which adult will step in, where can my child find them, and who is the backup if they are absent?\n2. What will change at [LOCATION AND TIME], and when will it start?\n3. Who will contact me if there is another incident? When will we check whether the plan is working?\n\nPlease confirm when each report was entered in the online system, who is investigating, and when I can expect the outcome. Please review the earlier reports together and speak separately with the witnesses I identified.\n\nIf a requested support is unavailable, please explain what the school can put in place instead.\n\nThank you,\n[YOUR NAME]\n[PHONE]"
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "What the school must do",
+              "When"
+            ],
+            "rows": [
+              [
+                "Tell both families about the report, the process and the timeline",
+                "As soon as possible, within 48 hours of form submission"
+              ],
+              [
+                "Complete and record the investigation",
+                "Within 48 hours of form submission, subject to the exceptions below"
+              ],
+              [
+                "Tell both families how the school responded and the possible outcomes",
+                "Within 48 hours after finishing the investigation and its form"
+              ],
+              [
+                "Meet separately with the student who was bullied and the student responsible",
+                "Within 2 weeks after the investigation ends"
+              ],
+              [
+                "Check again with the student who was bullied",
+                "4 weeks after the first follow-up"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The investigator must interview the students and witnesses separately and review related complaints. Ask for the response in writing. The regulation recommends written follow-up after a call."
+        },
+        {
+          "note": "The <a href=\"https://www.baltimorecityschools.org/page/addressing-bullying-harassment-and-sex-based-discrimination/\" rel=\"noopener\">district summary</a> describes two school days for investigation and two more for the response. JICK-RA uses 48 hours for each. Police involvement or urgent circumstances can delay the investigation. If the school needs translation help, it must request it within 48 hours and finish investigating within 48 hours of getting the translated form back."
+        }
+      ],
+      "move_on": "the school misses the investigation deadline, the response leaves your child unsafe or the bullying continues."
+    },
+    {
+      "title": "Take an unresolved report to the district",
+      "toc": "Contact the CEO Ombudsman",
+      "who": "City Schools Connect · CEO Ombudsman",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Need a district complaint number?</strong> Call City Schools Connect at 443-984-2000. Ask to open a complaint about the school’s response and write down the service request number. Keep it separate from the bullying form confirmation number.",
+            "<strong>Already have a number?</strong> Give it to the CEO Ombudsman at 443-984-2020 or ombudsman@bcps.k12.md.us. Ask for formal review if the response is unsatisfactory. Also contact this office if 48 hours pass without anyone acknowledging and reviewing your concern.",
+            "Give the dates of the earlier reports and say what is still happening. Ask who will arrange supervision now, who will review the school’s response and when you will hear back."
+          ]
+        },
+        {
+          "p": "<a href=\"https://www.baltimorecityschools.org/page/complaints/\" rel=\"noopener\">City Schools complaint process</a> · <a href=\"#safety-plan\">Safety plan email</a>"
+        },
+        {
+          "p": "If the alleged bullying is by a principal or another administrator, report it directly to <a href=\"https://www.baltimorecityschools.org/page/notice-of-nondiscrimination\" rel=\"noopener\">Fair Practices and Compliance</a> at 410-396-8542 or eeo-titleixcompliance@bcps.k12.md.us. This office also handles discrimination and sexual harassment."
+        }
+      ]
+    },
+    {
+      "title": "Request formal review and appeal a decision",
+      "toc": "Formal review and appeals",
+      "who": "Regulation KEA-RA · Board Policy BLA · Maryland Education § 4-205",
+      "blocks": [
+        {
+          "p": "JICK-RA allows an appeal if the investigation deadline passes. Start with the school and district steps above. If an outside board runs the school, such as a charter operator, use its complaint process before formal district review."
+        },
+        {
+          "table": {
+            "head": [
+              "Where to go",
+              "How and when to file",
+              "What happens next"
+            ],
+            "rows": [
+              [
+                "District office assigned by the Ombudsman",
+                "Request formal review with your service request number. KEA-RA gives no filing period for this request.",
+                "The office must acknowledge within 1 business day and resolve, schedule a meeting or escalate within 5 business days."
+              ],
+              [
+                "CEO Ombudsman",
+                "Appeal in writing within 15 business days of the office’s resolution or when it was due.",
+                "Written decision within 15 business days."
+              ],
+              [
+                "Chief Executive Officer (CEO)",
+                "Appeal in writing within 30 business days of the Ombudsman’s written decision. Ask the Ombudsman where to send it.",
+                "Written decision within 30 calendar days of receipt."
+              ],
+              [
+                "Baltimore City Board of School Commissioners",
+                "File BLA Form 1 and supporting documents within 30 calendar days of the final written decision by the CEO or designee.",
+                "The Board sends a written order. BLA gives no single deadline for a final decision."
+              ],
+              [
+                "Maryland State Board of Education",
+                "Follow the <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">state filing instructions</a>. File within 30 calendar days of the City Board decision. For a written order, count from its issue date.",
+                "The City Board has 20 days to respond or move to dismiss. The state instructions give no single deadline for a final ruling."
+              ]
+            ]
+          }
+        },
+        {
+          "p": "If the assigned office schedules a meeting, it must take place within 10 business days of the formal complaint. Resolution is due within 5 business days of the final meeting. The office must send the decision in writing within 1 business day."
+        },
+        {
+          "p": "Request the Appeal Information Form (BLA Form 1) from schoolboard@bcps.k12.md.us. Send the signed form to AppealsAndHearings@bcps.k12.md.us with the decision date, evidence and the result you want."
+        },
+        {
+          "p": "For a state appeal, email stateboardappeals.msde@maryland.gov with the subject “Appeal to the Maryland State Board of Education.” Check the <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">signature, page and attachment rules</a> before filing."
+        }
+      ]
+    },
+    {
+      "title": "Raise wider concerns with elected officials",
+      "toc": "Board and elected officials",
+      "who": "City Board · Mayor · Maryland General Assembly",
+      "blocks": [
+        {
+          "p": "The <a href=\"https://www.baltimorecityschools.org/page/about-our-board\" rel=\"noopener\">Baltimore City Board of School Commissioners</a> includes two members elected citywide, nine appointed by the mayor and one elected by high school students. Contact the Board Office at schoolboard@bcps.k12.md.us about district practices, such as how schools follow up on repeated reports."
+        },
+        {
+          "p": "Keep an appeal before the Board in the formal process in step 5. Board Policy BLA restricts private contact about pending cases. For state policy questions, <a href=\"https://mgaleg.maryland.gov/mgawebsite/Members/District\" rel=\"noopener\">find your Maryland delegates and senator</a>."
+        }
+      ]
+    },
+    {
+      "title": "Use other reporting options",
+      "toc": "Civil rights, disability and safety",
+      "who": "Separate deadlines may apply while City Schools reviews your complaint",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Immediate danger.</strong> Call 911. For a nonemergency police report, contact the <a href=\"https://www.baltimorepolice.org/file-police-report\" rel=\"noopener\">Baltimore Police Telephone Reporting Unit</a> at 410-637-8875.",
+            "<strong>Staff misconduct at City Schools.</strong> For threats, harassment or unsafe conduct by an employee, call the <a href=\"https://www.baltimorecityschools.org/o/bcps/page/staff-investigations-unit\" rel=\"noopener\">City Schools Staff Investigations Unit</a> at 443-642-4935.",
+            "<strong>Discrimination by the school.</strong> Send a written complaint to the Maryland State Superintendent within 60 days of the last discriminatory act or when you learned of it, whichever was later. Use the <a href=\"https://msde.maryland.gov/nondiscrimination-education-procedure\" rel=\"noopener\">state complaint instructions and email address</a>.",
+            "<strong>Federal civil rights.</strong> For discrimination based on race, color, national origin, sex or disability, the usual deadline to file with the U.S. Department of Education’s Office for Civil Rights is 180 days from the last discriminatory act. <a href=\"https://www.baltimorecityschools.org/page/notice-of-nondiscrimination\" rel=\"noopener\">City Schools lists the federal contact</a> as OCR@ed.gov and 1-800-421-3481.",
+            "<strong>Special education.</strong> For a violation of the Individuals with Disabilities Education Act, <a href=\"https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern\" rel=\"noopener\">file a state complaint with Maryland</a> within one year of the violation and send City Schools a copy at the same time. Findings are generally due within 60 calendar days of receipt."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Request a safety transfer",
+      "toc": "Request a safety transfer",
+      "who": "Office of Enrollment, Choice and Transfers · Regulation JFC-RA",
+      "blocks": [
+        {
+          "p": "If staying at the school poses a significant risk of harm, City Schools can consider a documented safety transfer outside the usual window. The district asks families to try school and district intervention first."
+        },
+        {
+          "ul": [
+            "Keep your district complaint number. Ask the principal or assistant principal for a written report about the risk. JFC-RA calls for that report, a school police report or both.",
+            "Complete the <a href=\"https://aptg.co/j0ljT6\" rel=\"noopener\">Safety Transfer Request Form (PDF)</a> with the school administrator. Attach the reports and any supporting messages or meeting records. The <a href=\"https://www.baltimorecityschools.org/page/transfer-requests/\" rel=\"noopener\">transfer page</a> lists the regular application, identity and residency documents.",
+            "Submit the request to Enrollment, Choice and Transfers, 200 E. North Avenue, Room 106, Baltimore, MD 21202. Call 410-396-8600 or email Enrollment@bcps.k12.md.us to check the status.",
+            "The safety form and JFC-RA give no fixed decision date. If approved, expect a placement letter by email or post. If the district denies the transfer, use the complaint and appeal steps above."
+          ]
+        }
+      ]
+    }
+  ],
+  "laws": [
+    "Open <a href=\"https://www.baltimorecityschools.org/page/board-policies\" rel=\"noopener\">City Schools’ Board policies page</a> and follow “Policies and Administrative Regulations” to BoardDocs. Look for <strong>JICK-RA</strong>. Pages 7–11 cover safety planning, interviews, deadlines and follow-up. Page 12 addresses appeals.",
+    "<strong>KEA-RA</strong> covers formal complaints. <strong>BLA</strong> covers appeals of final CEO decisions. Ask the Board Office for BLA Form 1 if you cannot open the library.",
+    "<strong>JFC-RA</strong>, section I.O, covers documented safety transfers.",
+    "Maryland Education <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf\" rel=\"noopener\">§ 7-424.1</a> addresses bullying reports, protection against retaliation and family notification. <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf\" rel=\"noopener\">§ 4-205(c)</a> covers appeals to the local and state boards."
+  ],
+  "faq_heading": "Questions Baltimore City parents ask",
+  "faq": [
+    {
+      "q": "I already told the school. Do I need to file again?",
+      "a": "Staff must make sure the report is entered online, even if you reported it verbally. Ask the principal or Bullying Liaison for the date and confirmation number. If you have the number, <a href=\"https://sisb.bcps.k12.md.us:4431/Home/CheckStatus\" rel=\"noopener\">check the status here</a>. If the school cannot find it, you can <a href=\"https://sisb.bcps.k12.md.us:4431/Home/Submit\" rel=\"noopener\">submit the form yourself</a>."
+    },
+    {
+      "q": "Can I ask for a specific adult to help my child?",
+      "a": "Yes. Ask for a named adult, a backup and a place to find them. City Schools lists safety planning and escorts as possible supports. Ask for the arrangements in writing using the <a href=\"#safety-plan\">email in step 3</a>. The regulation does not promise a particular staff assignment or a written plan in every case."
+    },
+    {
+      "q": "What if my child has an IEP or a Section 504 plan?",
+      "a": "The principal or designee must consult the appropriate team members about supports. Ask the team to review whether bullying is affecting your child’s education and whether the plan needs to change."
+    },
+    {
+      "q": "What if it happens online?",
+      "a": "City Schools accepts reports of cyberbullying. The <a href=\"https://sisb.bcps.k12.md.us:4431/Home/Submit\" rel=\"noopener\">report form</a> accepts screenshots, messages and videos. Include the dates and describe how the incidents affect your child at school."
+    },
+    {
+      "q": "Is this the same reporting system as Baltimore County?",
+      "a": "Baltimore City Public Schools has its own system. For a school in Baltimore County Public Schools, use the <a href=\"/report-bullying/md/bcps-baltimore-county/\">Baltimore County reporting guide</a>."
+    }
+  ],
+  "sources": "Baltimore City Public Schools <a href=\"https://www.baltimorecityschools.org/page/addressing-bullying-harassment-and-sex-based-discrimination/\" rel=\"noopener\">bullying guidance</a>, <a href=\"https://www.baltimorecityschools.org/page/complaints/\" rel=\"noopener\">complaint process</a>, <a href=\"https://www.baltimorecityschools.org/page/board-policies\" rel=\"noopener\">Board policies and regulations</a>, <a href=\"https://www.baltimorecityschools.org/page/notice-of-nondiscrimination\" rel=\"noopener\">nondiscrimination notice</a> and <a href=\"https://www.baltimorecityschools.org/page/transfer-requests/\" rel=\"noopener\">transfer requirements</a>. Maryland State Department of Education <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">appeals</a> and <a href=\"https://msde.maryland.gov/media/22827\" rel=\"noopener\">special education procedures (PDF)</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>, <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCity_HS_2024%20TrendRpts/BaltimoreCity_HS_2024_InjuryandViolence.xls.xlsx\" rel=\"noopener\">Baltimore City</a> and <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx\" rel=\"noopener\">Maryland</a> high school workbooks (XLSX).",
+  "data": {
+    "question": "Is bullying in Baltimore City getting better or worse?",
+    "verdict": "The last two surveys show the same rate. About 1 in 8 Baltimore City high school students said they had been bullied on school property in the past year.",
+    "tiles": [
+      {
+        "label": "Most recent survey",
+        "value": "12.7%",
+        "detail": "in 2024–25, the same as in 2022–23"
+      },
+      {
+        "label": "Since 2013",
+        "value": "No clear trend",
+        "detail": "13.6% in 2013 and 12.7% in 2024–25. Maryland reports no significant change over that period."
+      },
+      {
+        "label": "Compared with Maryland",
+        "value": "3.2 points lower",
+        "detail": "12.7% in Baltimore City and 15.9% statewide in 2024–25"
+      }
+    ],
+    "chart_title": "Students who said they were bullied on school property in the past year",
+    "chart_subtitle": "High school students in Baltimore City and Maryland, 2013 to 2024–25",
+    "chart_source": "Maryland Department of Health, Youth Risk Behavior Survey. Students were asked about the past 12 months.",
+    "chart": {
+      "h": 280,
+      "xs": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2021.5,
+        2022.5,
+        2024.5
+      ],
+      "labels": [
+        "2013",
+        "2014",
+        "2016",
+        "2018",
+        "2021–22",
+        "2022–23",
+        "2024–25"
+      ],
+      "tickEvery": 1,
+      "ymax": 25,
+      "yticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "aria": "High school students reporting bullying on school property in the past year. Baltimore City was at 13.6% in 2013, 14.9% in 2021–22 and 12.7% in both 2022–23 and 2024–25. The latest Maryland rate was 15.9%.",
+      "series": [
+        {
+          "k": "BCPSS",
+          "me": 1,
+          "v": [
+            13.6,
+            13.4,
+            14.6,
+            13.7,
+            14.9,
+            12.7,
+            12.7
+          ]
+        },
+        {
+          "k": "Maryland",
+          "v": [
+            19.6,
+            17.7,
+            18.2,
+            16.7,
+            13.7,
+            14.2,
+            15.9
+          ]
+        }
+      ]
+    }
+  },
+  "facts": [
+    {
+      "claim": "City Schools links online reporting plus English and Spanish downloads, accepts cyberbullying reports and directs families dissatisfied with investigation or resolution to the CEO Ombudsman, 443-984-2020.",
+      "url": "https://www.baltimorecityschools.org/page/addressing-bullying-harassment-and-sex-based-discrimination/"
+    },
+    {
+      "claim": "The public summary says investigate within two school days and expect resolution information within two further school days. The table follows the more precise JICK-RA wording.",
+      "url": "https://www.baltimorecityschools.org/page/addressing-bullying-harassment-and-sex-based-discrimination/"
+    },
+    {
+      "claim": "English and Spanish submission options. The online Bullying, Harassment, or Intimidation Report asks for contact information, witnesses if known and accepts supporting files such as screenshots and videos.",
+      "url": "https://sisb.bcps.k12.md.us:4431/Home/Submit"
+    },
+    {
+      "claim": "Check Report Status takes the confirmation number without login. This is a bullying report lookup, separate from City Schools Connect.",
+      "url": "https://sisb.bcps.k12.md.us:4431/Home/CheckStatus"
+    },
+    {
+      "claim": "Section II: school-based Bullying Liaison assists families with reporting and monitors supportive measures.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.A–H: family or community members can report. Staff ensure a report is submitted and notify the principal. Staff must enter oral and paper reports online. Paper forms in main and counselor offices.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.E and M: online reports automatically go to principal, Schools Office and Department of Fair Practices and Compliance.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.G: when translation support is necessary, request within 48 hours of receiving the form and finish the investigation within 48 hours of the translated form coming back. Other deadlines remain the same.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.J–L: report an allegation against an administrator directly to Fair Practices and Compliance. A police delay must be temporary.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.N.1–6: offer supportive measures without waiting for the investigation to end. Safety planning, escorts, monitoring and contact restrictions are examples. Requested, reasonably available measures must be provided. Document the reason for declining to provide supports.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "III.N.4 and V.K: consult appropriate IEP or Section 504 team members regarding supports and review educational effects and possible changes if appropriate.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "V.C and E: separate interviews and review related reports. Investigation and investigation form due within 48 hours of submission of the reporting form, as soon as possible if law enforcement or exigent circumstances intervene.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "V.F: notify both families of the incident and procedures within 48 hours of report submission and of response and potential outcomes within 48 hours of investigation and form completion. Written follow-up is best practice.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "V.I, J and L: separate follow-ups within two weeks of conclusion, further check with victim four weeks later. Missed investigation timelines can be appealed under KEA, KEA-RA and BLA. Revised October 8, 2024.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DACUKZ7C81B7/%24file/Regulation%20JICK-RA%20-Procedures%20for%20Reporting%20Bullying%20Harassment%20or%20Intimidation%20of%20Students-%20FINAL-10.8.24.pdf"
+    },
+    {
+      "claim": "Unresolved school concerns: call 443-984-2000 for a reference number. For unacknowledged and unreviewed concerns after 48 hours use 443-984-2020 or ombudsman@bcps.k12.md.us. Ombudsman review, possible mediation, CEO, City Board, state.",
+      "url": "https://www.baltimorecityschools.org/page/complaints/"
+    },
+    {
+      "claim": "III.A–C: school-level efforts then City Schools Connect at 443-984-2000 for a service request tracking number. Contact the Ombudsman with it to initiate formal review. External governing board process comes first when applicable. No initial formal request period stated.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/8JJM2L5746AC/%24file/KEA%20-%20RA%20-%20Public%20Inquiries%20Concerns%20and%20Complaints%20FINAL.pdf"
+    },
+    {
+      "claim": "III.C.3: assigned office acknowledges in one business day, resolves, schedules or escalates within five business days. Meeting within 10 business days of complaint. Resolve within five business days of final meeting and communicate in writing within one business day of decision.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/8JJM2L5746AC/%24file/KEA%20-%20RA%20-%20Public%20Inquiries%20Concerns%20and%20Complaints%20FINAL.pdf"
+    },
+    {
+      "claim": "III.C.5–9: 15 business days to appeal in writing to Ombudsman from resolution or due date, 15 business days to decide. Written CEO appeal within 30 business days of written Ombudsman decision, decision in 30 calendar days from receipt. City Board within 30 calendar days.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/8JJM2L5746AC/%24file/KEA%20-%20RA%20-%20Public%20Inquiries%20Concerns%20and%20Complaints%20FINAL.pdf"
+    },
+    {
+      "claim": "Section 4-205 appeals: Board Appeal Information form with supporting documents within 30 days after notice of final written CEO/designee decision. Email accepted. Written order, no single overall decision period. Restrictions on one-sided communications pending a decision.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/BXTRV76F4129/%24file/BLA-%20Procedures%20in%20Appeals%20and%20Hearings%20Under%20%C2%A7%204-205%20of%20the%20Education%20Article%202020%20Final.pdf"
+    },
+    {
+      "claim": "BLA Form 1: signed Appeal Information Form for Board Office. Includes date, grounds, evidence and relief. Email AppealsAndHearings@bcps.k12.md.us.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/BXTRXT6F9820/%24file/BLA%20Form%201%20Final%20-%202020.pdf"
+    },
+    {
+      "claim": "State Board deadline 30 calendar days from written decision issue date, next business day for weekends or state legal holidays. Signed appeal, 15-page limit excluding attachments, numbered exhibits. Email stateboardappeals.msde@maryland.gov with subject Appeal to the Maryland State Board of Education. Local response or motion to dismiss within 20 days. No general final decision deadline listed.",
+      "url": "https://msde.maryland.gov/about/our-organization/state-board/appeals"
+    },
+    {
+      "claim": "Maryland Education 4-205(c)(3): written appeals to local and State Boards each within 30 days.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/4-205.pdf"
+    },
+    {
+      "claim": "Maryland Education 7-424.1: local policies based on model prohibiting retaliation, describing parent notice and reporting procedures.",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/7-424.1.pdf"
+    },
+    {
+      "claim": "Baltimore City Board of School Commissioners: mayor appoints nine, two elected citywide, one student elected by high school students.",
+      "url": "https://www.baltimorecityschools.org/page/about-our-board"
+    },
+    {
+      "claim": "Board policies and administrative regulations are accessed via BoardDocs. Board Office contact schoolboard@bcps.k12.md.us.",
+      "url": "https://www.baltimorecityschools.org/page/board-policies"
+    },
+    {
+      "claim": "Maryland General Assembly Find My Representatives lookup for state legislators.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+    },
+    {
+      "claim": "City Schools discrimination and Title IX office: 410-396-8542 and eeo-titleixcompliance@bcps.k12.md.us. Federal Office for Civil Rights: 1-800-421-3481, OCR@ed.gov.",
+      "url": "https://www.baltimorecityschools.org/page/notice-of-nondiscrimination"
+    },
+    {
+      "claim": "Staff Investigations Unit takes complaints of employee harassment, threats and safety issues at 443-642-4935.",
+      "url": "https://www.baltimorecityschools.org/o/bcps/page/staff-investigations-unit"
+    },
+    {
+      "claim": "Baltimore Police Department lists 911 for emergency and Telephone Reporting Unit 410-637-8875 for non-emergency reports.",
+      "url": "https://www.baltimorepolice.org/file-police-report"
+    },
+    {
+      "claim": "Maryland discrimination complaints: written submission to State Superintendent within 60 days of last discriminatory act or learning about it, whichever is later.",
+      "url": "https://msde.maryland.gov/nondiscrimination-education-procedure"
+    },
+    {
+      "claim": "U.S. Department of Education Office for Civil Rights accepts complaints regarding discrimination on covered grounds, normally within 180 days of the last act.",
+      "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+    },
+    {
+      "claim": "Maryland State Department of Education provides special education state complaint forms and instructions.",
+      "url": "https://msde.maryland.gov/about/our-organization/offices-divisions/office-teaching-and-learning/division-special-education/report-special-education-concern"
+    },
+    {
+      "claim": "IDEA complaints concern violations within one year before receipt. Copy to public agency at filing. Findings within 60 calendar days unless extended.",
+      "url": "https://msde.maryland.gov/media/22827"
+    },
+    {
+      "claim": "Enrollment 410-396-8600 and Enrollment@bcps.k12.md.us. Transfer application, identity and address documentation, and safety addendum. Links Safety Transfer Request (English). The transfer FAQ says placement letters arrive by email or postal mail.",
+      "url": "https://www.baltimorecityschools.org/page/transfer-requests/"
+    },
+    {
+      "claim": "City Schools safety checklist: seek school and district help, obtain a tracking number, submit request with administrator input and evidence to Office of Enrollment, Choice and Transfers, 200 E North Ave Room 106, Baltimore MD 21202. No decision period stated.",
+      "url": "https://aptg.co/j0ljT6"
+    },
+    {
+      "claim": "I.O.1: documented safety transfer for significant risk may be considered outside transfer windows. School police report and/or written report from principal or assistant principal required. Section I.R allows KEA and BLA appeal. No fixed safety decision deadline stated.",
+      "url": "https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/9XS6WL054852/%24file/JFC%20-%20RA%20-%20Intra-District%20Student%20Transfer%20FINAL%202015.pdf"
+    },
+    {
+      "claim": "Maryland Department of Health 2024–25 YRBS/YTS, jurisdiction and state high school data.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx"
+    },
+    {
+      "claim": "Baltimore City high school workbook, BULLY Total, 2013, 2014, 2016, 2018, 2021, 2022, 2024: 13.6, 13.4, 14.6, 13.7, 14.9, 12.7, 12.7%. No Change for both 2022–24 and 2013–24.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/BaltimoreCity_HS_2024%20TrendRpts/BaltimoreCity_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "Maryland high school workbook BULLY Total, same columns: 19.6, 17.7, 18.2, 16.7, 13.7, 14.2, 15.9%.",
+      "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/State/Maryland_HS_2024_InjuryandViolence.xlsx"
+    },
+    {
+      "claim": "2026 unified school district Gazetteer: Baltimore City Public Schools, GEOID 2400090, 39.300061, -76.610518.",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_unsd_national.zip"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "The 2024 City Schools regulation uses hours. The public summary uses school days. The guide explains both and uses the regulation in the table. Recheck KEA when the district posts revisions.",
+    "BoardDocs and ED.gov restricted direct automated access. Read the official indexed documents. Public links use the City Schools policy library, Board Office and civil rights contact page. Keep the appeal form name and recipient visible even if BoardDocs is unavailable.",
+    "The CDC local BA series stops at 2017. Use matched Maryland Department of Health city and state workbooks through 2024–25, consistent with other Maryland guides."
+  ]
+}

@@ -12,6 +12,7 @@ window.OUTSIDE_SUPPORT_GUIDES = {
   "/report-bullying/ma/bps-boston/": "bps-boston",
   "/report-bullying/md/aacps-anne-arundel-county/": "aacps",
   "/report-bullying/md/bcps-baltimore-county/": "bcps-baltimore-county",
+  "/report-bullying/md/bcpss-baltimore-city/": "bcpss-baltimore-city",
   "/report-bullying/md/mcps-montgomery-county/": "mcps",
   "/report-bullying/md/pgcps-prince-georges-county/": "pgcps",
   "/report-bullying/nj/nps-newark/": "nps-newark",

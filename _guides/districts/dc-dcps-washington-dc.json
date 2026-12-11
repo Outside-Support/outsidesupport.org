@@ -26,11 +26,11 @@
     "body": "Anyone can report, and you can stay anonymous. Under DCPS policy the principal must start investigating within 1 day and finish within 30 days. If you disagree with the outcome, DC law gives you 30 days to appeal.",
     "buttons": [
       {
-        "label": "Report form (policy PDF, Appendix B)",
+        "label": "DCPS bullying form (PDF, Appendix B)",
         "href": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf"
       },
       {
-        "label": "CARE Team online form",
+        "label": "CARE Team grievance form",
         "href": "https://dcps.dc.gov/page/grievance-form"
       }
     ],

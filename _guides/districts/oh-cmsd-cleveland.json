@@ -27,7 +27,7 @@
     "body": "Anyone can report, and you can stay anonymous. The principal must tell the parents involved, investigate and record a decision. Neither CMSD policy nor Ohio law sets a deadline.",
     "buttons": [
       {
-        "label": "Report through Anonymous Alerts",
+        "label": "Bullying tip via Anonymous Alerts",
         "href": "https://www.anonymousalerts.com/clevelandmetrosd/default.aspx"
       },
       {
@@ -36,7 +36,7 @@
       }
     ],
     "escalate_label": "Already reported? Escalate",
-    "note": "CMSD has no bullying report form; email the principal. Safety hotline: 216-838-SAFE (7233). Rules: <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">Board Policy JFCF</a>."
+    "note": "CMSD has no bullying report form; email the principal. Safety hotline: 216-838-SAFE (7233). Rules: <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">CMSD bullying policy JFCF</a>."
   },
   "steps_heading": "The CMSD escalation path",
   "steps": [

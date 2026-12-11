@@ -24,16 +24,16 @@
     "body": "Anyone can file it: a student, a parent, a relative, a bystander. Once it's filed, the principal has to start investigating within two days and, under Board policy, contact you within 48 hours.",
     "buttons": [
       {
-        "label": "File the form online",
+        "label": "File an MCPS bullying report",
         "href": "https://docs.google.com/forms/d/e/1FAIpQLSerLEN1O5vLbPZPiUN6VXVWFwEFVveSKPD_cODXYrkcsIPMwQ/viewform"
       },
       {
-        "label": "PDF version",
+        "label": "MCPS bullying form 230-35 (PDF)",
         "href": "https://ww2.montgomeryschoolsmd.org/departments/forms/pdf/230-35.pdf"
       }
     ],
     "escalate_label": "Already filed? Escalate",
-    "note": "Also in Spanish, French, Vietnamese, Chinese, Korean, Amharic and Portuguese on the <a href=\"https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=230-35&amp;catID=1&amp;subCatId=44\" rel=\"noopener\">MCPS form page</a>."
+    "note": "Also in Spanish, French, Vietnamese, Chinese, Korean, Amharic and Portuguese on the <a href=\"https://ww2.montgomeryschoolsmd.org/departments/forms/detail.aspx?formNumber=230-35&amp;catID=1&amp;subCatId=44\" rel=\"noopener\">MCPS Form 230-35 page</a>."
   },
   "steps_heading": "The MCPS escalation path",
   "steps": [

@@ -26,11 +26,11 @@
     "body": "Anyone can report, at any time, and you can do it anonymously. The investigation has to be finished within 7 school days, and you get the outcome in a written determination letter.",
     "buttons": [
       {
-        "label": "Report online",
+        "label": "Report bullying online",
         "href": "https://sdp.guardianconduct.com/incident-reporting?incident_type=Report%20Student%20Bullying%2C%20Harassment%2FDiscrimination%2C%20Retaliation"
       },
       {
-        "label": "District bullying page",
+        "label": "Philadelphia bullying resources",
         "href": "https://www.philasd.org/studentrights/bhd/"
       }
     ],

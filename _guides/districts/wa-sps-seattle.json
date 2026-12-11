@@ -26,16 +26,16 @@
     "body": "Anyone can report, verbally or in writing, and you can stay anonymous. The school has to tell families within 2 school days, generally finish investigating within 5 school days, and give you the result within 2 school days after that.",
     "buttons": [
       {
-        "label": "HIB reporting form (PDF)",
+        "label": "SPS bullying report form (PDF)",
         "href": "https://www.seattleschools.org/wp-content/uploads/2023/02/HIB-Incident-Reporting-English-ADA.pdf"
       },
       {
-        "label": "Discrimination complaint",
+        "label": "SPS discrimination complaints",
         "href": "https://www.seattleschools.org/resources/discrimination-complaint/"
       }
     ],
     "escalate_label": "Already reported? Escalate",
-    "note": "Or email oscr@seattleschools.org or call the HIB Compliance Officer at 206-252-0306. The form comes in 10 languages on the <a href=\"https://www.seattleschools.org/departments/student-civil-rights/hib/\" rel=\"noopener\">SPS HIB page</a>."
+    "note": "Or email oscr@seattleschools.org or call the HIB Compliance Officer at 206-252-0306. The form comes in 10 languages on the <a href=\"https://www.seattleschools.org/departments/student-civil-rights/hib/\" rel=\"noopener\">SPS bullying and harassment page</a>."
   },
   "steps_heading": "The SPS escalation path",
   "steps": [

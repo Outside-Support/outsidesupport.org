@@ -25,11 +25,11 @@
     "body": "Anyone can file it, including a student, a parent, a close adult relative, school staff or a bystander. It goes straight to the principal, who has to start investigating within two school days.",
     "buttons": [
       {
-        "label": "File the form online",
+        "label": "File an AACPS bullying report",
         "href": "https://secure.aacps.org/webapps/SEFP/OSOS"
       },
       {
-        "label": "En español",
+        "label": "Reportar acoso escolar en español",
         "href": "https://secure.aacps.org/webapps/SEFP/es-ES/OSOS"
       }
     ],

@@ -26,16 +26,16 @@
     "body": "Give the form to your school's anti-bullying specialist or the principal. The school must start investigating within 1 school day and finish within 10 school days, and you get the results in writing.",
     "buttons": [
       {
-        "label": "HIB 338 form (PDF)",
+        "label": "NJ bullying form (HIB 338, PDF)",
         "href": "https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf"
       },
       {
-        "label": "Find your school's specialist",
+        "label": "Find your school's anti-bullying specialist",
         "href": "https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/"
       }
     ],
     "escalate_label": "Already reported? Escalate",
-    "note": "The form is in Spanish, Portuguese, Haitian Creole, Arabic and other languages on the <a href=\"https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml\" rel=\"noopener\">state HIB page for families</a>. NPS harassment, intimidation and bullying office: 862-810-8180."
+    "note": "The form is in Spanish, Portuguese, Haitian Creole, Arabic and other languages on the <a href=\"https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml\" rel=\"noopener\">New Jersey HIB page for families</a>. NPS harassment, intimidation and bullying office: 862-810-8180."
   },
   "steps_heading": "The Newark Public Schools escalation path",
   "steps": [

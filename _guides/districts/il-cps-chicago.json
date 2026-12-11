@@ -26,11 +26,11 @@
     "body": "Anyone can report, and you can stay anonymous. The school has to tell you about the report within 24 hours, finish investigating within 10 school days, and tell you the outcome in writing.",
     "buttons": [
       {
-        "label": "Reporting form (PDF)",
+        "label": "CPS bullying report form (PDF)",
         "href": "https://www.cps.edu/contentassets/1b7c66e86c6a440a80da54bc33871e91/attachement_a.pdf"
       },
       {
-        "label": "Discrimination or bias: OSP form",
+        "label": "Report discrimination or bias to OSP",
         "href": "https://cps.guardianconduct.com/incident-reporting"
       }
     ],

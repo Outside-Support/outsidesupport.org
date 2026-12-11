@@ -26,11 +26,11 @@
     "body": "Anyone can file it: a student, a parent, a close adult relative, a bystander. Once it's filed, the school has to start investigating within 2 business days and tell the target's parent within 3.",
     "buttons": [
       {
-        "label": "File the form online",
+        "label": "File a BCPS bullying report",
         "href": "https://forms.office.com/r/KabALBAZz3"
       },
       {
-        "label": "PDF version",
+        "label": "BCPS bullying report form (PDF)",
         "href": "https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/Bullying%20Reporting%20Form%20MSDE%202024-2025.pdf"
       }
     ],

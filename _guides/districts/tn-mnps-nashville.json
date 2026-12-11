@@ -27,11 +27,11 @@
     "body": "Choose the report type \"Student Discrimination/Harassment/Bullying\". You can stay anonymous. The principal has to start investigating within 48 hours and finish within 20 calendar days.",
     "buttons": [
       {
-        "label": "Incident Reporting Form",
+        "label": "Report bullying to MNPS online",
         "href": "https://mnps.guardianconduct.com/incident-reporting"
       },
       {
-        "label": "MNPS reporting procedure (PDF)",
+        "label": "MNPS bullying procedures (PDF)",
         "href": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
       }
     ],

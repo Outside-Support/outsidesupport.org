@@ -25,16 +25,16 @@
     "body": "You or your child can report to a teacher, counselor or the principal. Board policy says the principal must tell the victim's parent within 24 hours and should finish the investigation within 10 district business days.",
     "buttons": [
       {
-        "label": "Student complaint form (PDF)",
+        "label": "HISD student complaint form (PDF)",
         "href": "https://resources.finalsite.net/images/v1749319403/houstonisdorg/dcvs0ca9iatidsjsccsw/sexualharrasment_datingviolencecomplaintform.pdf"
       },
       {
-        "label": "Report anonymously",
+        "label": "Report bullying anonymously",
         "href": "https://www.p3campus.com/tipform.aspx?ID=3000&HF=1&Logo=0&X=1&H=0"
       }
     ],
     "escalate_label": "Already reported? Escalate",
-    "note": "The rules are HISD Board Policy <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FFI\" rel=\"noopener\">FFI(LOCAL)</a>. Anonymous reports also go to the Say Something line, 1-844-5-SAYNOW, and are sent on to the campus."
+    "note": "The rules are HISD Board Policy <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FFI\" rel=\"noopener\">FFI(LOCAL) on bullying</a>. Anonymous reports also go to the Say Something line, 1-844-5-SAYNOW, and are sent on to the campus."
   },
   "steps_heading": "The HISD escalation path",
   "steps": [

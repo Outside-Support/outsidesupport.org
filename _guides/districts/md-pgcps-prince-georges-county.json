@@ -25,11 +25,11 @@
     "body": "Students, parents, staff and community members can file it. It is emailed to you and the principal, and the school must investigate within two school days.",
     "buttons": [
       {
-        "label": "File the form online",
+        "label": "File a PGCPS bullying report",
         "href": "https://stopbullying.pgcps.org/"
       },
       {
-        "label": "The rules (AP 5143, PDF)",
+        "label": "Bullying rules (AP 5143, PDF)",
         "href": "https://www.pgcps.org/globalassets/offices/gov-relations-compliance-procedures/docs---ograc/administrative-procedures/5000/administrative-procedure-5143---bullying-harassment-or-intimidation.pdf"
       }
     ],

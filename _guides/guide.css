@@ -139,7 +139,7 @@ a,td,li,p,pre{overflow-wrap:break-word}
   .quick{padding:1.1rem 1rem;border-left-width:4px}
   .quick h2{font-size:1.2rem}
   .btns{flex-direction:column}
-  .btns .btn{justify-content:center;text-align:center}
+  .btns .btn{justify-content:center;text-align:center;text-wrap:balance}
   .layout{margin-top:1.8rem}
   section{margin-bottom:2.3rem}
   .step{padding:0 0 1rem}

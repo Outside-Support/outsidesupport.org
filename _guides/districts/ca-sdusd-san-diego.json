@@ -26,11 +26,11 @@
     "body": "Anyone can use the online form, and you can stay anonymous. It goes straight to the principal, who must send you a summary of findings and actions within 10 calendar days.",
     "buttons": [
       {
-        "label": "Online bullying report form",
+        "label": "Report bullying by a student",
         "href": "https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d"
       },
       {
-        "label": "Bullying by staff: Guardian report",
+        "label": "Report bullying by staff (Guardian)",
         "href": "https://sdusd.guardianconduct.com/incident-reporting?incident_type=General%20Concern"
       }
     ],

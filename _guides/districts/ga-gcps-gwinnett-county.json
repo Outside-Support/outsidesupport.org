@@ -26,11 +26,11 @@
     "body": "Email the assistant principal or principal, or use the anonymous GCPS Tips line. Georgia law makes the school investigate promptly, but GCPS publishes no deadline in days.",
     "buttons": [
       {
-        "label": "Anonymous tip (GCPS Tips)",
+        "label": "Send an anonymous tip to GCPS",
         "href": "https://www.p3campus.com/tipform.aspx?ID=5105"
       },
       {
-        "label": "GCPS bullying page",
+        "label": "How GCPS handles bullying",
         "href": "https://www.gcpsk12.org/schools/safety-and-security/bullying"
       }
     ],

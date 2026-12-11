@@ -26,16 +26,16 @@
     "body": "Anyone can report, and you can do it anonymously. The school has to tell you about the report within 2 school days and give you a written decision within 10.",
     "buttons": [
       {
-        "label": "Report online",
+        "label": "Report bullying online",
         "href": "https://www.nycenet.edu/bullyingreporting"
       },
       {
-        "label": "Paper form (PDF)",
+        "label": "NYC bullying report form (PDF)",
         "href": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/a-832-reporting-form.pdf?sfvrsn=43ca4491_8"
       }
     ],
     "escalate_label": "Already reported? Escalate",
-    "note": "The paper form is in 10 languages on the <a href=\"https://www.schools.nyc.gov/school-life/school-environment/respect-for-all\" rel=\"noopener\">Respect for All page</a>. By phone: 718-935-2288, Monday to Friday, 8am to 6pm."
+    "note": "The paper form is in 10 languages on the <a href=\"https://www.schools.nyc.gov/school-life/school-environment/respect-for-all\" rel=\"noopener\">NYC Respect for All page</a>. By phone: 718-935-2288, Monday to Friday, 8am to 6pm."
   },
   "steps_heading": "The NYC schools escalation path",
   "steps": [

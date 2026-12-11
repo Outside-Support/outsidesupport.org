@@ -82,7 +82,7 @@
               ],
               [
                 "Start investigating",
-                "2 business days after the form"
+                "2 business days after the form (Rule 5580; the 2024-25 BCPS pamphlet says 5 school days)"
               ],
               [
                 "Enter the report in the student information system",
@@ -229,12 +229,12 @@
   ],
   "data": {
     "question": "Is bullying in BCPS getting better or worse?",
-    "verdict": "Better than in 2013. Up a little since the 2021-22 low, though the state rates the latest rise as not significant. About 1 in 7 Baltimore County high schoolers say they were bullied at school in the past year, fewer than statewide.",
+    "verdict": "Better than in 2013. Up a little since the 2021–22 low, though the state rates the latest rise as not significant. About 1 in 7 Baltimore County high schoolers say they were bullied at school in the past year, fewer than statewide.",
     "tiles": [
       {
         "label": "Last two years",
         "value": "↑ to 13.7%",
-        "detail": "of high schoolers say they were bullied at school, up from 12.5%, a change the state rates as not significant. The 10.7% in 2021-22 was a pandemic-year low"
+        "detail": "of high schoolers say they were bullied at school, up from 12.5%, a change the state rates as not significant. The 10.7% in 2021–22 was a pandemic-year low"
       },
       {
         "label": "Last ten years",
@@ -340,10 +340,13 @@
   ],
   "sources": "BCPS <a href=\"https://www.bcps.org/parents/bullying_information\" rel=\"noopener\">bullying page</a>, Policy 5580, Rule 5580, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI-Flowchart.pdf\" rel=\"noopener\">BHI flowchart</a>, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/SchoolSafety/BHI/BHI%20Pamphlet%202024-2025.pdf\" rel=\"noopener\">2024-25 BHI pamphlet</a>, Policy 8340, the Questions and Answers on Appeals and Hearings, Rule 5140, the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/System/DOS%20-%20Zone%20Chart.pdf\" rel=\"noopener\">2026-27 zone chart</a>, the <a href=\"https://www.bcps.org/students/safety\" rel=\"noopener\">school safety page</a>, the <a href=\"https://www.bcps.org/dos/department_of_school_safety/title_i_x/\" rel=\"noopener\">Title IX page</a>, the <a href=\"https://www.bcps.org/board_of_education/board_members\" rel=\"noopener\">Board members</a> and <a href=\"https://www.bcps.org/board_of_education/participation_by_the_public\" rel=\"noopener\">public participation</a> pages, and the <a href=\"https://www.bcps.org/UserFiles/Servers/Server_2744/File/Students/StudentHandbook/StudentHandbook.pdf\" rel=\"noopener\">2026-27 Student Handbook</a>. Md. Education <a href=\"https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/3-2B-01.pdf\" rel=\"noopener\">§ 3-2B-01</a>. Maryland State Board of Education <a href=\"https://msde.maryland.gov/stateboard/pages/appeals.aspx\" rel=\"noopener\">appeals page</a>. MSDE <a href=\"https://msde.maryland.gov/nondiscrimination-education-procedure\" rel=\"noopener\">Nondiscrimination in Education Procedure</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "Investigation start: Rule 5580 (effective 2022) says 2 business days; the BCPS flowchart (July 2022) and the 2024-25 pamphlet say 5. The page uses the rule.",
-    "No BCPS page describes how a parent gets an appealable decision on a bullying complaint. Policy 8340 and § 4-205(c) require a Superintendent or designee decision; asking the Chief of Schools for one is the page's own suggestion and is worded as such.",
-    "No official lookup for Board of Education districts was found. The County Council moved to nine districts in 2026 while the Board still has seven, so the council map is not used.",
-    "Chart labels 2021-22 and 2022-23: the MDH workbook columns say 2021 and 2022; the school-year spans were not confirmed on an MDH page."
+    "Investigation start: Rule 5580 (revised 05/17/22, still the attachment on the Diligent policy page, rechecked 2026-12-11) says 2 business days; the BCPS flowchart (July 2022) and the 2024-25 pamphlet (still the one linked from the bullying page) say 5. The page shows both. Ask the Department of School Safety (443-809-4360): does a bullying investigation have to start within 2 business days (Rule 5580) or 5 school days (pamphlet)?",
+    "No BCPS page describes how a parent gets an appealable decision on a bullying complaint. Policy 8340 and § 4-205(c) require a Superintendent or designee decision; asking the Chief of Schools for one is the page's own suggestion and is worded as such. Ask the Chief of Schools office (443-809-3172): who issues the Superintendent's-designee decision on a bullying complaint that can be appealed to the Board under Policy 8340?"
+  ],
+  "notes": [
+    "No official lookup for Board of Education districts was found (BCPS Board pages have no map or lookup, rechecked 2026-12-11). The County Council moved to nine districts in 2026 while the Board still has seven, so the council map is not used; the page links the Board members page, which lists each member's district.",
+    "Chart labels settled: MDH calls the cycles the 2021-2022 and 2022-2023 Maryland YRBS/YTS (conducted fall 2021 and fall 2022), which are the workbook columns 2021 and 2022. MDH also calls the 2018 cycle '2018-19' in its 2021-22 data overview; the chart keeps 2013, 2014, 2016 and 2018 as single years.",
+    "Maryland Commission on Civil Rights: 2026 HB 649 (MCCR enforcement of discrimination in education) did not pass; last action Senate hearing 4/01/2026. MCCR has no schools jurisdiction and is not on the page."
   ],
   "facts": [
     {
@@ -609,6 +612,18 @@
     {
       "claim": "Maryland YRBS 2024-25 data page (jurisdiction and state workbooks).",
       "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx"
+    },
+    {
+      "claim": "MDH calls the survey cycles the 2021-2022 Maryland YRBS/YTS (conducted fall 2021) and the 2022-2023 Maryland YRBS/YTS (conducted fall 2022); these are the workbook columns 2021 and 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2021-2022-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
+    },
+    {
+      "claim": "MDH: 2022-2023 Maryland YRBS/YTS conducted in fall 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2022-2023-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
+    },
+    {
+      "claim": "BCPS bullying page still links the 2024-2025 BHI pamphlet and the July 2022 flowchart.",
+      "url": "https://www.bcps.org/parents/bullying_information"
     }
   ]
 }

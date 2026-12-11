@@ -333,8 +333,11 @@
     }
   ],
   "sources": "MCPS <a href=\"https://www.montgomeryschoolsmd.org/info/bullying/index.aspx\" rel=\"noopener\">bullying page</a>, Policy JHF, Regulations JHF-RA and KLA-RA, Policy BLB, the <a href=\"https://www.montgomeryschoolsmd.org/siteassets/district/compliance/fy27-student-bullying-quick-reference.pdf\" rel=\"noopener\">FY27 bullying quick reference</a>, <a href=\"https://www.montgomeryschoolsmd.org/departments/appeals\" rel=\"noopener\">Division of Appeals</a> and the 2026–27 COSA booklet. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. State Board of Education <a href=\"https://msde.maryland.gov/stateboard/Documents/legalopinions/2025/05/E.CandM.K.-I-.Op.No.25-21-A.pdf\" rel=\"noopener\">Opinion No. 25-21</a>. U.S. Department of Education Office for Civil Rights.",
-  "unverified": [
-    "Parent-contact deadline: Policy JHF (2022) says 48 hours, Regulation JHF-RA (2018) says three days. The page shows both and leads with 48 hours."
+  "unverified": [],
+  "notes": [
+    "Parent-contact deadline: Policy JHF (amended 2022, Board-adopted) says 48 hours; Regulation JHF-RA (revised 2018, not updated since) says three days. The FY27 bullying quick reference still points principals to JHF-RA and sets no contact deadline of its own. The newer Board policy governs; the page leads with 48 hours and notes the regulation.",
+    "Chart labels: MDH calls the cycles the 2021-2022 and 2022-2023 Maryland YRBS/YTS (conducted fall 2021 and fall 2022), matching the 2021–22 and 2022–23 labels.",
+    "Maryland Commission on Civil Rights: 2026 HB 649 (MCCR enforcement of discrimination in education) did not pass; last action Senate hearing 4/01/2026. Not on the page."
   ],
   "facts": [
     {
@@ -520,6 +523,18 @@
     {
       "claim": "Maryland Legal Aid Montgomery County office, Rockville, 240-314-0373",
       "url": "https://www.mdlab.org/contact-us/"
+    },
+    {
+      "claim": "FY27 bullying quick reference: principal/designee must comply with Regulation JHF-RA; parents contacted within 24 hours of completing the investigation.",
+      "url": "https://www.montgomeryschoolsmd.org/siteassets/district/compliance/fy27-student-bullying-quick-reference.pdf"
+    },
+    {
+      "claim": "MDH calls the survey cycles the 2021-2022 Maryland YRBS/YTS (conducted fall 2021) and the 2022-2023 Maryland YRBS/YTS (conducted fall 2022); these are the workbook columns 2021 and 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2021-2022-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
+    },
+    {
+      "claim": "MDH: 2022-2023 Maryland YRBS/YTS conducted in fall 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2022-2023-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
     }
   ]
 }

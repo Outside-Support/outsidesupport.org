@@ -375,9 +375,12 @@
   ],
   "sources": "SPS <a href=\"https://www.seattleschools.org/departments/student-civil-rights/hib/\" rel=\"noopener\">HIB page</a>, <a href=\"https://www.seattleschools.org/about/our-schools-protect-students-from-hib/\" rel=\"noopener\">HIB notice to families</a>, Policy 3207 and Procedure 3207SP, <a href=\"https://www.seattleschools.org/resources/discrimination-complaint/\" rel=\"noopener\">discrimination complaint page</a>, <a href=\"https://www.seattleschools.org/enroll/find-your-school/school-assignment/\" rel=\"noopener\">school assignment page</a> and <a href=\"https://www.seattleschools.org/about/school-board/\" rel=\"noopener\">School Board</a> pages. OSPI <a href=\"https://ospi.k12.wa.us/student-success/health-safety/school-safety-center/harassment-intimidation-and-bullying-hib\" rel=\"noopener\">HIB page</a> and <a href=\"https://ospi.k12.wa.us/policy-funding/equity-and-civil-rights/complaints-and-concerns-about-discrimination\" rel=\"noopener\">discrimination complaint page</a>. <a href=\"https://app.leg.wa.gov/RCW/default.aspx?cite=28A.600.477\" rel=\"noopener\">RCW 28A.600.477</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "SPS pages disagree on the second HIB appeal. Procedure 3207SP (revised April 2024, the version linked from the SPS policy page) sends it to the Superintendent or designee through OSCR and makes that decision final. The SPS HIB department page says the second appeal goes to a \"Disciplinary Appeal Council\", and the HIB notice to families says the superintendent and then the school board. OSPI's HIB page describes the state model, which ends with a school board appeal. The table follows 3207SP and the text tells parents to ask OSCR about a Board appeal.",
-    "SPS discrimination sources differ on who decides the appeal. Superintendent Procedure 3210SP (revised November 2025) sends it to the School Board, filed with the Superintendent as Board secretary, with a hearing examiner and a Board decision in 30 calendar days. The July 2026 SPS complaint procedure sheet calls it an appeal to the Superintendent. The HIB notice says the process will be updated for 2026-27 under ESHB 1296; no newer procedure was found. The page follows 3210SP; deadlines are the same in both.",
-    "The Human Rights Commission 6-month deadline is from its public accommodation page, which lists schools as covered; it does not say how it applies to public school students."
+    "SPS pages disagree on the second HIB appeal. Procedure 3207SP (approved April 3, 2024, still the version on the SPS policy page in December 2026) sends it to the Superintendent or designee through OSCR and makes that decision final. The SPS HIB department page says a \"Disciplinary Appeal Council\", and the HIB notice to families says the superintendent and then the school board. State rule WAC 392-405 only requires a published policy, form and compliance officer contact; it sets no appeal levels. The table follows 3207SP and the text tells parents to ask OSCR about a Board appeal. Question: after the Superintendent's (or designee's) HIB appeal decision, can a family appeal to the School Board, and by when? Ask OSCR, oscr@seattleschools.org or 206-252-0306."
+  ],
+  "notes": [
+    "No 2026-27 revision of 3207SP or 3210SP was found: the SPS policy pages (checked December 11, 2026) still link the April 2024 3207SP and the November 24, 2025 3210SP.",
+    "Discrimination appeal: the July 2026 SPS complaint procedure sheet calls it an appeal to the Superintendent, but 3210SP and WAC 392-190-070 (amended effective August 22, 2026) send it to the School Board or a Board designee. The page follows 3210SP and the WAC.",
+    "The Human Rights Commission pages do not describe how complaints about public schools are handled; the page relies on RCW 49.60.040 (educational institutions are public accommodations) and RCW 49.60.230 (six months)."
   ],
   "facts": [
     {
@@ -599,6 +602,38 @@
     {
       "claim": "HIB Incident Reporting Form available in 10 languages (English, Amharic, Arabic, Chinese, Oromo, Somali, Spanish, Tagalog, Tigrigna, Vietnamese).",
       "url": "https://www.seattleschools.org/departments/student-civil-rights/hib/"
+    },
+    {
+      "claim": "WAC 392-190-070 (WSR 26-15-128, effective 8/22/26): district complaint procedure must allow appeal of the superintendent's decision to the school board or a board designee; appeal deadline no less than 10 calendar days; written appeal decision within 30 calendar days.",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-190-070"
+    },
+    {
+      "claim": "WAC 392-190-075: complaint to OSPI must be received within 20 calendar days after the district's written appeal decision.",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-190-075"
+    },
+    {
+      "claim": "WAC 392-190-065: complaint filing deadline no less than one year; district investigates and responds in writing within 30 calendar days.",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-190-065"
+    },
+    {
+      "claim": "Superintendent Procedure 3210SP: appeal to the School Board by written notice to the Superintendent as Board secretary within 10 days; hearing examiner; Board decision within 30 days; revisions list November 24, 2025 as latest.",
+      "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/3210SP.pdf"
+    },
+    {
+      "claim": "WAC 392-405-020 requires districts to publish their HIB policy and procedure, an incident reporting form and compliance officer contact; it sets no appeal levels.",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-405-020"
+    },
+    {
+      "claim": "RCW 49.60.230(2): complaints to the Human Rights Commission must be filed within six months after the alleged act of discrimination (longer only for real estate, pregnancy and whistleblower cases).",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=49.60.230"
+    },
+    {
+      "claim": "RCW 49.60.040: places of public accommodation include any public library or educational institution.",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=49.60.040"
+    },
+    {
+      "claim": "Human Rights Commission public accommodation brochure: schools are places of public accommodation; complaints under RCW 49.60 within six months; 1-800-233-3247.",
+      "url": "https://www.hum.wa.gov/sites/default/files/public/publications/GeneralPABrochure/PA%20Brochure_English_Current.pdf"
     }
   ]
 }

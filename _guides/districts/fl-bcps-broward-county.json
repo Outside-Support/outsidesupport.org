@@ -258,7 +258,10 @@
   ],
   "sources": "BCPS <a href=\"https://www.browardschools.com/bcps-departments/school-culture-student-support/new-violence-prevention/anti-bullying\" rel=\"noopener\">anti-bullying page</a>, Policies 5900 and 5090, the Bullying/Harassment Complaint Form, <a href=\"https://www.browardschools.com/bcps-departments/safety-security-and-emergency-preparedness/department-of-safety-security/report-a-safety-or-security-tip\" rel=\"noopener\">safety tip page</a>, <a href=\"https://www.browardschools.com/directory/regional-superintendents-and-assistant-superintendent-offices\" rel=\"noopener\">regional offices</a>, <a href=\"https://www.browardschools.com/bcps-departments/human-resources/labor-relations/equal-educational-opportunities/student-harassment\" rel=\"noopener\">Equal Educational Opportunities</a>, <a href=\"https://www.browardschools.com/bcps-departments/exceptional-student-education/dispute-resolution-and-compliance-services\" rel=\"noopener\">ESE Dispute Resolution</a> and <a href=\"https://www.browardschools.com/school-board\" rel=\"noopener\">School Board</a> pages. Broward Supervisor of Elections. Florida Statutes §§ 1006.147 and 1002.40, Florida Constitution Article IX. Florida Department of Education <a href=\"https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/\" rel=\"noopener\">Hope Scholarship</a> and ESE dispute resolution pages. U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "Policy 5090's Right to Appeal section is written around discipline appeals (\"within five school days from the initial disciplinary notification\"). Policy 5900 sends bullying-finding appeals to it, so the page counts the victim's 5 school days from the written bullying decision."
+    "Policy 5090's Section X (current version, last amended 6/9/26) still counts the 5 school days \"from the initial disciplinary notification\", although its heading covers bullying grievances and Policy 5900 sends bullying-finding appeals to it. The page counts the parent's 5 school days from the written bullying decision, the earliest possible start. Question: \"When a parent appeals a Policy 5900 bullying finding, do the 5 school days to request a Level 1 appeal run from the date of the written bullying decision?\" Ask: School Culture and Student Supports, 754-321-1655."
+  ],
+  "notes": [
+    "browardschools.com resource-manager links return 403 to scripts; they redirect to resources.finalsite.net PDFs, which load with curl."
   ],
   "facts": [
     {
@@ -452,6 +455,10 @@
     {
       "claim": "Code of Student Conduct Section X covers appeals and grievance procedures for discrimination, bullying and harassment offenses: Level 1 principal, Level 2 Regional Superintendent's Office, Level 3 Superintendent's Office (final).",
       "url": "https://www.browardschools.com/fs/resource-manager/view/6c2718ee-f194-4d63-89c7-f512199a2ebe"
+    },
+    {
+      "claim": "Policy 5090 Section X, Right to Appeal Disciplinary Infractions and Administrative Consequences, Grievance Procedures for Discrimination, Bullying and/or Harassment Offenses: request within five school days from the initial disciplinary notification; history shows last amendment 6/9/26.",
+      "url": "https://resources.finalsite.net/images/v1786386251/browardschoolscom/w4glka5obozygih9ana9/5090_Final_1.pdf"
     }
   ]
 }

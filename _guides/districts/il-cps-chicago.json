@@ -143,7 +143,7 @@
             "rows": [
               [
                 "<strong>School bullying decision</strong>",
-                "Office of Social and Emotional Learning, Student Discipline Support Team: studentdiscipline@cps.edu, 773-553-2249. An older CPS policy PDF still says to appeal to OSP (773-535-4400), so copy osp@cps.edu too",
+                "Office of Social and Emotional Learning, Student Discipline Support Team: studentdiscipline@cps.edu, 773-553-2249. A 2023 CPS policy PDF still says to appeal to OSP (773-535-4400), so copy osp@cps.edu too",
                 "15 calendar days after the principal's decision",
                 "None published. Its decision is final"
               ],
@@ -386,10 +386,11 @@
     }
   ],
   "sources": "CPS <a href=\"https://www.cps.edu/services-and-supports/student-safety-and-security/bullying-prevention-and-response\" rel=\"noopener\">Bullying Prevention and Response page</a>, Policy 705.5A, Policy 702.1, the 2026-27 <a href=\"https://cdn.bfldr.com/MXCD21SV/at/fg749zpq43tnjk9m97mvxqs/OSEL_SSR_725938_Booklet_55x85_D_EN_05072026_V4.pdf\" rel=\"noopener\">Student Rights and Responsibilities handbook</a>, the <a href=\"https://www.cps.edu/about/policies/reporting-harassment-misconduct-or-abuse/\" rel=\"noopener\">OSP reporting page</a> and OSP Title IX Procedure Manual. <a href=\"https://www.cpsboe.org/about\" rel=\"noopener\">Chicago Board of Education</a>. Illinois School Code <a href=\"https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K22-110.htm\" rel=\"noopener\">§ 22-110</a> and <a href=\"https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K34-3.htm\" rel=\"noopener\">§ 34-3</a>. Illinois State Board of Education <a href=\"https://www.isbe.net/Pages/Bullying-Prevention.aspx\" rel=\"noopener\">bullying page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "Policy 705.5A, the 2026-27 handbook and the CPS parent factsheet send bullying appeals to the Office of Social and Emotional Learning; the older policy PDF still linked from the CPS bullying page (section-4_addressing-bullying-and-bias-based-behavior-policy.pdf) says to appeal to OSP. The page names OSEL and tells parents to copy OSP.",
-    "OSEL's \"anti-bullying appeal guidelines\", which set its decision timeline, were not found online; the page says no deadline is published.",
-    "Parent notice: state law says 24 hours, CPS Policy 705.5A says one school day. Both confirmed; the page shows both."
+  "unverified": [],
+  "notes": [
+    "OSEL's \"anti-bullying appeal guidelines\", which Policy 705.5A says set OSEL's decision timeline, are not published online; the page says no deadline is published.",
+    "The CPS bullying page still links section-4_addressing-bullying-and-bias-based-behavior-policy.pdf (created June 2023), which sends appeals to OSP; Board Report 24-0425-PO4 moved bullying appeals to OSEL and Policy 705.5A (adopted June 27, 2024) names OSEL. The page names OSEL and keeps the copy to OSP.",
+    "Parent notice: state law (105 ILCS 5/22-110) says 24 hours and Policy 705.5A says one school day; both are on the page, with the state law first."
   ],
   "facts": [
     {
@@ -611,6 +612,14 @@
     {
       "claim": "IDHR education protections cover public and non-sectarian private K-12 schools.",
       "url": "https://dhr.illinois.gov/rights/education-rights.html"
+    },
+    {
+      "claim": "Board Report 24-0425-PO4: parent appeals of school-based bullying determinations will now be received and completed through the Office of Social and Emotional Learning instead of the Office of Student Protections.",
+      "url": "https://cpsboe.org/content/actions/2024_04/24-0425-PO4.pdf"
+    },
+    {
+      "claim": "Policy 705.5A (Board Report 24-0627-PO7, adopted June 27, 2024): appeal to the OSEL Student Discipline Support Team, (773) 553-2249, studentdiscipline@cps.edu, within 15 calendar days.",
+      "url": "https://www.cps.edu/sites/cps-policy-rules/policies/700/705/705-5a/"
     }
   ]
 }

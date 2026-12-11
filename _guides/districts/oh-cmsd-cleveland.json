@@ -366,10 +366,13 @@
   ],
   "sources": "CMSD Board Policies <a href=\"https://www.clevelandmetroschools.org/board-of-education/section-j/jfcf-student-harassment-intimidation-and-bullying\" rel=\"noopener\">JFCF</a>, AC, KL and JECBD, the 2026-27 <a href=\"https://www.clevelandmetroschools.org/students/student-code-of-conduct\" rel=\"noopener\">Student Code of Conduct</a>, the <a href=\"https://www.clevelandmetroschools.org/parents/civil-rights-notices\" rel=\"noopener\">Civil Rights Notices</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/ombuds-office-of-the/resolution-process\" rel=\"noopener\">Ombuds Office</a>, <a href=\"https://www.clevelandmetroschools.org/division-of-innovation-and-student-experiences/safety-and-security\" rel=\"noopener\">Safety and Security</a> and <a href=\"https://www.clevelandmetroschools.org/board-of-education\" rel=\"noopener\">Board of Education</a> pages. Ohio Revised Code <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3313.666\" rel=\"noopener\">3313.666</a> and <a href=\"https://codes.ohio.gov/ohio-revised-code/section-3311.71\" rel=\"noopener\">3311.71</a>. Ohio Department of Education and Workforce <a href=\"https://education.ohio.gov/Topics/Student-Supports/Safe-and-Supportive-Schools/Anti-Harassment-Intimidation-and-Bullying-Resource\" rel=\"noopener\">bullying page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "The Safety and Security hotline is 216-838-SAFE (7233) on the Safety and Security page, but the 2026-27 Code of Conduct prints 216.838.SAFE (7223). The page shows 216-838-SAFE (7233), which matches the letters and the department's own page.",
-    "That Ohio has no state-level appeal of a bullying decision is drawn from the absence of one in ORC 3313.666 and on the DEW bullying page, not from a page that says so.",
-    "The Ohio Civil Rights Commission's pages list places of public accommodation but do not say whether a public K-12 school counts; the page tells parents to call first.",
-    "No CMSD page names a safety or bullying transfer; the safety exception rests on the Code of Conduct's student assignment section (XIII.B), which is written for involuntary transfers."
+    "The Ohio Civil Rights Commission takes public accommodation charges, but ORC 4112.01(A)(9) defines a place of public accommodation without naming schools, and no OCRC page says whether a public K-12 school counts. The page tells parents to call first. Question: \"Will the Commission take a public accommodation charge against a public school district over harassment of a student?\" Ask: Ohio Civil Rights Commission, 1-888-278-7101.",
+    "No CMSD page names a safety or bullying transfer; the safety exception rests on the Code of Conduct's student assignment section (XIII.B), written for involuntary transfers. The page tells parents to ask in writing. Question: \"Can a parent ask for a transfer for a bullied student under the health or safety exception in Code of Conduct XIII.B, and who decides and how fast?\" Ask: Office of School Choice and Enrollment, 216-838-3675, or the Ombuds Office, 216-838-0090."
+  ],
+  "notes": [
+    "Safety and Security hotline: the department's own page gives (216) 838-SAFE (7233); the 2026-27 Code of Conduct prints 216.838.SAFE (7223), which does not match the letters SAFE. The page uses 7233.",
+    "No state-level appeal: ORC 3313.666 (effective November 4, 2012, as on codes.ohio.gov) contains no appeal, complaint route or deadline. The page states this as a reading of the statute.",
+    "clevelandmetroschools.org board policy index pages return 403 to scripts."
   ],
   "facts": [
     {
@@ -543,6 +546,14 @@
     {
       "claim": "CDC YRBS H23 values for Cleveland, U.S., NYC, Houston and Los Angeles 2015-2023 match the chart; Ohio has no 2015 or 2017 value.",
       "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "ORC 3313.666 (effective November 4, 2012) has no appeal, complaint route or day-count deadline.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-3313.666"
+    },
+    {
+      "claim": "ORC 4112.01(A)(9): place of public accommodation means any inn, restaurant, eating house, barbershop, public conveyance, theater, store, other place for the sale of merchandise, or any other place of public accommodation or amusement available to the public; schools are not named.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-4112.01"
     }
   ]
 }

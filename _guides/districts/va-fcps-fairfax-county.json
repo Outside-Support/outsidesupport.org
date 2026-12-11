@@ -326,9 +326,7 @@
   ],
   "sources": "FCPS <a href=\"https://www.fcps.edu/services/families-and-caregivers/family-academy/keeping-our-students-safe/bullying-prevention-and\" rel=\"noopener\">Bullying Prevention and Intervention</a>, <a href=\"https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/student-rights\" rel=\"noopener\">Student Rights and Responsibilities</a> (2026-27), <a href=\"https://www.fcps.edu/ombuds\" rel=\"noopener\">Office of the Ombuds</a>, <a href=\"https://www.fcps.edu/title-ix\" rel=\"noopener\">Title IX</a>, <a href=\"https://www.fcps.edu/about-fcps/registration/student-transfer-information\" rel=\"noopener\">Student Transfer Information</a> and School Board pages. Code of Virginia §§ 22.1-279.6, 22.1-87 and 2.2-3907, and 8VAC20-81-200. Fairfax County Government <a href=\"https://www.fairfaxcounty.gov/youthsurvey\" rel=\"noopener\">Youth Survey</a>, police and hotline pages. Virginia Office of the Attorney General. U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "Title IX coordinator phone: the Title IX page and the Regulation 2601 text inside the 2026-27 SR&R show 571-423-4074; the booklet's contact page for Title IX complaints shows 571-423-3153. The page uses 571-423-4074 and also gives the email.",
-    "Va. Code § 2.2-3907 sets a two-year filing limit \"unless otherwise stated\"; whether a student-on-student harassment complaint against a public school is within the Virginia Office of Civil Rights' reach was not confirmed beyond its statement that it takes complaints about educational institutions.",
-    "The survey chart shows Fairfax County alone. Virginia and U.S. YRBS values exist only for odd years, so they don't match the county's annual series."
+    "Title IX coordinator phone: the Title IX page and the Regulation 2601 text inside the 2026-27 SR&R show 571-423-4074; the booklet's contact page for Title IX complaints shows 571-423-3153. The page uses 571-423-4074 and also gives the email. On 2026-12-11 the Title IX page still showed only 571-423-4074; the older Title IX parent and student resource pages that search engines list with 571-423-3153 now return Access denied. Ask: \"Is 571-423-4074 the current direct line for the Title IX Coordinator, and does 571-423-3153 still reach the office?\" Who: titleixcoordinator@fcps.edu."
   ],
   "facts": [
     {
@@ -558,6 +556,23 @@
     {
       "claim": "Virginia and U.S. YRBS H23 values exist only for odd years (2011-2025).",
       "url": "https://yrbs-explorer.services.cdc.gov/api"
+    },
+    {
+      "claim": "Va. Code § 2.2-3904: place of public accommodation includes educational institutions; unlawful to discriminate on the basis of race, color, religion, ethnic or national origin, sex, disability and other listed bases.",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter39/section2.2-3904/"
+    },
+    {
+      "claim": "Va. Code § 2.2-3902: conduct that violates any Virginia or federal statute or regulation governing discrimination on listed bases is an unlawful discriminatory practice under the Virginia Human Rights Act.",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter39/section2.2-3902/"
+    },
+    {
+      "claim": "FCPS Title IX page (checked 2026-12-11): Call 571-423-4074.",
+      "url": "https://www.fcps.edu/title-ix"
     }
+  ],
+  "notes": [
+    "The survey chart shows Fairfax County alone. Virginia and U.S. YRBS values exist only for odd years, so they don't match the county's annual series.",
+    "Settled 2026-12-11: the Virginia Human Rights Act covers educational institutions as places of public accommodation (§ 2.2-3904) and treats conduct that violates federal discrimination statutes as an unlawful discriminatory practice (§ 2.2-3902), so the Office of Civil Rights route on the page stands. Whether it opens a case on a given student-on-student complaint is its own decision.",
+    "fcps.edu/title-ix/about-us and /title-ix/parent-resources return 403 Access denied in a browser; the SR&R PDF refuses curl."
   ]
 }

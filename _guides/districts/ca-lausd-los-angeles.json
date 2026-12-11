@@ -115,7 +115,7 @@
         {
           "ul": [
             "<strong>Your Region's Administrator of Operations</strong> hears the first appeal of a school's bullying decision. Region East 323-224-3100, North 818-654-3600, South 310-354-3400, West 310-914-2100. <a href=\"https://schooldirectory.lausd.net/schooldirectory/\" rel=\"noopener\">Find your school's region</a> or see the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Region contacts</a>.",
-            "<strong>Office of Human Relations, Diversity and Equity</strong>, the central office that hears bullying appeals: humanrelations@lausd.net, 213-241-0754 (the 2022 bulletin lists 213-241-8719).",
+            "<strong>Office of Human Relations, Diversity and Equity</strong>, the central office that hears bullying appeals: humanrelations@lausd.net, 213-241-0754 on its own site (the district directory and the 2022 bulletin list 213-241-8719).",
             "<strong>Office of Student Civil Rights</strong>, if the bullying is about race, religion, sex, gender identity, sexual orientation, disability, immigration status or another protected trait: EquityCompliance@lausd.net, 213-241-7682."
           ]
         }
@@ -180,9 +180,9 @@
               ],
               [
                 "<strong>California Department of Education</strong>",
-                "Written appeal with your complaint and the district's report, to 1430 N Street, Sacramento, CA 95814",
+                "Written, signed appeal with your complaint and the district's report. LAUSD's guide gives the address 1430 N Street, Sacramento, CA 95814. Questions: eeucpo@cde.ca.gov",
                 "30 calendar days after the district's report",
-                "60 days"
+                "60 days after it receives your appeal, unless extended"
               ]
             ]
           }
@@ -405,9 +405,8 @@
   ],
   "sources": "LAUSD <a href=\"https://humanrelations.lausd.org/apps/pages/index.jsp?uREC_ID=4458436&amp;type=d&amp;pREC_ID=2646097\" rel=\"noopener\">bullying page</a>, Bulletin BUL-5212.3 and its attachments, the Office of Student Civil Rights <a href=\"https://generalcounsel.lausd.org/apps/pages/index.jsp?uREC_ID=4428912&amp;type=d&amp;pREC_ID=2666696\" rel=\"noopener\">UCP page</a> and Reference Guide REF-103784.0, the <a href=\"https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4415767&amp;type=d&amp;pREC_ID=2648904\" rel=\"noopener\">Regions page</a>, the <a href=\"https://pupilservices.lausd.org/apps/pages/index.jsp?uREC_ID=4411413&amp;type=d&amp;pREC_ID=2642787\" rel=\"noopener\">intra-district permits page</a> and Bulletin BUL-5347.2, and the <a href=\"https://boe.lausd.org/\" rel=\"noopener\">Board of Education</a> site. California Department of Education, California Education Code, Commission on Teacher Credentialing. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Human Relations, Diversity and Equity phone: the LAUSD bullying page shows 213-241-0754; Bulletin BUL-5212.3 (2022) lists 213-241-8719. The page shows both.",
-    "cde.ca.gov showed a bot check on the UCP appeals page, so the CDE UCP appeal address and 60-day CDE decision time come from LAUSD's REF-103784.0 (August 2026), not a CDE page.",
-    "Whether the California Civil Rights Department takes complaints about public school bullying was not confirmed, so it is left out."
+    "Human Relations, Diversity and Equity phone: the office's own site (humanrelations.lausd.org, December 2026) shows 213-241-0754; the district's A-Z Department Directory and Bulletin BUL-5212.3 (2022) list 213-241-8719. The page shows both. Question: which number reaches the office for a bullying appeal? Ask humanrelations@lausd.net.",
+    "The CDE mailing address for a UCP appeal (1430 N Street, Sacramento, CA 95814) comes only from LAUSD's REF-103784.0 (August 2026); CDE's UCP Contacts page showed a CAPTCHA. The page attributes the address to LAUSD's guide and gives eeucpo@cde.ca.gov. Question: what is the mailing or email address for filing a UCP appeal? Ask the CDE Uniform Complaint Procedures Office, eeucpo@cde.ca.gov."
   ],
   "facts": [
     {
@@ -633,6 +632,26 @@
     {
       "claim": "The Board's School Safety & School Climate Committee page and the written public comment page load (the latter is a form).",
       "url": "https://boe.lausd.org/meetings/public-comment/submit-a-written-public-comment"
+    },
+    {
+      "claim": "Office of Human Relations, Diversity and Equity site lists phone (213) 241-0754.",
+      "url": "https://humanrelations.lausd.org/"
+    },
+    {
+      "claim": "LAUSD A-Z Department Directory lists Human Relations, Diversity and Equity at (213) 241-8719 and the Office of Student Civil Rights at (213) 241-7682.",
+      "url": "https://www.lausd.org/apps/pages/index.jsp?uREC_ID=4423961&type=d"
+    },
+    {
+      "claim": "Education Code 33315(a)(4): a complainant who appeals an LEA's UCP decision to CDE receives a written appeal decision within 60 days of CDE's receipt, unless extended by written agreement or for documented exceptional circumstances.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33315"
+    },
+    {
+      "claim": "CDE: a complainant has 30 calendar days to file a written, signed appeal of the LEA Investigation Report, with a copy of the original complaint and the report; questions to the UCP Office, eeucpo@cde.ca.gov.",
+      "url": "https://www.cde.ca.gov/re/cp/uc/"
     }
+  ],
+  "notes": [
+    "The California Civil Rights Department was not confirmed to take complaints about public school bullying, so it is deliberately left off the page.",
+    "cde.ca.gov: the UCP main page (/re/cp/uc/) loaded in the built-in browser on 2026-12-11; the UCP Contacts page then showed a Radware CAPTCHA. leginfo.legislature.ca.gov and govt.westlaw.com/calregs show a Cloudflare challenge to scripts; leginfo loads in the built-in browser. humanrelations.lausd.org returns 403 to scripts."
   ]
 }

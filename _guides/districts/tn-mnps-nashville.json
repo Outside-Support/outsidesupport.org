@@ -133,7 +133,7 @@
     {
       "title": "File a formal complaint",
       "toc": "Formal complaint and appeals",
-      "who": "District complaint · Disability grievance",
+      "who": "Principal · Director of Schools · Disability grievance · Board",
       "blocks": [
         {
           "table": {
@@ -145,10 +145,16 @@
             ],
             "rows": [
               [
-                "<strong>Formal complaint</strong> (Policy 6.305)",
-                "Family Information Center, 615-259-4636, after raising it with the teacher and principal",
-                "None published",
-                "None published"
+                "<strong>Appeal to the principal</strong> (Policy 6.305)",
+                "Printed form from the school office, for a staff decision you think is unfair or breaks policy",
+                "2 days",
+                "Usually 10 school days"
+              ],
+              [
+                "<strong>Director of Schools</strong> (Policy 6.305)",
+                "If the principal has not decided in 10 school days. Contact the central office through the Family Information Center, 615-259-4636",
+                "None set",
+                "2 school days, then a written copy"
               ],
               [
                 "<strong>Disability-based bullying</strong> (Section 504 grievance)",
@@ -161,6 +167,12 @@
                 "Signed statement of appeal to the Executive Officer of Support Services",
                 "10 days after the coordinator's response",
                 "Meeting and written decision in 15 days"
+              ],
+              [
+                "<strong>Board of Education agenda</strong> (Policy 1.404)",
+                "Written request with your materials, by email or mail, to the Board chair and the Director of Schools",
+                "2 weeks before a meeting",
+                "The executive committee decides whether to hear it"
               ]
             ]
           }
@@ -327,7 +339,8 @@
     }
   },
   "laws": [
-    "<a href=\"https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf\" rel=\"noopener\"><strong>MNPS Board Policy 6.304</strong></a>, Student Discrimination, Harassment, Bullying, Cyber-bullying, and Intimidation: the 48-hour and 20-day deadlines in step 3. Text from the October 13, 2020 Board agenda.",
+    "<a href=\"https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY\" rel=\"noopener\"><strong>MNPS Board Policy 6.304</strong></a>, Student Discrimination, Harassment, Bullying, Cyber-bullying, and Intimidation (issued August 12, 2025): the 48-hour and 20-day deadlines in step 3.",
+    "<a href=\"https://tsbanet.sharepoint.com/:b:/g/IQAdMhkgIen4Q5AIXADLanjUAcYTgW_K0strxNEj9JIvZQA\" rel=\"noopener\"><strong>MNPS Board Policy 6.305</strong></a>, Student Concerns, Complaints, and Grievances: the appeal to the principal and the Director of Schools in step 5.",
     "<a href=\"https://mnpsutilities.mnps.org/Public/Procedures/Download/200\" rel=\"noopener\"><strong>MNPS Procedure 6.304.1p</strong></a>: how schools and district coordinators report and investigate bullying.",
     "<a href=\"https://www.tn.gov/content/dam/tn/education/safety/bully_harass_educator_guide_complaints.pdf\" rel=\"noopener\"><strong>Tenn. Code §§ 49-6-4502 to 4506</strong></a>: Tennessee's bullying law: anonymous reports, no retaliation, and immediate notice to parents.",
     "<a href=\"https://www.mnps.org/students-families/handbook/policies-and-procedures\" rel=\"noopener\"><strong>MNPS Section 504 and ADA grievance procedure</strong></a>: the disability complaint and appeal in step 5.",
@@ -353,14 +366,7 @@
     }
   ],
   "sources": "MNPS <a href=\"https://www.mnps.org/students-families/handbook/policies-and-procedures\" rel=\"noopener\">Student-Parent Handbook</a>, Board Policy 6.304, Procedure 6.304.1p, the <a href=\"https://www.mnps.org/departments/legal/non-discrimination-statement\" rel=\"noopener\">civil rights page</a> and the 2026-27 Emergency Hardship Transfer form. Davidson County Election Commission <a href=\"https://www.nashville.gov/departments/elections/260806\" rel=\"noopener\">August 6, 2026 results</a>. Tennessee Department of Education bullying page and compliance report. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "The MNPS policy manual (hosted by the Tennessee School Boards Association at tsba.net) timed out again on 2026-12-11, and the handbook's link to Policy 6.304 has been removed. The page uses the Policy 6.304 text in the October 13, 2020 Board agenda. A later revision may exist.",
-    "Investigation deadline: Policy 6.304 (2020) says 20 calendar days from the report; Procedure 6.304.1p (2019) says 20 school days. The page uses the policy.",
-    "District 504 coordinator phone: the current handbook gives 615-259-8781; Procedure 6.304.1p (2019) gives 615-259-8486. The page uses the handbook and adds civilrightscomplaints@mnps.org, which the procedure lists for disability bullying.",
-    "The text of Policy 6.305 (Student Concerns, Complaints, and Grievances) and Policy 1.404 (appeals to the Board) could not be read, so the page lists no deadlines or Board appeal for the formal complaint. Only the handbook summary was used.",
-    "No state civil-rights agency is listed. The old Tennessee Human Rights Commission address (tn.gov/humanrights.html) now redirects to the Attorney General's Civil Rights Enforcement Division; whether it takes complaints about school districts was not checked.",
-    "MNPS publishes no contacts for the administrators who supervise principals, so step 4 uses the Family Information Center."
-  ],
+  "unverified": [],
   "facts": [
     {
       "claim": "Any students with knowledge of bullying or harassment should report to the principal or online using the Online Incident Report (mnps.guardianconduct.com/incident-reporting); bullying reported to any staff member must be reported to the principal.",
@@ -391,24 +397,24 @@
       "url": "https://www.mnps.org/departments/legal/non-discrimination-statement"
     },
     {
-      "claim": "Policy 6.304: principal/designee shall initiate an investigation within 48 hours of receipt of the report or document reasons to the Director of Schools; shall immediately notify parents; shall provide information on district counseling and support services.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "claim": "Policy 6.304 (issued 08/12/25): principal/designee shall initiate an investigation within 48 hours of receipt of the report or document reasons to the Director of Schools; shall immediately notify parents; shall provide information on district counseling and support services.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
-      "claim": "Policy 6.304: investigations completed and intervention taken within 20 calendar days from receipt of the initial report, or documentation to the Director of Schools; written report delivered to all involved parties and the Director of Schools.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "claim": "Policy 6.304 (issued 08/12/25): investigations completed and intervention taken within 20 calendar days from receipt of the initial report, or documentation to the Director of Schools; written report delivered to all involved parties and the Director of Schools.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
-      "claim": "Policy 6.304: sex-based bullying follows Policy 6.3041 and the Title IX coordinator is notified within 24 hours.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "claim": "Policy 6.304 (issued 08/12/25): sex-based bullying follows Policy 6.3041 and the Title IX coordinator is notified within 24 hours.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
       "claim": "Policy 6.304 covers electronic devices, text messaging, social networking sites, videos and fake profiles, and off-campus conduct directed at a student that creates a hostile educational environment or substantial disruption.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
-      "claim": "Policy 6.304: when physical harm or the threat of physical harm is alleged, the principal of each middle, junior high or high school reports findings and disciplinary actions to the Director of Schools and the Chair of the Board.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "claim": "Policy 6.304 (issued 08/12/25): when physical harm or the threat of physical harm is alleged, the principal of each middle, junior high or high school reports findings and disciplinary actions to the Director of Schools and the Chair of the Board.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
       "claim": "Procedure 6.304.1p: initial interviews of alleged perpetrators and witnesses within 2 school days; outcome no later than 20 school days; remedies may include behavioral contract, IEP team meeting, safety plan for the victim; written notice to parents; packet to civil rights coordinator within 24 hours when a protected-class finding is made.",
@@ -499,8 +505,8 @@
       "url": "https://mnpsutilities.mnps.org/Public/Procedures/Download/200"
     },
     {
-      "claim": "Policy 6.304: a substantiated charge against a student may be appealed under disciplinary policies; no appeal is described for the complainant.",
-      "url": "https://resources.finalsite.net/images/v1746551369/mnpsorg/ehy3g9uhnl6csiqgfkng/October132020.pdf"
+      "claim": "Policy 6.304 (issued 08/12/25): a substantiated charge against a student may be appealed under disciplinary policies; no appeal is described for the complainant.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQC4_TiCMlnXTqfZmD4PQfYzATd0UKhXCQAajv6Ws-x-mqY"
     },
     {
       "claim": "Transfer Requests page links the paper Emergency Hardship form (resource-manager link), which opens the 2026-2027 form, and the online portal mnps.schoolmint.com/login.",
@@ -517,6 +523,26 @@
     {
       "claim": "Policy 6.304 (and Tenn. Code 49-6-4503(d)(2)): principal shall immediately notify/inform the parent of a student involved.",
       "url": "https://www.tn.gov/content/dam/tn/education/safety/bully_harass_educator_guide_complaints.pdf"
+    },
+    {
+      "claim": "Policy 6.305 Student Concerns, Complaints, and Grievances (issued 08/14/18): decisions by school personnel may be appealed to the principal or designee on a printed form at the school office within two days; usually decided within 10 school days; if the principal does not decide within 10 school days, appeal to the director of schools/designee at the central office; decision within 2 school days, communicated by telephone with a written copy to the student and principal.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQAdMhkgIen4Q5AIXADLanjUAcYTgW_K0strxNEj9JIvZQA"
+    },
+    {
+      "claim": "Policy 1.404 Public Participation (issued 07/28/26): to bring formal business before the board, submit a written request with materials by email or USPS to the board chair and director of schools at least two weeks before the meeting; the executive committee decides whether to place it on the agenda; up to 10 minutes. Registration to speak opens when the agenda is published and closes at noon the day before; 2 minutes per speaker.",
+      "url": "https://tsbanet.sharepoint.com/:b:/g/IQDN-WLjxBMYSpNz4EQZSW_GAe4yagxU12pqppARteUW3LA"
+    },
+    {
+      "claim": "TSBA hosts the Metro-Nashville Public Schools Board of Education Policy Manual, with links to Policies 1.404, 6.304 and 6.305.",
+      "url": "https://tsba.net/metro-nashville-public-schools-board-of-education-policy-manual/"
     }
+  ],
+  "notes": [
+    "Settled 2026-12-11: the TSBA-hosted MNPS manual loaded in a browser. Policy 6.304 was reissued August 12, 2025; it keeps the 48-hour start, 20 calendar days to finish, immediate parent notice, written report and 24-hour Title IX referral, and the 2020 agenda link was replaced. The policy PDFs on tsbanet.sharepoint.com refuse curl and render only in a browser viewer.",
+    "Policy 6.304 (2025) says 20 calendar days; Procedure 6.304.1p (2019) says 20 school days. The page uses the newer policy, which is the earlier date for the parent.",
+    "504 coordinator phone: the current handbook gives 615-259-8781; Procedure 6.304.1p (2019) gives 615-259-8486. The page uses the newer handbook and adds civilrightscomplaints@mnps.org.",
+    "Policy 1.404 (issued July 28, 2026) now covers public participation: sign-up opens when the agenda is published and closes at noon the day before; remarks are limited to 2 minutes, 40 minutes and 20 speakers in all. It sets no appeal of a school decision to the Board.",
+    "No state civil-rights agency is listed. The old Tennessee Human Rights Commission address now redirects to the Attorney General's Civil Rights Enforcement Division; whether it takes complaints about school districts was not checked.",
+    "MNPS publishes no contacts for the administrators who supervise principals, so step 4 uses the Family Information Center."
   ]
 }

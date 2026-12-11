@@ -126,7 +126,7 @@
       "who": "Board Policy FNG(LOCAL) · three levels, then the Commissioner",
       "blocks": [
         {
-          "p": "Policy FFI lets you appeal a bullying outcome through the student and parent grievance policy, <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FNG\" rel=\"noopener\">FNG(LOCAL)</a>. Use the district's grievance form (FNG exhibit on Policy Online). \"Days\" means district business days unless marked."
+          "p": "Policy FFI lets you appeal a bullying outcome through the student and parent grievance policy, <a href=\"https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&amp;code=FNG\" rel=\"noopener\">FNG(LOCAL)</a>. Use the district's grievance form: get it from the principal's office or print the FNG exhibit on Policy Online, whose level names are out of date. \"Days\" means district business days unless marked."
         },
         {
           "table": {
@@ -175,7 +175,7 @@
       "who": "Board of Managers · Commissioner · State legislators",
       "blocks": [
         {
-          "p": "HISD is under state control. Since June 1, 2023 a nine-member <strong>Board of Managers</strong>, appointed by the Texas Commissioner of Education, has run the district. In June 2025 TEA extended its authority to June 1, 2027. The nine elected trustees still hold office but have no governing power. The Commissioner decides when they return."
+          "p": "HISD is under state control. Since June 1, 2023 a nine-member <strong>Board of Managers</strong>, appointed by the Texas Commissioner of Education, has run the district. In June 2025 TEA extended its authority to June 1, 2027. The nine elected trustees still hold office but have no governing power. The Commissioner decides when they return, and that date could change. Check the HISD Board pages for who governs before a Level Three appeal."
         },
         {
           "ul": [
@@ -381,10 +381,13 @@
   ],
   "sources": "HISD <a href=\"https://www.houstonisd.org/our-district/district-campus-safety/emergency-response-protocols/anti-bullying-resources\" rel=\"noopener\">Anti-Bullying Resources</a>, <a href=\"https://www.houstonisd.org/contact-hisd\" rel=\"noopener\">Contact HISD</a>, <a href=\"https://www.houstonisd.org/families-students/family-support-services/continuum-of-care/family-connections-center\" rel=\"noopener\">Family Connections Center</a>, <a href=\"https://www.houstonisd.org/board-governance/board-meetings\" rel=\"noopener\">Board Meetings</a> and <a href=\"https://www.houstonisd.org/board-governance/trustees\" rel=\"noopener\">Elected Trustees</a> pages, the <a href=\"https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf\" rel=\"noopener\">2026–27 Student Handbook</a>, and Board Policies FFI, FFH, FNG and FDB on <a href=\"https://pol.tasb.org/PolicyOnline?key=592\" rel=\"noopener\">Policy Online</a>. Texas Education Agency <a href=\"https://tea.texas.gov/about-tea/newsroom/tea-announces-extension-houston-isd-intervention-and-new-appointments-houston-isd-board-managers\" rel=\"noopener\">June 2025 release</a>, <a href=\"https://tea.texas.gov/about-tea/government-relations-and-legal/hearings-and-appeals/texas-education-code-ss-7057-grievance-appeals\" rel=\"noopener\">grievance appeals</a> and <a href=\"https://tea.texas.gov/special-populations-and-support/special-education/dispute-resolution/special-education-complaints-process\" rel=\"noopener\">special education complaints</a> pages. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Parent-notice deadline: Policy FFI(LOCAL) and the HISD bullying page say 24 hours; the 2026–27 Student Handbook says by the third district business day (the state-law minimum). The page gives 24 hours and notes the handbook figure.",
-    "Family Connections Center phone: the FCC web page and Contact HISD page say 713-556-7121; the 2026–27 Student Handbook says 713-556-FACE (3223). The page shows both.",
-    "No HISD web page with an online version of the FNG grievance form was found, though Education Code ch. 26A requires one; the page points to the FNG exhibit on Policy Online, which still lists old levels (Regional Superintendent, Board of Education).",
-    "When elected trustees regain control is unsettled. TEA's June 2025 release sets June 1, 2027; news reports from fall 2026 say the takeover could end sooner and that trustees would return in phases. No official 2026 TEA statement on the timeline was found."
+    "Family Connections Center phone: the FCC web page and Contact HISD page say 713-556-7121; the 2026–27 Student Handbook says 713-556-FACE (3223). The page shows both. Question: does 713-556-3223 still reach the Family Connections Center? Ask the FCC at 713-556-7121 or ParentAssistance@houstonisd.org.",
+    "When elected trustees regain control is unsettled. TEA's June 2025 release sets June 1, 2027; TEA's newsroom has no 2026 release on the timeline (checked December 11, 2026; latest Houston item is the July 16, 2026 board change), while November 2026 news reports say managers expect to hand over by mid-January 2027. The page gives June 1, 2027 and says the date could change. Question: on what date do the elected trustees resume governing, and who hears Level Three grievances after that? Ask HISD Board Services, BoardServices@HoustonISD.org."
+  ],
+  "notes": [
+    "No HISD web page with an online, electronic-filing version of the FNG grievance form was found, though Education Code 26A.003 requires one. The 2026–27 Student Handbook leaves the online link blank and says forms are at the principal's or superintendent's office; the page now says that. The FNG exhibit on Policy Online (issued 7/6/2015) still lists Regional Superintendent and Board of Education.",
+    "The 24-hour parent notice in FFI(LOCAL) is stricter than the state minimum (third business day) that the 2026–27 handbook repeats; the board policy controls and the page shows both.",
+    "houstonisd.org pages return a Cloudflare challenge to scripts (December 2026)."
   ],
   "facts": [
     {
@@ -634,6 +637,22 @@
     {
       "claim": "Ed. Code § 7.057(c): in an appeal against a school district the commissioner decides within 240 days.",
       "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.7.htm#7.057"
+    },
+    {
+      "claim": "FFI(LOCAL), still the current version on Policy Online (date issued 4/29/2024): principal or designee notifies a parent of the alleged victim within 24 hours after the incident is reported. FFI(LEGAL) repeats the state minimum of the third business day.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FFI"
+    },
+    {
+      "claim": "2026–27 Student Handbook: complaint forms are available at the principal's or superintendent's office; file the written complaint form with the campus principal under FNG(LOCAL) timelines.",
+      "url": "https://resources.finalsite.net/images/v1793982550/houstonisdorg/dv0q0osmrwlz2xny1hnl/HISD_Student_Handbook_2026_2027.pdf"
+    },
+    {
+      "claim": "FNG(EXHIBIT) Student/Parent Dispute Resolution Form, date issued 7/6/2015, lists levels Principal, Regional Superintendent, Board of Education; FNG(LOCAL) issued 11/7/2025 requires a district form.",
+      "url": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=FNG"
+    },
+    {
+      "claim": "TEA newsroom, September to December 2026: no release on Houston ISD; latest Houston item is the July 16, 2026 board change.",
+      "url": "https://tea.texas.gov/about-tea/newsroom"
     }
   ]
 }

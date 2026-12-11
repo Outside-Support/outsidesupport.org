@@ -157,8 +157,8 @@
               [
                 "<strong>California Department of Education</strong>",
                 "Written appeal with a copy of the complaint and the district's report",
-                "30 calendar days after you receive the report, or once the district misses its 60 days. The district's web page still says 15 days, so file within 15 to be safe",
-                "Not stated in district policy"
+                "30 calendar days after you receive the report, or once the district misses its 60 days (state rule and BP 1312.3). The district's web page still says 15 days, so filing within 15 avoids any dispute",
+                "60 days after it receives your appeal, unless extended"
               ]
             ]
           }
@@ -381,14 +381,7 @@
   ],
   "sources": "SDUSD <a href=\"https://www.sandiegounified.org/about/anti-bullying\" rel=\"noopener\">Anti-Bullying page</a>, <a href=\"https://www.sandiegounified.org/about/anti-bullying/online_bullying_reporting_form\" rel=\"noopener\">bullying reporting page</a> and <a href=\"https://app.smartsheet.com/b/form/5031b5a960b7449cadbfe8a7bbe4f85d\" rel=\"noopener\">online form</a>, AR 5131.2, <a href=\"https://www.sandiegounified.org/departments/uniform_complaints\" rel=\"noopener\">Uniform Complaints page</a>, BP 1312.3 and the <a href=\"https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Departments/Uniform%20Complaints/Annual%20Notice%2026-27/ENG%20-%20UCP%20Annual%20Notice%2026-27.pdf\" rel=\"noopener\">2026-27 UCP annual notice</a>. SDUSD <a href=\"https://www.sandiegounified.org/cms/One.aspx?portalId=27732478&amp;pageId=28009416\" rel=\"noopener\">Office of Investigations, Compliance and Accountability</a> and <a href=\"https://www.sandiegounified.org/about/board_of_education\" rel=\"noopener\">Board of Education</a> pages. California Education Code <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=234.1\" rel=\"noopener\">§ 234.1</a> and <a href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&amp;sectionNum=46600\" rel=\"noopener\">§ 46600</a>. <a href=\"https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-B/subject-group-ECFR0d0f2bd2c9fb4ce/section-300.153\" rel=\"noopener\">34 CFR 300.153</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "AR 5131.2 (revised 2018) sends bullying appeals to the Office of Youth Advocacy; the current ICA page says ICA handles bullying appeals. The page names Youth Advocacy and tells parents to copy ICA. The new-format AR 5131.2 on the district's Simbli policy site could not be loaded to check for a newer version.",
-    "AR 5131.2 gives the online form address as sandiegounified.org/forms/online-bullying-reporting-form; the district's pages now link a Smartsheet form, which the page uses.",
-    "The Bullying and Intimidation Complaint Form (E)(1) 5131.2 was not found online; the page tells parents to ask the principal for it.",
-    "The SDUSD Uniform Complaints web page says the CDE appeal deadline is 15 days; BP 1312.3 (revised September 29, 2026) and the 2026-27 annual notice say 30 calendar days. The page gives 30 and tells parents to file within 15 to be safe.",
-    "CDE's own pages (UCP appeals and special education complaints) block automated and browser access with a CAPTCHA. The CDE appeal rules come from SDUSD BP 1312.3, the one-year special education limit from 34 CFR 300.153, and filing special education complaints with CDE from BP 1312.3. The page no longer links a CDE special education URL, because none could be opened.",
-    "The CDE's deadline to decide a UCP appeal was not confirmed.",
-    "No SDUSD page describes how to request an intradistrict bullying transfer under Education Code 46600(d)(2) or how long it takes.",
-    "Area superintendent office phone numbers were not found complete on the district's pages; the page links the area superintendents' site instead."
+    "AR 5131.2 (revised 2018) sends bullying appeals to the Office of Youth Advocacy; the current ICA page says ICA handles bullying appeals. The page names Youth Advocacy and tells parents to copy ICA. A newer AR 5131.2 could not be found: the district's policies page showed a bot check (HTTP 429) in December 2026. Question: should a written appeal of a school bullying decision go to the Office of Youth Advocacy or to ICA? Ask ICA, 619-725-7211, ICA@sandi.net."
   ],
   "facts": [
     {
@@ -582,6 +575,23 @@
     {
       "claim": "CDC YRBS H23 values for San Diego, U.S., Los Angeles, New York City and San Francisco, 2011-2025, match data/yrbs-h23.json.",
       "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "CDE: a complainant has 30 calendar days to file a written, signed appeal of the LEA Investigation Report to CDE, with a copy of the original complaint and the report.",
+      "url": "https://www.cde.ca.gov/re/cp/uc/"
+    },
+    {
+      "claim": "Education Code 33315(a)(4): CDE issues a written appeal decision within 60 days of receiving a UCP appeal, unless extended by written agreement or for documented exceptional circumstances.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33315"
     }
+  ],
+  "notes": [
+    "AR 5131.2 gives the online form address as sandiegounified.org/forms/online-bullying-reporting-form; the district's pages now link a Smartsheet form, which the page uses.",
+    "The Bullying and Intimidation Complaint Form (E)(1) 5131.2 is not online; the page already tells parents to ask the principal for it.",
+    "15 vs 30 days for the CDE appeal: settled at 30 by CDE's own UCP page (December 2026), BP 1312.3 (September 2026) and the 2026-27 annual notice. The SDUSD Uniform Complaints web page still says 15; the page keeps a line telling parents that filing within 15 avoids any dispute.",
+    "cde.ca.gov: the UCP main page loaded in the built-in browser on 2026-12-11; the UCP Contacts and other CDE pages show a Radware CAPTCHA. The CDE special education complaint page was not opened; the one-year limit is from 34 CFR 300.153 and filing with CDE from BP 1312.3. The page links no CDE special education URL.",
+    "No SDUSD page describes how to request an intradistrict bullying transfer under Education Code 46600(d)(2) or how long it takes; the page already says SDUSD publishes no form or timeline.",
+    "Area superintendent office phone numbers are not published complete on the district's pages; the page links the area superintendents' site instead.",
+    "sandiegounified.org policy pages returned a Cloudflare bot check (HTTP 429) in the built-in browser; govt.westlaw.com/calregs (5 CCR 4632) shows a challenge to scripts and was not opened."
   ]
 }

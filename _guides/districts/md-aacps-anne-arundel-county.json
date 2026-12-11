@@ -346,10 +346,13 @@
   ],
   "sources": "AACPS <a href=\"https://www.aacps.org/page/anti-bullying-reporting\" rel=\"noopener\">Anti-Bullying Reporting page</a>, the <a href=\"https://secure.aacps.org/webapps/SEFP/OSOS\" rel=\"noopener\">online reporting form</a>, Policy JCCA, Regulations JCCA-RA, JCH-RA and JAB-RA on the <a href=\"https://www.aacps.org/o/aacps-policies/page/j-students\" rel=\"noopener\">Board policy site</a>, the <a href=\"https://5il.co/2kclp\" rel=\"noopener\">Board's appeal rules</a>, the <a href=\"https://www.aacps.org/page/out-of-area-transfers\" rel=\"noopener\">out-of-area transfer page</a> and the <a href=\"https://www.aacps.org/o/aacps/page/superintendents-executive-senior-staff\" rel=\"noopener\">senior staff directory</a>. Maryland State Board of Education <a href=\"https://msde.maryland.gov/about/our-organization/state-board/appeals\" rel=\"noopener\">appeals page</a>. Maryland Department of Health <a href=\"https://health.maryland.gov/phpa/ccdpc/Reports/Pages/2024-25YRBSYTS.aspx\" rel=\"noopener\">Youth Risk Behavior Survey</a>. U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "Regulation JCH-RA (2014) names a 'Regional Assistant Superintendent' (Level II) and an 'Associate Superintendent for School Performance' (Level III). The current staff directory has 'Assistant Superintendent Instruction & School Performance' by cluster and a 'Chief School Performance Officer', but no Associate Superintendent. The page names the regulation's Level III title and tells the parent to ask where to send it.",
-    "Parent notice: Regulation JCCA-RA (2022) says 'as soon as practicable'; Md. Education 7-424.1 requires the model policy, and so district policies, to give notice within 3 business days. The AACPS regulation has not been updated to say 3 business days. The page shows both.",
-    "Regulation JCCA-RA names the 'Division of Student Support Services'; the staff directory lists an 'Assistant Superintendent of Student Services' (410-222-5322). That these are the same office is inferred; no AACPS page names an escalation contact for bullying. The page states only the directory title and the regulation's wording.",
-    "Whether the Maryland Commission on Civil Rights takes complaints about harassment in public schools was not confirmed (the AACPS non-discrimination page lists MCCR among external agencies, without saying what it handles for students), so it is left off the page."
+    "Regulation JCH-RA (still the 2014 version on the AACPS policy site, rechecked 2026-12-11) names a 'Regional Assistant Superintendent' (Level II) and an 'Associate Superintendent for School Performance' (Level III). The current staff directory has 'Assistant Superintendent Instruction & School Performance' by cluster and a 'Chief School Performance Officer', but no Associate Superintendent. The page names the regulation's Level III title and tells the parent to ask where to send it. Ask the Chief School Performance Officer's office (410-222-5829): who now hears a Level III complaint under Regulation JCH-RA?"
+  ],
+  "notes": [
+    "Parent notice: Regulation JCCA-RA (revised 02/28/22, still current) says 'as soon as practicable'; Md. Education 7-424.1(b)(2)(vii) requires the model policy to give the alleged victim's parent notice within 3 business days, and 7-424.1(c) requires county policies to be based on it. The page shows both.",
+    "Regulation JCCA-RA names the 'Division of Student Support Services'; the staff directory lists an 'Assistant Superintendent of Student Services' (410-222-5322). The page states only the directory title and number and the regulation's wording, not that they are the same office.",
+    "Maryland Commission on Civil Rights: no authority over discrimination in schools. 2026 HB 649, which would have given it that authority, passed the House but its last action was a Senate committee hearing on 4/01/2026; it did not pass. Under current law, education discrimination complaints go to the State Superintendent (per the HB 649 fiscal note). MCCR left off the page.",
+    "Chart labels: MDH calls the cycles the 2021-2022 and 2022-2023 Maryland YRBS/YTS (conducted fall 2021 and fall 2022), matching the 2021–22 and 2022–23 labels."
   ],
   "facts": [
     {
@@ -603,6 +606,26 @@
     {
       "claim": "MDH workbook significance labels: Anne Arundel 2022-2024 'No Change', 2013-2024 'Decrease'; Maryland 2022-2024 'Increase'.",
       "url": "https://health.maryland.gov/phpa/ccdpc/Reports/Documents/2024-25%20YRBS_YTS/Jurisdiction/AnneArundel_HS_2024%20TrendRpts/AnneArundel_HS_2024_InjuryandViolence.xls.xlsx"
+    },
+    {
+      "claim": "MDH calls the survey cycles the 2021-2022 Maryland YRBS/YTS (conducted fall 2021) and the 2022-2023 Maryland YRBS/YTS (conducted fall 2022); these are the workbook columns 2021 and 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2021-2022-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
+    },
+    {
+      "claim": "MDH: 2022-2023 Maryland YRBS/YTS conducted in fall 2022.",
+      "url": "https://health.maryland.gov/newsroom/Pages/Maryland-Department-of-Health-releases-2022-2023-Youth-Risk-Behavior-Survey-and-Youth-Tobacco-Survey-data.aspx"
+    },
+    {
+      "claim": "2026 HB 649 (Commission on Civil Rights enforcement of discrimination in education): passed House 3/23/2026; last action Senate hearing 4/01/2026; not enacted. Fiscal note: under current law, education discrimination complaints are filed with the State Superintendent.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0649?ys=2026RS"
+    },
+    {
+      "claim": "Md. Courts & Judicial Proceedings 3-8A-03(a)(4): the juvenile court has exclusive original jurisdiction over a peace order proceeding in which the respondent is a child.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&section=3-8A-03&enactments=false"
+    },
+    {
+      "claim": "JCH-RA (regulation history ends 2014) still names the Regional Assistant Superintendent and Associate Superintendent for School Performance; JCCA-RA last revised 02/28/22.",
+      "url": "https://www.aacps.org/o/aacps-policies/page/j-students"
     }
   ]
 }

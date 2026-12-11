@@ -359,11 +359,14 @@
   ],
   "sources": "School District of Philadelphia <a href=\"https://www.philasd.org/studentrights/bhd/\" rel=\"noopener\">Bullying, Harassment and Discrimination</a>, <a href=\"https://www.philasd.org/studentrights/\" rel=\"noopener\">Office of Student Rights and Responsibilities</a> and <a href=\"https://www.philasd.org/face/\" rel=\"noopener\">Family and Community Engagement</a> pages, <a href=\"https://www.philasd.org/schoolboard/policies/\" rel=\"noopener\">Board policies</a> 206, 248, 249 and 906 with Administrative Procedure A, the Appeals Process, and the <a href=\"https://www.philasd.org/studentplacement/school-selection/\" rel=\"noopener\">School Selection</a> page. Pennsylvania Commission on Crime and Delinquency <a href=\"https://www.pa.gov/services/pccd/submit-a-report-school-district-of-philadelphia-ossa\" rel=\"noopener\">Office of Safe Schools Advocate</a>. Pennsylvania Human Relations Commission. Pennsylvania Department of Education Bureau of Special Education. U.S. Department of Education Office for Civil Rights. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Two online reporting systems are linked: the district bullying page (last modified September 30, 2026) uses the Guardian form, while the Student Rights page, Procedure A's footnote and the state OSSA page still point to the older HIBster form, which is still live. The page uses Guardian. The Guardian form loads by script, so its fields were not read.",
-    "Investigation deadline: Procedure A and the district FAQ say 7 school days; one paragraph on the same bullying page says 7 days. The page uses 7 school days.",
-    "Appeal deadline: Procedure A says 15 calendar days from notification of the decision, the appeals sheet says 15 days from receipt, and the appeal form says 15 calendar days from the decision date. The page tells parents to count from the date on the determination letter.",
+    "Two online reporting systems are linked: the district bullying page (modified September 30, 2026) uses the Guardian form, while the Student Rights page (modified November 16, 2026), Procedure A's footnote and the state OSSA page still point to the older HIBster form, which is still live. The page uses Guardian and also gives the hotline and email. Question: which online form should families use to report student bullying, and is the HIBster form still monitored? Ask the Office of Student Rights and Responsibilities, 215-400-4830 or antiharassment@philasd.org."
+  ],
+  "notes": [
+    "Investigation deadline: Procedure A and the district FAQ say 7 school days; one paragraph on the bullying page says 7 days. The page uses 7 school days, as Procedure A does.",
+    "Appeal deadline: Procedure A says 15 calendar days from notification of the decision, the appeals sheet says 15 days from receipt, and the appeal form says 15 calendar days from the decision date. The page tells parents to count from the date on the determination letter, the earliest of the three.",
     "The appeals file is named 26-27 but its pages are dated 7/2024.",
-    "News reports (May 2026) say City Council is exploring an elected or hybrid school board; the district's Board page still says all nine members are appointed by the Mayor. Not on the page."
+    "News reports (May 2026) say City Council is exploring an elected or hybrid school board; the district's Board page (checked December 11, 2026) still says all nine members are appointed by the Mayor and confirmed by City Council. Not on the page.",
+    "The Guardian report form loads by script, so its fields were not read."
   ],
   "facts": [
     {
@@ -569,6 +572,14 @@
     {
       "claim": "PHRA protects K-12 students from discrimination based on race, color, sex, religious creed, national origin, ancestry, disability; bullying can be education discrimination",
       "url": "https://www.pa.gov/services/phrc/file-an-education-discrimination-complaint-"
+    },
+    {
+      "claim": "Board of Education page, December 2026: nine Board Members appointed by the Mayor and confirmed by City Council.",
+      "url": "https://www.philasd.org/schoolboard/"
+    },
+    {
+      "claim": "Student Rights and Responsibilities page (modified November 16, 2026) links the HIBster reporting form.",
+      "url": "https://www.philasd.org/studentrights/"
     }
   ]
 }

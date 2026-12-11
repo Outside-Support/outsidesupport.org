@@ -355,9 +355,10 @@
     }
   ],
   "sources": "PPS <a href=\"https://www.pps.net/departments/office-of-educational-services/every-student-belongs\" rel=\"noopener\">Every Student Belongs page</a>, <a href=\"https://www.pps.net/services/conflict-resolution/conflict-resolution-20104\" rel=\"noopener\">Conflict Resolution page</a>, <a href=\"https://www.pps.net/departments/office-for-civil-rights/office-for-civil-rights\" rel=\"noopener\">Office for Civil Rights</a>, Policy 4.30.060-P, Directives 4.30.062-AD, 4.30.071-AD and 4.30.063-AD, Complaint Policy 4.50.030-P, and the <a href=\"https://www.pps.net/departments/enrollment-transfer/transfer-english/petition/petition-process-overview\" rel=\"noopener\">Enrollment and Transfer petition pages</a>. <a href=\"https://www.pps.net/board/board-of-education/board-members\" rel=\"noopener\">PPS Board of Education</a>. <a href=\"https://www.oregonlegislature.gov/bills_laws/ors/ors339.html\" rel=\"noopener\">ORS chapter 339</a>. Oregon Department of Education <a href=\"https://www.oregon.gov/ode/students-and-family/equity/civilrights/Pages/FilingComplaint.aspx\" rel=\"noopener\">civil rights complaint page</a> and <a href=\"https://www.oregon.gov/ode/about-us/Pages/Complaint-and-Appeal.aspx\" rel=\"noopener\">complaints and appeals page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "Directive 4.30.062-AD says 'within 10 days' for the appeal to the Office of School Performance and does not say whether those are calendar or school days; the page tells parents to count calendar days.",
-    "ODE Civil Rights Support phone: the ODE civil rights web page gives 971-673-2777, but ODE's Complaint and Appeal Process flyer gives 971-209-8278. The page uses the web page number and adds the email both sources share."
+  "unverified": [],
+  "notes": [
+    "Directive 4.30.062-AD (current PDF) says the appeal to the Office of School Performance is due \"within 10 days\" without saying calendar or school days; no other PPS or Oregon source defines it. The page tells parents to count calendar days, which cannot make them late.",
+    "ODE's Complaint and Appeal Process flyer (last revised 7/2026) lists Civil Rights Support as 971-209-8278 in one place and 971-673-2777 in its footer; the ODE civil rights web pages give 971-673-2777. The page uses 971-673-2777 and the shared email."
   ],
   "facts": [
     {
@@ -491,6 +492,14 @@
     {
       "claim": "Portland 18.3 (2019), 8.6 (2021), 17.8 (2023), 18.0 (2025); US 19.5/15.0/19.2/19.7; Seattle 14.6/8.4/15.1/14.0; Los Angeles 12.8/10.1/15.3/16.0; San Francisco 14.3/8.6/11.0/10.2 (H23 Total, matches data/yrbs-h23.json); no Oregon state series.",
       "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "ODE civil rights page: Civil Rights Support, ODE.CivilRightsSupport@ode.oregon.gov or 971-673-2777.",
+      "url": "https://www.oregon.gov/ode/students-and-family/equity/civilrights/Pages/default.aspx"
+    },
+    {
+      "claim": "ODE Complaint and Appeal Process flyer, last revised 7/2026: footer contact ODE.CivilRightsSupport@ode.oregon.gov or 971-673-2777.",
+      "url": "https://www.oregon.gov/ode/students-and-family/equity/civilrights/SiteAssets/Lists/Complaint%20and%20Appeal%20Process%20Flyers/AllItems/ENGLISH%20Complaint%20and%20Appeal%20Process%20Flyer_accessible.pdf"
     }
   ]
 }

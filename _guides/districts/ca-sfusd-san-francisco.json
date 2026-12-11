@@ -378,13 +378,7 @@
     }
   ],
   "sources": "SFUSD <a href=\"https://www.sfusd.edu/know-your-rights/bullying-harassment\" rel=\"noopener\">Bullying and Harassment</a>, <a href=\"https://www.sfusd.edu/services/family-supports-services/report-a-concern/uniform-complaint-procedure\" rel=\"noopener\">Uniform Complaint Procedure</a>, <a href=\"https://www.sfusd.edu/departments/office-equity\" rel=\"noopener\">Office of Equity</a>, <a href=\"https://www.sfusd.edu/services/family-supports-services/sfusd-student-family-school-resource-link\" rel=\"noopener\">Resource Link</a> and <a href=\"https://www.sfusd.edu/about-sfusd/board-education\" rel=\"noopener\">Board of Education</a> pages, AR 5131.2, AR 1312.3 and the <a href=\"https://drive.google.com/file/d/1u-1iFSrUzeIX5AljHG7syt5zax-pdE5D/view?usp=sharing\" rel=\"noopener\">Bullying and Harassment Investigation handout</a>. <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">U.S. Office for Civil Rights</a>. California Department of Education <a href=\"https://www.cde.ca.gov/re/cp/uc/\" rel=\"noopener\">Uniform Complaint Procedures page</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
-  "unverified": [
-    "cde.ca.gov shows a CAPTCHA to scripts and the built-in browser, so neither CDE page linked here (Uniform Complaint appeals, special education complaints) was opened in this check. The special education one-year limit and copy-to-district rule are confirmed in the federal IDEA regulation (34 CFR 300.153) that CDE applies, not on CDE's own page.",
-    "The CDE's 60-day deadline to decide a Uniform Complaint appeal is from 5 CCR 4633 as reprinted by Cornell's Legal Information Institute, not an official state page.",
-    "No public page names which LEAD Assistant Superintendent supervises each school; the LEAD cohorts page requires a staff login.",
-    "The Board page says regular meetings are on the 2nd and 4th Tuesdays; the public comment page says the 2nd Tuesday. The page names no day.",
-    "Board seats were on the November 2026 ballot; members elected then were not yet listed on the SFUSD site, so the page names no members."
-  ],
+  "unverified": [],
   "facts": [
     {
       "claim": "Report bullying or harassment directly to the school site administrator, or online through the Student Family School Resource Link online request form; protected-class bullying may also be reported to the Office of Equity by filing a Uniform Complaint.",
@@ -479,12 +473,8 @@
       "url": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-7-complaint-policies-and-procedures/72-complaint-procedures-overview-chart"
     },
     {
-      "claim": "CDE UCP appeal must be written and signed, include the original complaint and the LEA's Investigation Report, within 30 calendar days; UCP office contact eeucpo@cde.ca.gov. (Not re-opened in the second check: CDE shows a CAPTCHA. The same appeal rules are in SFUSD AR 1312.3.)",
+      "claim": "CDE UCP appeal must be written and signed, include the original complaint and the LEA's Investigation Report, within 30 calendar days; UCP office contact eeucpo@cde.ca.gov (page opened in a browser, December 2026).",
       "url": "https://www.cde.ca.gov/re/cp/uc/"
-    },
-    {
-      "claim": "CDE must issue a written decision on an appeal within 60 days of receipt, extendable by agreement or exceptional circumstances (5 CCR 4633).",
-      "url": "https://www.law.cornell.edu/regulations/california/5-CCR-4633"
     },
     {
       "claim": "SFUSD board policy applies to SFUSD and the County Office of Education.",
@@ -581,6 +571,16 @@
     {
       "claim": "CDC YRBS H23 values for SF, US, Los Angeles, San Diego and New York City, 2011-2025, match the project's yrbs-h23.json extract.",
       "url": "https://yrbs-explorer.services.cdc.gov/"
+    },
+    {
+      "claim": "Education Code 33315(a)(4): CDE issues a written appeal decision within 60 days of receiving a UCP appeal, unless extended by written agreement or for documented exceptional circumstances.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33315"
     }
+  ],
+  "notes": [
+    "cde.ca.gov: the UCP page linked in step 5 (/re/cp/uc/) loaded in the built-in browser on 2026-12-11 and confirms the 30-day appeal and eeucpo@cde.ca.gov; other CDE pages then showed a Radware CAPTCHA, so the special education complaint page linked in step 7 was not opened. Its one-year limit and copy-to-district rule are confirmed in 34 CFR 300.153.",
+    "No public page names which LEAD Assistant Superintendent supervises each school (the LEAD cohorts page requires a staff login); the page tells parents to ask the school office or the Resource Link.",
+    "Meeting day: the Board page (checked 2026-12-11) says regular meetings are on the 2nd and 4th Tuesdays, but its December 2026 calendar shows meetings on December 1 and 15; the public comment page says the 2nd Tuesday. The page names no day.",
+    "Board members: the Board page (last updated July 14, 2026, checked 2026-12-11) still lists the members seated before the November 2026 election. The page names no members and links the Board page."
   ]
 }

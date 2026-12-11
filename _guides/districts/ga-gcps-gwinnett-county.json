@@ -320,7 +320,7 @@
     }
   },
   "laws": [
-    "<a href=\"https://www.legis.ga.gov/api/legislation/document/20232024/228288\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-751.4</strong></a>: defines bullying and cyberbullying, requires parent notice and anonymous reporting, bans retaliation.",
+    "<a href=\"https://www.legis.ga.gov/api/legislation/document/20232024/229669\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-751.4</strong></a>: defines bullying and cyberbullying, requires parent notice and anonymous reporting, bans retaliation.",
     "<a href=\"https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/student-and-athlete-conduct-behavior-code\" rel=\"noopener\"><strong>GCPS Student Conduct Behavior Code</strong></a>, Rules 4AE, 5AD and 5AE: bullying and cyberbullying, including off campus.",
     "<a href=\"https://www.gcpsk12.org/students/handbook-information-for-students-and-families/handbook/handbook/~board/handbook/post/student-complaints-and-grievances-procedure\" rel=\"noopener\"><strong>GCPS Procedure JCE</strong></a>: the discrimination complaint and appeal in step 5.",
     "<a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\"><strong>O.C.G.A. § 20-2-1160</strong></a>: your right to a formal hearing before the local Board and an appeal to the State Board.",
@@ -348,9 +348,8 @@
   ],
   "sources": "GCPS <a href=\"https://www.gcpsk12.org/schools/safety-and-security/bullying\" rel=\"noopener\">bullying page</a>, <a href=\"https://www.gcpsk12.org/students/report-a-concern\" rel=\"noopener\">Report a Concern</a>, <a href=\"https://www.gcpsk12.org/families/parents-bill-of-rights/addressing-concerns-at-school\" rel=\"noopener\">Addressing Concerns at School</a>, the Student Conduct Behavior Code, Policy and Procedure JCE, <a href=\"https://www.gcpsk12.org/schools/permissive-transfers\" rel=\"noopener\">permissive transfers</a> and the <a href=\"https://www.gcpsk12.org/about-us/board\" rel=\"noopener\">Board of Education</a>. Georgia Department of Education <a href=\"https://gadoe.org/state-board/formal-hearings-and-appeals/\" rel=\"noopener\">formal hearings and appeals</a>, discrimination complaint and special education complaint pages. <a href=\"https://apps.gadoe.org/GSHSSurveyResults/Pages/default.aspx\" rel=\"noopener\">Georgia Student Health Survey results</a>. Georgia General Assembly, SB 351 (2024). U.S. Department of Education Office for Civil Rights.",
   "unverified": [
-    "No GCPS bullying policy or procedure with investigation deadlines was found online. The handbook points to Policy JCD; its BoardDocs PDF could not be read as text, and the district policy library on Simbli requires a login. Step 3 relies on state law and the conduct code.",
-    "The text of O.C.G.A. § 20-2-751.4 was read in the House Rules Committee substitute to SB 351 (LC 49 1936S) on legis.ga.gov, not the codified section; Justia blocked automated access and the enrolled act was not opened. A bill tracker (not official) says SB 351 was signed in April 2024, effective July 1, 2025.",
-    "Two official versions of Procedure JCE conflict. The handbook version (linked) sends appeals to the Executive Director of Employee Relations and Compliance, decision in 10 business days. The HR page version (https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure) sends appeals to the School Improvement Team member, aims for 5 working days, and says district Title IX investigations take about 30 to 45 working days. The page follows the handbook and tells parents to confirm."
+    "Investigation deadline: the page says GCPS publishes no number of days. Policy JCD, the board's bullying policy, is not on the public BoardDocs site (its Policies tab is empty) and the Simbli policy library needs a login, so a deadline in JCD or a procedure under it could not be ruled out. Ask: \"Does Policy JCD or any GCPS procedure give a number of days to investigate a bullying report and tell the parent the result?\" Who: Office of Student Discipline, 770-513-6607, or Board Services, MySchoolBoard@gcpsk12.org.",
+    "Two official versions of Procedure JCE conflict. The handbook version (linked, undated, uses current Title IX terms) sends appeals to the Executive Director of Employee Relations and Compliance within 10 business days, decision aimed for in 10. The HR page version (https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-procedure, effective March 18, 2021) sends appeals to the School Improvement Team member within 10 working days, answer aimed for in 5, and says district Title IX investigations take about 30 to 45 working days. The page follows the handbook and tells parents to confirm. Ask: \"Which version of Procedure JCE is in force, and who receives a written appeal of a school's discrimination finding?\" Who: Employee Relations and Compliance, 678-301-6811."
   ],
   "facts": [
     {
@@ -398,12 +397,12 @@
       "url": "https://www.gcpsk12.org/about-us/careers/hr-support/title-ix-nondiscrimination-policies/student-complaints-and-grievances-policy"
     },
     {
-      "claim": "O.C.G.A. 20-2-751.4 (SB 351 text): definitions of bullying and cyberbullying; local policy must notify parent when a student is found to be a target or suspected victim, with referrals to counseling; third offense in grades 6-12 means alternative school; model policy requires prompt investigation, anonymous or named reporting, and no retaliation; technology/monitoring software review; no duty to provide transportation for a student transferred because of bullying.",
-      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/228288"
+      "claim": "O.C.G.A. 20-2-751.4 (SB 351 as passed, LC 49 1936S): definitions of bullying and cyberbullying; local policy must notify parent when a student is found to be a target or suspected victim, with referrals to counseling; third offense in grades 6-12 means alternative school; model policy requires prompt investigation, anonymous or named reporting, and no retaliation; technology/monitoring software review; no duty to provide transportation for a student transferred because of bullying.",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/229669"
     },
     {
-      "claim": "SB 351 (2024) signed April 23, 2024, Act 463, effective July 1, 2025 (bill tracker, not official).",
-      "url": "https://open.pluralpolicy.com/ga/bills/2023_24/SB351"
+      "claim": "SB 351 (2024): House passed the Rules Committee substitute and the Senate agreed to it; signed by the Governor April 23, 2024; Act 463; effective July 1, 2025.",
+      "url": "https://www.legis.ga.gov/legislation/66023"
     },
     {
       "claim": "O.C.G.A. 20-2-1160: formal hearing before the local board by letter to the superintendent; local board decision in writing within 15 days after the hearing; appeal to State Board filed with the local superintendent within 30 days; superintendent transmits within 10 days; appearing at a board meeting is not a formal hearing; if the board refuses a hearing, consult a private attorney.",
@@ -538,12 +537,19 @@
       "url": "https://apps.gadoe.org/GSHSSurveyResults/GSHS%20State%20Reports/2024/State%20Report%202024.xlsx"
     },
     {
-      "claim": "O.C.G.A. 20-2-751.4(b)(1) (SB 351 text): each local board of education shall adopt a policy that prohibits bullying.",
-      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/228288"
+      "claim": "O.C.G.A. 20-2-751.4(b)(1) (SB 351 as passed, LC 49 1936S): each local board of education shall adopt a policy that prohibits bullying.",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/229669"
     },
     {
       "claim": "Permissive transfer categories: permissive, childcare/hardship, medical/legal, children of employees, rezoned high school students (no bullying category).",
       "url": "https://www.gcpsk12.org/schools/permissive-transfers"
+    },
+    {
+      "claim": "SB 351/AP (as passed) is LC 49 1936S, the same text as the House Rules Committee substitute, including the amended O.C.G.A. 20-2-751.4.",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/229669"
     }
+  ],
+  "notes": [
+    "GCPS BoardDocs (go.boarddocs.com/ga/gcps) shows no active policies; gcpsk12.org pages refuse curl and were read in a browser."
   ]
 }

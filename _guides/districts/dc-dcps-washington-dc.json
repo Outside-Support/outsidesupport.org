@@ -82,11 +82,11 @@
               ],
               [
                 "Start investigating",
-                "1 day after the report (the DC Office of Human Rights says 2 days)"
+                "1 day after the report (the DC Office of Human Rights says 2 business days)"
               ],
               [
                 "Finish investigating and decide whether it was bullying",
-                "30 days after the report"
+                "30 days after the report (DC regulations say a written report within 10 school days)"
               ],
               [
                 "Tell you about the report",
@@ -138,21 +138,21 @@
             "rows": [
               [
                 "<strong>DCPS appeal</strong>",
-                "In writing, after a CARE Letter of Resolution. Only for new information, a procedural error or a conflict of interest",
-                "30 calendar days",
+                "In writing to the Chief Integrity Officer, dcps.cio@k12.dc.gov, after a CARE Letter of Resolution. Only for new information, a procedural error or a conflict of interest",
+                "10 calendar days to be safe. The 2021 DCPS policy says 30; DC regulations and CARE letters say 10",
                 "A panel reports in 20 calendar days; the Chief Integrity Officer decides within 20 more. Final"
               ],
               [
                 "<strong>DC Office of Human Rights</strong>, if DCPS didn't investigate properly or retaliated",
                 "Youth Bullying Prevention Act complaint: <a href=\"https://forms.dc.gov/ng/fa/Youth_Bullying_Prevention_Act_Complaint_Questionnaire_English\" rel=\"noopener\">online form</a> or OHR.Intake@dc.gov. Questions: bullyingprevention@dc.gov",
-                "None stated",
+                "1 year after the violation",
                 "None published"
               ]
             ]
           }
         },
         {
-          "p": "DC's <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">bullying law</a> gives either side 30 days to appeal and the district 30 days, or 45 with written reasons, to finish a second investigation. If you reported only to the principal, ask in writing who hears your appeal."
+          "p": "DC's <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">bullying law</a> gives either side 30 days to appeal and the district 30 days, or 45 with written reasons, to finish a second investigation. If you reported only to the principal, DC regulations say to file a written grievance with your school's Instructional Superintendent within 10 calendar days of the principal's report."
         }
       ]
     },
@@ -198,7 +198,7 @@
         {
           "ul": [
             "<strong>Victim transfer.</strong> A student who is the victim of a criminal offense at school, on school grounds, at a school activity or on the way to or from school can transfer. Ask Student Placement: student.placement@k12.dc.gov, (202) 939-2004.",
-            "<strong>Discretionary transfer.</strong> Send the <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Discretionary%20Out-of-Boundary%20Transfers%20Policy_UpdatedForm2018.pdf\" rel=\"noopener\">request form</a> to Student Placement (the form and the DCPS page give different email addresses, so call (202) 939-2004 to confirm) with a written statement and records from a doctor, psychologist, social worker or counselor. A committee recommends within 15 business days, then the Chancellor decides within 7 business days. DCPS approved none of 9 requests in 2025-26.",
+            "<strong>Discretionary transfer.</strong> Send the <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Discretionary%20Out-of-Boundary%20Transfers%20Policy_UpdatedForm2018.pdf\" rel=\"noopener\">request form</a> to student.placement@k12.dc.gov (the 2018 form shows an older address) with a written statement and records from a doctor, psychologist, social worker or counselor. A committee recommends within 15 business days, then the Chancellor decides within 7 business days. DCPS approved none of 9 requests in 2025-26.",
             "<strong>My School DC.</strong> Call (202) 888-6336 to join waitlists at other DCPS and charter schools. The 2026-27 mid-year window closes March 12, 2027."
           ]
         },
@@ -357,13 +357,7 @@
   ],
   "sources": "DCPS <a href=\"https://dcps.dc.gov/bullying\" rel=\"noopener\">Bullying Prevention page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/DCPS%20Bullying%20Prevention%20Policy.pdf\" rel=\"noopener\">Bullying Prevention Policy</a>, <a href=\"https://dcps.dc.gov/page/studentparentvisitor-grievance-process\" rel=\"noopener\">grievance process page</a>, <a href=\"https://dcps.dc.gov/sites/default/files/dc/sites/dcps/publication/attachments/Response-to-Grievances-Filed-by-Students-and-the-General-Public.pdf\" rel=\"noopener\">grievance policy</a>, <a href=\"https://dcps.dc.gov/page/office-integrity\" rel=\"noopener\">Office of Integrity</a> and <a href=\"https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers\" rel=\"noopener\">student placement transfers</a>. DC Office of Human Rights <a href=\"https://ohr.dc.gov/page/youth-bullying-prevention-program\" rel=\"noopener\">Youth Bullying Prevention Program</a>. D.C. Code <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.03\" rel=\"noopener\">§ 2-1535.03</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04\" rel=\"noopener\">§ 2-1535.04</a>, <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-172\" rel=\"noopener\">§ 38-172</a> and <a href=\"https://code.dccouncil.gov/us/dc/council/code/sections/38-2651\" rel=\"noopener\">§ 38-2651</a>. <a href=\"https://educationombudsman.dc.gov/page/services-support\" rel=\"noopener\">Ombudsman for Public Education</a>. <a href=\"https://osse.dc.gov/service/dc-youth-risk-behavior-survey-yrbs\" rel=\"noopener\">OSSE DC YRBS</a> and the <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "The DCPS Bullying Prevention Policy (November 2013) is still posted as current and sends formal complaints and appeals to the 5-B DCMR § 2405 grievance procedure. The October 2021 grievance policy says it supersedes earlier DCPS guidance and sets the CARE process and 30-day appeal. The page uses the 2021 appeal for CARE decisions, cites the statute's 30 days, and tells parents who reported only to the principal to ask in writing who hears the appeal.",
-    "The 2021 grievance policy does not say where to send a written appeal; the page says only 'in writing'.",
-    "OHR's FAQ (Nov. 2024) says investigations must start within 2 days; DCPS policy says 1 day. The page shows both.",
-    "OHR's FAQ lists (202) 519-3333 for the bullying program; the program web page lists (202) 727-4559 as the OHR desk phone. The page shows no program phone; it uses (202) 727-4559 only as OHR's main number, which the OHR complaint page confirms.",
-    "No filing deadline or response time for an OHR Youth Bullying Prevention Act complaint is published on OHR pages or the form; the table says so.",
-    "The 2018 discretionary transfer form says to send it to student.placement@dc.gov; the DCPS placement page lists student.placement@k12.dc.gov. The page tells parents to call Student Placement to confirm.",
-    "No DCPS page gives a process timeline for victim transfers; the page states none."
+    "Appeal deadline for a DCPS bullying decision: the October 2021 grievance policy gives 30 calendar days after a CARE Letter of Resolution; 5-B DCMR § 2405 (effective 2014, not repealed on dcregs) and the most recent posted CARE letters (2022) give 10 calendar days, sent to the Chief Integrity Officer, and send appeals from a principal's report to the Instructional Superintendent within 10 calendar days. D.C. Code § 2-1535.04 allows 30 days. The page tells parents to file within 10. Ask: \"For a bullying finding from a principal or a CARE Letter of Resolution, who receives the appeal and how many days do I have?\" Who: CARE Team, dcps.care@k12.dc.gov, (202) 442-5405."
   ],
   "facts": [
     {
@@ -593,6 +587,39 @@
     {
       "claim": "DC law: written appeal within 30 days of the conclusion of the investigation; secondary investigation within 30 days, up to 15 more if set out in writing.",
       "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04"
+    },
+    {
+      "claim": "OHR Comprehensive Guide to Investigating Bullying Incidents (October 2025): investigations must begin within 2 business days and be completed within 30 calendar days; appeal in writing within 30 days to an employee of higher authority not involved in the initial investigation; secondary investigation within 30 days, up to 15 more with written reasons; OHR complaints against the covered entity must be filed within one year of the alleged violation.",
+      "url": "https://ohr.dc.gov/sites/default/files/dc/sites/ohr/Guide%20to%20Bullying%20Investigations_10.23.2025.pdf"
+    },
+    {
+      "claim": "D.C. Code § 2-1535.04: written appeal to the higher-level authority designated to hear appeals within 30 days of the conclusion of the investigation; secondary investigation within 30 days, up to 15 more with written reasons; party must be told of redress under the Human Rights Act.",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-1535.04"
+    },
+    {
+      "claim": "5-B DCMR § 2405 (final rule, effective October 3, 2014): bullying victims may complain to any teacher, administrator or counselor; principal or designee meets the grievant within 1 school day and completes a written report within 10 school days; a dissatisfied grievant may file a written grievance with the Instructional Superintendent within 10 calendar days of the principal's report; then a review panel and a final decision by the Instructional Superintendent.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/Section2405StudentGrievanceProcedure.pdf"
+    },
+    {
+      "claim": "DCMR 5-B2405 Student Grievance Procedure: effective 10/3/2014 (61 DCR 10279); no repeal shown; 2023 proposed rulemaking only.",
+      "url": "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=5-B2405"
+    },
+    {
+      "claim": "CARE Letter of Response (November 2, 2022): appeals in writing, received within 10 calendar days, to the Office of Integrity by mail to 1200 First St., NE, 10th Floor, Attn: CIO or by email to dcps.cio@k12.dc.gov.",
+      "url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/page_content/attachments/4236%20LOR%20REDACTED.pdf"
+    },
+    {
+      "claim": "DCPS student placement transfers page lists student.placement@k12.dc.gov and (202) 939-2004.",
+      "url": "https://dcps.dc.gov/service/non-traditional-and-student-placement-transfers"
     }
+  ],
+  "notes": [
+    "Settled 2026-12-11: posted CARE Letters of Resolution (2022) send appeals to the Office of Integrity / Chief Integrity Officer, dcps.cio@k12.dc.gov or 1200 First St. NE, 10th Floor, Attn: CIO. The page now names the email.",
+    "Investigation start: the DCPS Bullying Prevention Policy says 1 day; OHR's October 2025 investigations guide and its November 2024 FAQ say 2 business days. The page shows both.",
+    "OHR's Youth Bullying Prevention Program phone is (202) 519-3333 in its FAQ and October 2025 guide (listed with a staff member's name); the program web page lists (202) 727-4559, OHR's main number. The page shows only (202) 727-4559 as OHR's main number.",
+    "OHR publishes no response time for a Youth Bullying Prevention Act complaint; the table says so. The 1-year filing limit is now on the page from OHR's October 2025 guide.",
+    "No DCPS page gives a process timeline for victim transfers; the page gives none.",
+    "A 2023 proposed rulemaking (70 DCR, Vol 70/36) would replace 5-B DCMR Ch. 24 grievance rules with a new Ch. 4; dcregs shows it as proposed only.",
+    "Step 3 now shows both investigation deadlines: 30 days in the DCPS Bullying Prevention Policy and 10 school days for a written report in 5-B DCMR § 2405.5(f)(2)."
   ]
 }

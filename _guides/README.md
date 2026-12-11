@@ -113,3 +113,7 @@ Survey values for the CDC group are already in `data/yrbs-h23.json`.
 
 Large districts left out because no survey trend was found: Dallas ISD, Wake County, Charlotte-Mecklenburg,
 Hillsborough, Orange and Palm Beach counties (FL, CDC ends 2021), Cypress-Fairbanks.
+
+## `unverified` vs `notes`
+
+`unverified` is only for things the published page states or depends on that a parent could act on wrongly (a phone, email, deadline, where to send something, whether a route exists). Everything else goes in `notes`: background, things left off the page on purpose, and records of sites that block scripts. Neither list is rendered.

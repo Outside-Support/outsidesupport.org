@@ -152,7 +152,7 @@
             "rows": [
               [
                 "<strong>Newark Board of Education hearing</strong>",
-                "Written request to the Board Secretary, 765 Broad Street. Held in closed session",
+                "Written request to the Board Secretary, 765 Broad Street, Newark, NJ 07102. Call the district at 973-733-7333 to confirm where to send it. Held in closed session",
                 "60 calendar days after you get the written results",
                 "Hearing within 10 days of your request (the state rule says 10 business days). Written decision at the next Board meeting"
               ],
@@ -182,7 +182,7 @@
       "who": "Newark Board of Education · State legislators",
       "blocks": [
         {
-          "p": "The nine members of the <strong>Newark Board of Education</strong> are elected by Newark voters for three-year terms, with elections every April. The Board sets the bullying policy and hears bullying appeals."
+          "p": "The nine members of the <strong>Newark Board of Education</strong> are elected citywide by Newark voters for three-year terms, with elections every April. The Board sets the bullying policy and hears bullying appeals."
         },
         {
           "ul": [
@@ -358,10 +358,13 @@
   ],
   "sources": "Newark Public Schools <a href=\"https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/\" rel=\"noopener\">HIB page</a>, <a href=\"https://www.nps.k12.nj.us/departments/student-support-services/studentlife/harassment-intimidation-bullying/anti-bullying-specialists/\" rel=\"noopener\">anti-bullying specialists</a>, Board Policy 5131.1, <a href=\"https://www.nps.k12.nj.us/title-ix/\" rel=\"noopener\">Title IX</a>, <a href=\"https://www.nps.k12.nj.us/departments/office-ombudsman/\" rel=\"noopener\">Ombudsman</a> and <a href=\"https://www.nps.k12.nj.us/board-of-education/\" rel=\"noopener\">Board of Education</a> pages. <a href=\"https://newarkenrolls.org/faqs/\" rel=\"noopener\">Newark Enrolls</a>. New Jersey Department of Education <a href=\"https://www.nj.gov/education/safety/sandp/hib/hibassistance.shtml\" rel=\"noopener\">HIB information for families</a>, <a href=\"https://www.nj.gov/education/cd/\" rel=\"noopener\">Office of Controversies and Disputes</a> and <a href=\"https://www.nj.gov/education/about/counties/\" rel=\"noopener\">County Offices of Education</a>. P.L. 2021, c. 338 and N.J.A.C. 6A:16. New Jersey <a href=\"https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/learn-how-to-file-a-complaint/\" rel=\"noopener\">Division on Civil Rights</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Board hearing timing: state law and Policy 5131.1 say the hearing is held within 10 days of the request; N.J.A.C. 6A:16-7.7 says 10 business days. The page shows both.",
-    "State law requires each district to offer an online version of the HIB 338 form for parents. No NPS online form was found; the district's HIB page links only the state PDFs.",
-    "No direct phone or email for the Board Secretary was found; the page gives the central office address for hearing requests.",
-    "Whether Newark Board members are elected citywide (at-large) was not confirmed on an official page, so the page does not say."
+    "No direct phone or email for the Board Secretary was found (the School Business Administrator page does not use the title); the page gives the central office address and tells parents to confirm by phone. Question: \"Where and to whom should a parent send a written request for a Board hearing on an HIB decision, and is there an email for the Board Secretary?\" Ask: Newark Public Schools main line, 973-733-7333 (hello@nps.k12.nj.us)."
+  ],
+  "notes": [
+    "Board hearing timing: N.J.S.A. 18A:37-15 and Policy 5131.1 say within 10 days of the request; N.J.A.C. 6A:16-7.7 says 10 business days. Both are confirmed and the page shows both.",
+    "State law requires an online HIB 338 form for parents. The NPS HIB page links only the state PDFs; the only Google Form linked in that page's sidebar is for records requests. The page sends parents to the PDF and does not mention an online form.",
+    "The NPS Board page says members \"represent various parts of the city\"; the Essex County Clerk's April 2026 results show one Newark School District contest (vote for 3) for the whole district, so the page says citywide.",
+    "essexclerk.com election results load through a script; the results themselves are on results.enr.clarityelections.com, linked from essexclerk.com/Election/."
   ],
   "facts": [
     {
@@ -527,6 +530,14 @@
     {
       "claim": "HIB 338 Form for Families: investigation completed not later than 10 school days from the written report.",
       "url": "https://nj.gov/education/safety/sandp/hib/docs/HIB_Incident_Form_ForFamilies.pdf"
+    },
+    {
+      "claim": "April 2026 school election (Essex County Clerk): one contest, Board of Education - Newark School District, vote for 3, plus one unexpired-term contest, vote for 1, across the whole district.",
+      "url": "https://results.enr.clarityelections.com/NJ/Essex/126190/web.345435/#/summary"
+    },
+    {
+      "claim": "Newark Board of Education, 765 Broad Street, Newark, NJ 07102, 973-733-7333.",
+      "url": "https://www.nps.k12.nj.us/board-of-education/"
     }
   ]
 }

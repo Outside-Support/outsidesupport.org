@@ -94,7 +94,7 @@
               ],
               [
                 "Meet with your child to check the bullying has stopped",
-                "10 school days"
+                "10 school days after your report (state law)"
               ]
             ]
           }
@@ -207,7 +207,7 @@
         },
         {
           "ul": [
-            "Make the request citing NRS 388.1351 and Policy 5137. The district picks the school with you.",
+            "Make the request in writing citing NRS 388.1351 and Policy 5137. Neither names the office that receives it, so ask the Safe and Respectful Learning Environments Department (step 4) where to send it. The district picks the school with you.",
             "If the other student is also moved, it can't be to your child's new school.",
             "No deadline is set for the move.",
             "Without a finding, apply for Open Enrollment to a school with open seats, by January 12, 2027 for 2027-28 or March 22 to August 20, 2027. If a school has more applicants than seats, a lottery decides. Your child must stay at least a year. 702-799-1040, CCSDOpenEnrollment@nv.ccsd.net."
@@ -333,11 +333,13 @@
   ],
   "sources": "CCSD <a href=\"https://aptg.co/trjn70\" rel=\"noopener\">Policy 5137</a>, <a href=\"https://aptg.co/1Rs9Mf\" rel=\"noopener\">Regulation 1213.1</a>, <a href=\"https://www.ccsd.net/page/board-of-school-trustees/\" rel=\"noopener\">Board of School Trustees</a> and <a href=\"https://aptg.co/ynQs-k\" rel=\"noopener\">administrative directory</a>. Nevada Department of Education <a href=\"https://doe.nv.gov/offices/osrle/school-safety/bullying\" rel=\"noopener\">bullying page</a>. <a href=\"https://www.leg.state.nv.us/NRS/NRS-388.html\" rel=\"noopener\">NRS</a> and <a href=\"https://www.leg.state.nv.us/NAC/NAC-388.html\" rel=\"noopener\">NAC</a> Chapter 388. Nevada Youth Risk Behavior Survey <a href=\"https://scholarwolf.unr.edu/server/api/core/bitstreams/2bfcec72-3bed-414f-8304-11b22e62c9d5/content\" rel=\"noopener\">Clark County reports</a>. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "Investigation deadline: CCSD Policy 5137 (last revised November 18, 2021) says 2 school days, or 3 with extenuating circumstances. NRS 388.1351, as amended in 2023 and 2025, says 5 school days, or 7, \"to the greatest extent practicable\". The page shows both and the email cites the policy.",
-    "Follow-up meeting: NRS 388.1351 counts the 10 school days from the report; Policy 5137 counts them from the written report. The page says only \"10 school days\".",
-    "SafeVoice phone: the state SafeVoice page gives 1-833-216-7233; the state bullying page prints 1-(800)-216-7233. The page uses the 833 number.",
-    "No CCSD page names who receives a request for a new school under NRS 388.1351(11). The law addresses it to the board of trustees; the page tells parents to make the request citing the law and policy, without naming an office.",
-    "No Nevada state civil-rights agency route for public school students was confirmed, so step 7 lists only the federal Office for Civil Rights."
+    "No CCSD page names who receives a request for a new school under NRS 388.1351(11); the law addresses it to the board of trustees and Policy 5137 to \"the District\". The page tells parents to ask the Safe and Respectful Learning Environments Department where to send it. Question: \"Which office receives a parent's written request for reassignment to a different school under NRS 388.1351(11) and Policy 5137?\" Ask: Safe and Respectful Learning Environments Department, 702-799-8484, srleo@nv.ccsd.net."
+  ],
+  "notes": [
+    "Investigation deadline: Policy 5137 (last revised November 18, 2021) sets 2 school days, or 3 with extenuating circumstances; NRS 388.1351(5) as codified on leg.state.nv.us (amended through 2025) sets 5, or 7, \"to the greatest extent practicable\". The policy is stricter and fits inside the law, so the page shows both and the email holds the school to the policy.",
+    "The state bullying page (doe.nv.gov/offices/osrle/school-safety/bullying) prints the SafeVoice hotline as 1-(800)-216-7233; the SafeVoice program site and the NDE SafeVoice page both give 1-833-216-SAFE (7233), which the page uses.",
+    "Nevada Equal Rights Commission: NRS 651.050(3)(k) lists \"nursery, private school or university or other place of education\" as public accommodations; public K-12 schools are not named, and the NERC pages on detr.nv.gov return 403 to scripts. Left off the page; step 7 lists only the federal Office for Civil Rights.",
+    "detr.nv.gov (NERC) returns 403 to scripts; nerc.nv.gov does not resolve."
   ],
   "facts": [
     {
@@ -539,6 +541,18 @@
     {
       "claim": "Policy 5137 names no report form; reports go to a teacher, counselor or school administrator, or via SafeVoice.",
       "url": "https://aptg.co/trjn70"
+    },
+    {
+      "claim": "NRS 388.1351(5) and (8) as currently codified (amended 2023, 2025): investigation within 5 school days, plus 2 with extenuating circumstances, to the greatest extent practicable; meeting with the victim not later than 10 school days after receiving the report.",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-388.html"
+    },
+    {
+      "claim": "SafeVoice: call 1-833-216-SAFE (7233).",
+      "url": "https://safevoicenv.org/"
+    },
+    {
+      "claim": "NRS 651.050(3)(k): places of public accommodation include any nursery, private school or university or other place of education.",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-651.html"
     }
   ]
 }

@@ -267,12 +267,12 @@
     }
   ],
   "sources": "M-DCPS <a href=\"https://studentservices.dadeschools.net/#!/fullWidth/3709\" rel=\"noopener\">Bullying and Harassment page</a>, <a href=\"https://api.dadeschools.net/WMSFiles/94/pdfs/Bullying%20-%20Summary%20of%20Reporting%20Procedures.pdf\" rel=\"noopener\">Summary of Reporting Procedures</a>, the Policy Against Bullying and Harassment, Board Policies 5517.01, 5517.02, 5131 and 9130, the 2025-26 <a href=\"https://pdfs.dadeschools.net/Bdarch/2025/Bd091025/agenda/COSC-Secondary.pdf\" rel=\"noopener\">Code of Student Conduct</a>, the department directory and the <a href=\"https://www.dadeschools.net/SchoolBoard/information\" rel=\"noopener\">School Board site</a>. Miami-Dade County <a href=\"https://www.miamidade.gov/elections/library/reports/elected-officials.pdf\" rel=\"noopener\">Supervisor of Elections</a>. Florida Statutes §§ 1006.147 and 1002.40. Florida Department of Education <a href=\"https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/hope/\" rel=\"noopener\">Hope Scholarship page</a>. U.S. Department of Education Office for Civil Rights.",
-  "unverified": [
-    "The bullying appeal (15 workdays to the Region Office or Division of Student Services) is in the 2022 incorporated policy document; Policy 5517.01 was given a technical correction on June 18, 2025, and no later version of the incorporated document was found.",
-    "Division of Student Services phone: the live district directory lists 305-995-7338 (fax 305-995-7337); a 2023 district parent guide lists 305-816-0436, and an older copy of the anonymous PDF form (Anonymous Reporting Form_2022_Updated.pdf) gives fax 305-816-0437. The page uses the directory and links the district forms-site copy of FM-7229, which gives 305-995-7337.",
-    "No official address lookup for School Board districts was found; the page sends parents to the Board members page and the Board office phone.",
-    "The M-DCPS Hope Scholarship application form itself was not found online; Policy 5131 says to submit it to the Region Office.",
-    "No Florida state civil-rights agency route for K-12 student harassment complaints was confirmed; the state Office of Equal Educational Opportunity page lists contacts but no complaint form.",
+  "unverified": [],
+  "notes": [
+    "Division of Student Services phone: the live district directory lists 305-995-7338 (fax 305-995-7337), and the forms-site copy of FM-7229 also gives fax 305-995-7337. Older documents give other numbers (a 2023 parent guide: 305-816-0436; Anonymous Reporting Form_2022_Updated.pdf: fax 305-816-0437). The page uses the current directory.",
+    "No official address lookup for School Board member districts was found; the page sends parents to the Board members page and the Board office phone.",
+    "The M-DCPS Hope Scholarship application form itself is not online; Policy 5131 says to submit the application to the Region Office, which is what the page says.",
+    "No Florida state civil-rights agency route for K-12 student harassment complaints was confirmed; the state Office of Equal Educational Opportunity page lists contacts but no complaint form. The page lists only what OEEO's page says.",
     "The district's old civil rights web address (hrdadeschools.net/civilrights), still printed in the 2025-26 Code of Student Conduct, now serves an unrelated gambling site. It is not linked.",
     "dadeschools.net, fldoe.org, ed.gov and flhealthcharts.gov pages block or break under scripts; the dadeschools.net, fldoe.org and ed.gov pages were opened and read in a browser on 2026-12-11. floridaschoolchoice.org returned 403 and is not linked.",
     "No survey chart: the CDC YRBS series for Miami-Dade ends in 2017. The Florida Youth Tobacco Survey has no bullying item. The Florida Youth Substance Abuse Survey publishes county data (2024: 52.7% of Miami-Dade students vs 58.5% statewide said they had been taunted, teased, name-called or excluded in a mean way), but that item is not 'bullied at school', so it is not shown."
@@ -465,6 +465,14 @@
     {
       "claim": "School Board page: nine members, four-year terms, single-member districts; sets district policy and appoints a superintendent; Board Members reached at (305) 995-1334.",
       "url": "https://www.dadeschools.net/SchoolBoard/members"
+    },
+    {
+      "claim": "Policy 5517.01 (revised 01.22.2022, technical correction 06.18.2025) incorporates by reference the Policy Against Bullying and Harassment, linked from the policy as 'Policy Against Bullying and Harassment - Final Reading-2.pdf'.",
+      "url": "https://go.neola.com/sbmd-fl/policy/policy-manual/po5517.01"
+    },
+    {
+      "claim": "Incorporated Policy Against Bullying and Harassment, Appeals Process: a student/parent who disagrees with the school's final determination may submit a letter of appeal within 15 workdays to the Region Office or Division of Student Services.",
+      "url": "https://api.dadeschools.net/WMSFiles/94/pdfs/Policy%20Against%20Bullying%20and%20Harassment%20-%20Final%20Reading-2.pdf"
     }
   ]
 }

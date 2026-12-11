@@ -362,8 +362,11 @@
   ],
   "sources": "APS <a href=\"https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention\" rel=\"noopener\">Procedural Directive PJ8</a>, PJ14, PJ53 and PK6, the 2026-27 <a href=\"https://www.aps.edu/schools/student-handbook\" rel=\"noopener\">APS Handbook for Student Success</a>, <a href=\"https://www.aps.edu/equal-opportunity-services\" rel=\"noopener\">Equal Opportunity Services</a>, the <a href=\"https://www.aps.edu/service-center\" rel=\"noopener\">Service Center</a> and the <a href=\"https://www.aps.edu/about-us/board\" rel=\"noopener\">Board of Education</a>. New Mexico <a href=\"https://www.nmlegis.gov/handouts/ALESC%20111919%20Item%2018%20A.5%20-%20ADOPTED%20RULE%20Safe%20Schools%20for%20All%20Students.pdf\" rel=\"noopener\">6.12.7 NMAC</a>, Public Education Department and Human Rights Bureau. <a href=\"https://yrbs-explorer.services.cdc.gov/\" rel=\"noopener\">CDC Youth Risk Behavior Survey</a>.",
   "unverified": [
-    "PJ8 (last revised May 2013) has no investigation deadline, written outcome, safety support plan or appeal, although 6.12.7.8 NMAC (2019) requires a safety support plan and an appeal process. The page shows both and tells parents to ask the Service Center how to appeal; no APS page describing a bullying appeal was found.",
-    "The 6.12.7 NMAC text was read from the adopted 2019 rule posted by the Legislature (nmlegis.gov) and matches the current text on Cornell LII, which lists no amendment after 11/12/2019. The official State Records Center copy (srca.nm.gov) was not reachable."
+    "PJ8 (still last revised May 22, 2013, on aps.edu as of 2026-12-11) has no investigation deadline, written outcome, safety support plan or appeal, although 6.12.7.8 NMAC requires an appeal process for a targeted student and a student safety support plan. No APS page describing a bullying appeal was found; the page shows both and tells parents to ask the Service Center in writing. Question: \"What is APS's appeal process for a student who is the target of bullying and unsatisfied with the investigation, as 6.12.7.8 NMAC requires, who decides it, and by when?\" Ask: APS Student, Parent and Employee Service Center, 505-855-9040, servicecenter@aps.edu."
+  ],
+  "notes": [
+    "The official State Records Center copy of 6.12.7 NMAC (06.012.0007.html, opened 2026-12-11 through srca.nm.gov's Title 6 file list) matches the 2019 adopted rule; its history note shows no amendment after the 11/12/2019 replacement.",
+    "srca.nm.gov's old /parts/ URLs and aps.edu pages return 403 to scripts; both were read in a browser on 2026-12-11. srca.nm.gov serves rule files through a file service at prod-rf-lambda.rtssaas.com."
   ],
   "facts": [
     {
@@ -533,6 +536,14 @@
     {
       "claim": "Transfer FAQs: current-year applications any time during the school year, reviewed weekly; one transfer per year; ten calendar days to accept.",
       "url": "https://www.aps.edu/schools/transfers/transfer-faqs"
+    },
+    {
+      "claim": "6.12.7 NMAC, official State Records Center copy: 6.12.7.8 requires an appeal process for a student who is accused or targeted and unsatisfied with the initial investigation, and a student safety support plan for targets; staff notify the designated administrator within two calendar days; history shows the part effective 11/12/2019 with no later amendment.",
+      "url": "https://prod-rf-lambda.rtssaas.com/PublicFiles/d89c47bd0d70402dba89b03a22bda6d1/9e7c4174-f2c5-496d-824f-a205282541af/06.012.0007.html"
+    },
+    {
+      "claim": "PJ8 shows Revised: October 15, 2010 and Revised: May 22, 2013 as its latest revision.",
+      "url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/bullying-and-cyberbullying-prevention"
     }
   ]
 }

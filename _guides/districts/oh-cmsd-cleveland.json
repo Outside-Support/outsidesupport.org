@@ -204,7 +204,7 @@
           "ul": [
             "<strong>Bullying about race, national origin, sex or disability.</strong> File with the federal <a href=\"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr\" rel=\"noopener\">Office for Civil Rights</a> ordinarily within 180 days of the last act of discrimination. OCR handles Ohio from its Denver office: 303-844-5695, OCR.Denver@ed.gov.",
             "<strong>Your child has an IEP.</strong> File a <a href=\"https://education.ohio.gov/Topics/Special-Education/Dispute-Resolution\" rel=\"noopener\">state special education complaint</a> with the Ohio Department of Education and Workforce within one year: oeccomplaints@education.ohio.gov. Findings are due within 60 days.",
-            "<strong>A licensed educator is involved.</strong> Use the Ohio State Board of Education’s Citizen Reporting Form. For the current form or help completing it, call 855-983-4868 or email contact.center@sboe.ohio.gov.",
+            "<strong>A licensed educator is involved.</strong> Use the Ohio State Board of Education’s <a href=\"https://dam.assets.ohio.gov/image/upload/sboe.ohio.gov/Professional-Conduct/Citizen-Reporting-Form.pdf\" rel=\"noopener\">Citizen Reporting Form (PDF)</a>. For help completing it, call 855-983-4868 or email contact.center@sboe.ohio.gov.",
             "<strong>Threats or assault.</strong> Call 911, or CMSD Safety and Security dispatch at 216-838-7777.",
             "<strong>Anonymous tip.</strong> Safer Ohio School Tip Line: call or text 844-723-3764, 24 hours a day."
           ]
@@ -537,6 +537,10 @@
     {
       "claim": "Policy AC complaint form is submitted to the Director of EEO/Title IX Coordinator, 216-838-0070, TitleIX_EEO@ClevelandMetroSchools.org.",
       "url": "https://resources.finalsite.net/images/v1745947007/clevelandmetroschoolsorg/u0a0fxyhawy5g2hpmmp6/policyaccomplaintform.pdf"
+    },
+    {
+      "claim": "Citizen Reporting Form for misconduct by a licensed educator.",
+      "url": "https://dam.assets.ohio.gov/image/upload/sboe.ohio.gov/Professional-Conduct/Citizen-Reporting-Form.pdf"
     },
     {
       "claim": "Parents can use the Citizen Reporting Form for licensed educator misconduct. Form assistance is available at 855-983-4868 or contact.center@sboe.ohio.gov.",

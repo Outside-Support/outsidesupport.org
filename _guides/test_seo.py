@@ -1,0 +1,94 @@
+"""Run with python3 -B -m unittest discover -s _guides after rebuilding."""
+import html
+import json
+import re
+import unittest
+import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import build
+
+ROOT = Path(build.ROOT)
+DISTRICTS = [json.loads(path.read_text()) for path in sorted((ROOT / "_guides/districts").glob("*.json"))]
+
+
+def structured_data(page):
+    return json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)[1])
+
+
+class GuideTests(unittest.TestCase):
+    def test_navigation_and_canonicals(self):
+        sitemap = ET.parse(ROOT / "sitemap.xml")
+        urls = [loc.text for loc in sitemap.findall(".//{*}loc")]
+        self.assertEqual(len(set(urls)), len(urls))
+        titles = set()
+        for url in urls:
+            path = urlsplit(url).path.lstrip("/")
+            page = (ROOT / (path + "index.html" if url.endswith("/") else path)).read_text()
+            self.assertIn(f'rel="canonical" href="{url}"', page)
+            self.assertNotIn('content="noindex"', page)
+            nav = re.search(r"<nav\b.*?</nav>", page, re.S)[0]
+            self.assertIn('href="/report-bullying/"', nav)
+            titles.add(html.unescape(re.search(r"<title>(.+?)</title>", page)[1]))
+        self.assertEqual(len(urls), len(titles))
+
+    def test_published_guides(self):
+        org = structured_data((ROOT / "index.html").read_text())
+        self.assertEqual(org["@type"], "Organization")
+        self.assertTrue((ROOT / urlsplit(org["logo"]).path.lstrip("/")).is_file())
+        self.assertEqual(structured_data((ROOT / "report-bullying/index.html").read_text())["publisher"]["@id"], org["@id"])
+        paths = {build.url_path(d): d for d in DISTRICTS}
+        source_map = (ROOT / "report-bullying/guide-sources.js").read_text()
+        self.assertEqual(json.loads(source_map.split(" = ", 1)[1].strip().rstrip(";")),
+                         {p: d["key"] for p, d in paths.items()})
+        incoming = Counter()
+        for path, d in paths.items():
+            with self.subTest(path=path):
+                page = (ROOT / path[1:] / "index.html").read_text()
+                self.assertNotIn("claude:search", page)
+                self.assertNotIn("search_summary", d)
+                title = html.unescape(re.search(r"<title>(.+?)</title>", page)[1])
+                self.assertIn(d["district_name"].lower(), title.lower())
+                self.assertIn(d["alternate_names"][0], title)
+                article = next(a for a in structured_data(page)["@graph"] if a["@type"] == "Article")
+                for role in ("author", "publisher"):
+                    self.assertEqual(article[role]["@id"], org["@id"])
+                self.assertEqual(article["datePublished"], d["published"])
+                self.assertEqual(article["dateModified"], d["updated"])
+                self.assertLessEqual(d["published"], d["updated"])
+                related = re.search(r'<ul class="others">(.*?)</ul>', page, re.S)[1]
+                links = re.findall(r'href="(/report-bullying/[^"]+/)"', related)
+                self.assertNotIn(path, links)
+                self.assertEqual(len(links), min(6, len(paths) - 1))
+                self.assertEqual(len(set(links)), len(links))
+                self.assertTrue(set(links) <= paths.keys())
+                local = {p for p, other in paths.items() if p != path and other["state_code"] == d["state_code"]}
+                if len(local) <= 6:
+                    self.assertTrue(local <= set(links))
+                incoming.update(links)
+        self.assertEqual(dict(incoming), {p: min(6, len(paths) - 1) for p in paths})
+
+    def test_deterministic_recommendations_and_small_sets(self):
+        for size in (1, 2, 4, 6, 7, 8, len(DISTRICTS)):
+            group = DISTRICTS[:size]
+            actual = build.related_guides(group)
+            self.assertEqual(actual, build.related_guides(list(reversed(group))))
+            for key, picks in actual.items():
+                self.assertEqual(len({p["key"] for p in picks}), min(6, size - 1))
+                self.assertNotIn(key, [p["key"] for p in picks])
+
+    def test_published_is_required_and_independent(self):
+        original = DISTRICTS[0]
+        later = dict(original, updated="2030-01-01")
+        page = build.page(later, [], "", "")
+        article = next(a for a in structured_data(page)["@graph"] if a["@type"] == "Article")
+        self.assertEqual(article["datePublished"], original["published"])
+        self.assertEqual(article["dateModified"], "2030-01-01")
+        for value in (None, "bad", "2031-01-01"):
+            broken = dict(later, published=value)
+            if value is None:
+                del broken["published"]
+            with self.assertRaises(SystemExit):
+                build.validate(broken, "fixture")

@@ -5,7 +5,7 @@ One page per school district at `/report-bullying/<state>/<slug>/`, built from a
 ```
 _guides/districts/<state>-<slug>.json   one file per district (the only thing you write)
 _guides/guide.css, guide.js             shared styling and chart code
-_guides/build.py                        builds every page, the index and the sitemap entries
+_guides/build.py                        builds the pages, directory, sitemap entries and guide-sources.js
 ```
 
 Build: `python3 _guides/build.py`. Never edit files under `report-bullying/` by hand; they are overwritten.
@@ -19,7 +19,36 @@ Build: `python3 _guides/build.py`. Never edit files under `report-bullying/` by 
 4. Second pass by someone else: open every URL in `facts` and confirm the claim is on that page.
 
 `slug` is `<abbreviation parents search for>-<place>`, lower case, e.g. `lausd-los-angeles`.
-`key` is the short analytics label, e.g. `lausd`.
+`key` is a unique, stable, public analytics label such as `lausd`. Use the common acronym
+as the first entry in `alternate_names`. Include it and the district name in the page title.
+
+Set `published` once to the original publication date. Set `updated` to the last substantive
+revision. Both use YYYY-MM-DD. The initial 25 publication dates come from the Article
+markup in commit `2d99b25`. A new guide needs its own dates, even when copied from a template.
+
+Set `location` to [latitude, longitude] for the district, rounded to two decimal places.
+The first 25 pairs use INTPTLAT and INTPTLONG from the [Census Bureau’s 2026 unified school
+district Gazetteer](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_unsd_national.zip).
+These points are used only at build time. The generator favors same-state and nearby guides,
+exchanging pairs of links to keep the same number of incoming and outgoing recommendations
+for every guide. The directory link is separate.
+
+## Testing changes
+
+Run from the repository root with Python 3 and Node.js 18 or later.
+
+```sh
+python3 _guides/build.py
+python3 -B -m unittest discover -s _guides
+node --test _guides/test_contact.js
+```
+
+The contact tests simulate the form endpoint and Google tags. A confirmed `interest-home`
+submission sends `generate_lead` to GA4. School referrals retain their existing Ads conversion.
+The `lead_source` is `district_guide`, `guide_directory` or `website`. For a direct visit from
+a known district page, `guide` uses the same public key as `guide_cta_click`. When a referrer is
+unavailable or a visitor goes through another page, the event falls back to `website`.
+The event parameters contain no form values. No tracking cookies or storage are added by this code.
 
 ## Research rules
 

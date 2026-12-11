@@ -14,6 +14,7 @@
   <meta property="og:image" content="https://outsidesupport.org/video-poster.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,300&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site-nav.css" />
   <link rel="icon" type="image/png" href="favicon.png?v=3" />
   <link rel="stylesheet" href="contact.css?v=4" />
   <script src="contact-config.js" defer></script>
@@ -53,33 +54,9 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ── NAV ── */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      background: rgba(249,247,244,0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--rule);
-      padding: 0 2rem;
-      height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .nav-logo { display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; }
-    .nav-logo-main { font-family: 'Fraunces', serif; font-weight: 500; font-size: 1.2rem; color: var(--teal-dark); letter-spacing: -0.01em; }
-    .nav-logo-sub { font-size: 0.65rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid-gray); }
-    .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
-    .nav-links a { text-decoration: none; font-size: 0.85rem; font-weight: 500; color: var(--mid-gray); transition: color 0.2s; }
-    .nav-links a:hover { color: var(--teal); }
-    .nav-links a.active { color: var(--teal); font-weight: 600; }
-    .nav-cta { background: var(--teal); color: #fff !important; padding: 0.45rem 1.1rem; border-radius: 100px; font-size: 0.82rem !important; font-weight: 600 !important; transition: background 0.2s !important; }
-    .nav-cta:hover { background: var(--teal-dark) !important; }
 
     /* ── PAGE HERO ── */
     .page-hero {
-      margin-top: 64px;
       padding: 5.5rem 5rem 3.5rem;
       max-width: 1100px;
       margin-left: auto;
@@ -200,12 +177,8 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
-      nav { padding: 0.7rem 1.25rem 0.85rem; height: auto; min-height: 64px; flex-wrap: wrap; align-items: flex-start; gap: 0.75rem; }
-      .nav-logo { flex: 0 0 100%; }
-      .nav-links { display: flex; width: 100%; flex-wrap: wrap; gap: 0.45rem 0.85rem; padding-bottom: 0.1rem; }
-      .nav-links a { white-space: nowrap; font-size: 0.76rem; }
 
-      .page-hero { margin-top: 124px; padding: 3.5rem 1.75rem 2.5rem; }
+      .page-hero { padding: 3.5rem 1.75rem 2.5rem; }
       .team-wrap { padding: 4rem 1.75rem; }
       .team-grid { grid-template-columns: 1fr; }
       .advisors-grid { grid-template-columns: 1fr; }
@@ -239,41 +212,20 @@
     .adv-links { margin-top: 0.85rem; font-size: 0.8rem; font-weight: 600; }
     .adv-links a { color: var(--teal); text-decoration: none; }
     @media (max-width: 900px) { .people { grid-template-columns: 1fr; } .adv-grid { grid-template-columns: 1fr; } .advisors-band { padding: 3.5rem 1.75rem; } .team-wrap { padding: 4rem 1.75rem; } }
-
-/* === Unified site nav (matches homepage) === */
-nav{position:sticky;top:0;left:auto;right:auto;z-index:100;background:rgba(249,247,244,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 2.5rem;height:68px;min-height:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:0;}
-.nav-logo{display:flex;flex-direction:row;align-items:center;gap:.6rem;flex:0 0 auto;text-decoration:none;line-height:1.1;}
-.nav-logo img{height:34px;width:auto;}
-.nav-logo .nm{font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:-.01em;font-size:1.2rem;color:var(--teal-dark);}
-.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none;width:auto;flex-wrap:nowrap;padding-bottom:0;}
-.nav-links a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--mid-gray);cursor:pointer;white-space:nowrap;transition:color .2s;}
-.nav-links a:hover{color:var(--teal);}
-.nav-links a.active{color:var(--teal-dark);font-weight:600;position:relative;}
-.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:2px;background:var(--amber);}
-.nav-cta{background:var(--teal);color:#fff !important;padding:.5rem 1.2rem;border-radius:100px;font-size:.85rem !important;font-weight:600 !important;}
-.nav-cta:hover{background:var(--teal-dark) !important;}
-.page-hero{margin-top:0 !important;}
-@media (max-width:900px){
-  nav{flex-wrap:wrap;height:auto;min-height:0;padding:.7rem 1.25rem;gap:.5rem;align-items:center;}
-  .nav-logo{flex:0 0 auto;}
-  .nav-links{width:100%;flex-wrap:wrap;gap:.45rem .9rem;}
-  .nav-links a{font-size:.8rem;}
-  .page-hero{margin-top:0 !important;}
-}
-
-</style>
+  </style>
 </head>
 <body>
 
   <!-- NAV -->
-  <nav>
-    <a href="index.html" class="nav-logo"><img src="brand-logo.png?v=1" alt="Outside Support logo"><span class="nm">Outside Support</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/" class="nav-logo"><img src="/brand-logo.png?v=1" alt=""><span class="nm">Outside Support</span></a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="outside-support-for-schools.html">For Schools</a></li>
-      <li><a href="outside-support-about.html" class="active">About Us</a></li>
-      <li><a class="nav-cta" href="index.html#form">Get started</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="/report-bullying/">Report Bullying</a></li>
+      <li><a href="/outside-support-for-schools.html">For Schools</a></li>
+      <li><a href="/outside-support-about.html" class="active" aria-current="page">About Us</a></li>
     </ul>
+    <a class="nav-cta" href="/#form">Get started</a>
   </nav>
 
   <!-- PAGE HERO -->

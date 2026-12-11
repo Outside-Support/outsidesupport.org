@@ -4,20 +4,35 @@
 <link rel="preconnect" href="https://i.vimeocdn.com" crossorigin>
 <link rel="preconnect" href="https://f.vimeocdn.com" crossorigin>
 <link rel="dns-prefetch" href="https://player.vimeo.com">
+<link rel="stylesheet" href="/site-nav.css" />
 <link rel="icon" type="image/png" href="favicon.png?v=3">
 <script src="contact-config.js" defer></script>
-<script src="contact.js" defer></script>
-<title>Outside Support — You Don't Have to Face This Alone</title>
+<script src="/report-bullying/guide-sources.js" defer></script>
+<script src="contact.js?v=5" defer></script>
+<title>Free Online Bullying Support for Middle Schoolers | Outside Support</title>
 <meta name="business-profile-verification" content="6z1RJJbyuN94fuAhMAMInxvC71KfLakf7ttpdKSMCWY">
 <meta name="description" content="Outside Support runs a free, six-week online peer support group for middle schoolers (grades 6–8) who have experienced bullying. Your child isn't alone.">
 <link rel="canonical" href="https://outsidesupport.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Outside Support">
-<meta property="og:title" content="Outside Support — You Don't Have to Face This Alone">
+<meta property="og:title" content="Free Online Bullying Support for Middle Schoolers | Outside Support">
 <meta property="og:description" content="A free, six-week online peer support group for middle schoolers who have experienced bullying. Grouped with kids from other schools — never their own.">
 <meta property="og:url" content="https://outsidesupport.org/">
 <meta property="og:image" content="https://outsidesupport.org/video-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://outsidesupport.org/#organization",
+  "name": "Outside Support",
+  "url": "https://outsidesupport.org/",
+  "logo": "https://outsidesupport.org/brand-logo.png",
+  "description": "Outside Support is a nonprofit offering free six-week online peer support groups for middle schoolers who have experienced bullying. It also publishes school district reporting guides for families.",
+  "email": "team@outsidesupport.org",
+  "taxID": "42-2256441"
+}
+</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{--teal:#2E7D78;--teal-dark:#1F5956;--teal-light:#E8F4F3;--amber:#E8A84C;--amber-soft:#FDF3E3;--off-white:#F9F7F4;--charcoal:#1C2B2A;--mid-gray:#51625F;--rule:#D4E3E2;}
@@ -25,15 +40,6 @@ html,body{margin:0;background:#fff;overflow-x:hidden;font-family:'Inter',system-
 #stage{width:100%;}
 .wrap{max-width:1040px;margin:0 auto;padding:0 2rem;}
 .fr{font-family:'Fraunces',Georgia,serif;}
-nav{position:sticky;top:0;z-index:100;background:rgba(249,247,244,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 2.5rem;height:68px;display:flex;align-items:center;justify-content:space-between;}
-.nav-logo{display:flex;align-items:center;gap:.6rem;}
-.nav-logo img{height:34px;}
-.nav-logo .nm{font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:-.01em;font-size:1.2rem;color:var(--teal-dark);}
-.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none;}
-.nav-links a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--mid-gray);cursor:pointer;}
-.nav-links a.active{color:var(--teal-dark);font-weight:600;position:relative;}
-.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:2px;background:var(--amber);}
-.nav-cta{background:var(--teal);color:#fff !important;padding:.5rem 1.2rem;border-radius:100px;font-size:.85rem !important;font-weight:600 !important;}
 .eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);}
 .eyebrow img{height:26px;}
 .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;padding:1rem 2.2rem;border-radius:100px;box-shadow:0 8px 24px rgba(46,125,120,.25);border:0;cursor:pointer;}
@@ -174,10 +180,11 @@ footer{background:var(--charcoal);color:rgba(255,255,255,0.6);padding:3rem 2.5re
 .footer-disclaimer a{color:#fff;font-weight:600;text-decoration:none;white-space:nowrap;}
 @media (max-width:900px){footer{padding:2.5rem 1.75rem;flex-direction:column;align-items:flex-start;gap:1.5rem;}.footer-links{flex-wrap:wrap;gap:1rem;padding-top:0;}}
 h1,h2{text-wrap:balance;}p,li,.hero p.sub,.lead{text-wrap:pretty;}
-@media (max-width:980px){nav{flex-wrap:wrap;height:auto;padding:.7rem 1.25rem;gap:.5rem;}.nav-logo{flex:0 0 auto;}.nav-links{width:100%;flex-wrap:wrap;gap:.45rem .9rem;}.nav-links a{font-size:.8rem;}.hero h1{font-size:2.4rem;}.signs,.pillars,.trust-grid,.why,.quotes,.ceo{grid-template-columns:1fr;}.steps{grid-template-columns:1fr 1fr;}.steps::before{display:none;}.row2{grid-template-columns:1fr;}}
+@media (max-width:980px){.hero h1{font-size:2.4rem;}.signs,.pillars,.trust-grid,.why,.quotes,.ceo{grid-template-columns:1fr;}.steps{grid-template-columns:1fr 1fr;}.steps::before{display:none;}.row2{grid-template-columns:1fr;}}
 @media (max-width:560px){.hero h1{font-size:2rem;}.steps{grid-template-columns:1fr;}section{padding:3.4rem 0;}h2.sec{font-size:1.85rem;}.formcard{padding:1.6rem;}.highlight{flex-direction:column;align-items:flex-start;}}
 .problem-strip{background:var(--teal-dark);color:#fff;padding:4.5rem 5rem;}.problem-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:3rem;align-items:center;}.problem-stat{text-align:center;}.problem-stat-num{font-family:'Fraunces',serif;font-size:5rem;font-weight:300;line-height:1;color:var(--amber);}.problem-stat-label{font-size:.9rem;color:rgba(255,255,255,.72);line-height:1.5;margin-top:.5rem;}.problem-copy h2{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:500;line-height:1.3;margin-bottom:1rem;letter-spacing:-.01em;}.problem-copy p{font-size:1rem;line-height:1.8;color:rgba(255,255,255,.82);}.problem-copy .cite-mark{font-size:.6em;vertical-align:super;color:var(--amber);font-weight:600;}.problem-copy .problem-cite{margin-top:1.5rem;font-size:.8rem;line-height:1.65;color:rgba(255,255,255,.55);}.problem-copy .problem-cite sup{color:var(--amber);}.problem-copy .problem-cite a{color:var(--amber);font-weight:600;text-decoration:none;white-space:nowrap;}@media (max-width:980px){.problem-inner{grid-template-columns:1fr;gap:1.75rem;}.problem-strip{padding:3rem 1.75rem;}}.referral-status{max-width:620px;margin:1rem auto 0;text-align:center;color:var(--charcoal);font-size:.95rem;line-height:1.6;min-height:1.2rem;}.referral-status a{color:var(--teal);font-weight:600;}
-</style><!-- Google tag (gtag.js) — GA4 + Google Ads -->
+</style>
+<!-- Google tag (gtag.js) — GA4 + Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQTMWCMP8Y"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -187,7 +194,18 @@ h1,h2{text-wrap:balance;}p,li,.hero p.sub,.lead{text-wrap:pretty;}
   gtag('config', 'AW-18565855510');
   window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
 </script>
-</head><body><div id="stage"><nav><div class="nav-logo"><img src="brand-logo.png?v=1" alt="Outside Support logo"><span class="nm">Outside Support</span></div><ul class="nav-links"><li><a href="index.html" class="active">Home</a></li><li><a href="outside-support-for-schools.html">For Schools</a></li><li><a href="outside-support-about.html">About Us</a></li><li><a class="nav-cta" href="#form" onclick="revealForm();return false;">Get started</a></li></ul></nav><section class="hero"><div class="wrap">
+</head><body><div id="stage">
+  <nav class="site-nav" aria-label="Main">
+    <a href="/" class="nav-logo"><img src="/brand-logo.png?v=1" alt=""><span class="nm">Outside Support</span></a>
+    <ul class="nav-links">
+      <li><a href="/" class="active" aria-current="page">Home</a></li>
+      <li><a href="/report-bullying/">Report Bullying</a></li>
+      <li><a href="/outside-support-for-schools.html">For Schools</a></li>
+      <li><a href="/outside-support-about.html">About Us</a></li>
+    </ul>
+    <a class="nav-cta" href="#form" onclick="revealForm();return false;">Get started</a>
+  </nav>
+<section class="hero"><div class="wrap">
 <div class="eyebrow" style="justify-content:center;"><img src="brand-logo.png?v=1" alt="Outside Support logo">Online Peer Support Program · For Middle Schoolers</div>
 <h1>Your child doesn't have to face bullying <em>alone.</em></h1>
 <p class="sub">Outside Support provides a free, six-week online support group for middle schoolers who have experienced bullying. Students are grouped with kids from other schools — never anyone from their own — giving them a safe space to learn problem-solving and coping skills while connecting with peers who get it.</p>

@@ -1,0 +1,52 @@
+/* Shared by the main pages and the district directory. */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(249,247,244,.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 1.75rem;
+  min-height: 68px;
+  padding: .5rem 2.5rem;
+}
+.site-nav a { text-decoration: none; white-space: nowrap; }
+.nav-logo { display: flex; align-items: center; gap: .6rem; color: var(--teal-dark); width: fit-content; }
+.nav-logo img { height: 34px; width: auto; }
+.nav-logo .nm { font: 700 1.2rem/1.1 Montserrat, Inter, sans-serif; letter-spacing: -.01em; }
+.nav-links { display: flex; align-items: center; gap: 1.75rem; list-style: none; margin: 0; padding: 0; }
+.nav-links a { display: block; padding: .35rem 0; color: var(--mid-gray); font-size: .9rem; font-weight: 500; }
+.nav-links a:hover { color: var(--teal); }
+.nav-links .active { color: var(--teal-dark); font-weight: 600; box-shadow: inset 0 -3px var(--amber); }
+.site-nav .nav-cta {
+  background: var(--teal);
+  color: #fff;
+  padding: .5rem 1.2rem;
+  border-radius: 100px;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.site-nav .nav-cta:hover { background: var(--teal-dark); }
+@media (max-width: 900px) {
+  .site-nav { grid-template-columns: 1fr auto; gap: .25rem .5rem; padding: .65rem 1.25rem .35rem; }
+  .site-nav .nav-cta { grid-area: 1 / 2; }
+  .nav-links { grid-area: 2 / 1 / 3 / -1; flex-wrap: wrap; gap: .2rem 1.25rem; }
+  .nav-links a { font-size: .85rem; }
+}
+@media (max-width: 520px) {
+  .site-nav { padding-inline: 1rem; }
+  .nav-logo .nm { font-size: 1rem; }
+  .nav-logo img { height: 28px; }
+  .nav-links { justify-content: space-between; column-gap: .3rem; }
+  .nav-links a { font-size: .8rem; }
+  .site-nav .nav-cta { font-size: .8rem; padding: .45rem .9rem; }
+}
+@media (max-width: 360px) {
+  .site-nav { padding-inline: .7rem; }
+  .nav-logo { gap: .35rem; }
+  .nav-logo .nm { font-size: .93rem; }
+  .nav-links a { font-size: .75rem; }
+}

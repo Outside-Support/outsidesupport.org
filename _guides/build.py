@@ -4,15 +4,20 @@
 Reads every _guides/districts/*.json, writes
   report-bullying/<state>/<slug>/index.html   one page per district
   report-bullying/index.html                  the list of all guides
+  report-bullying/guide-sources.js            public paths and analytics keys
 and refreshes the guide entries in sitemap.xml.
 
 Run from anywhere:  python3 _guides/build.py
 """
-import glob, html, json, os, re, sys
+import glob, html, json, math, os, re, sys
+from itertools import combinations
+from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SITE = "https://outsidesupport.org"
+ORGANIZATION = {"@type": "Organization", "@id": SITE + "/#organization",
+                "name": "Outside Support", "url": SITE + "/", "logo": SITE + "/brand-logo.png"}
 MONTHS = "January February March April May June July August September October November December".split()
 
 GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
@@ -35,7 +40,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
          '&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />')
 
 REQUIRED = ["key", "state_code", "state_name", "slug", "index_label", "district_name", "alternate_names",
-            "locality", "updated", "title", "meta_description", "og_description", "article_description",
+            "locality", "location", "published", "updated", "title", "meta_description", "og_description", "article_description",
             "breadcrumb_name", "crumb", "eyebrow", "h1", "quick", "steps_heading", "steps", "laws",
             "faq_heading", "faq", "sources"]
 
@@ -59,6 +64,16 @@ def url_path(d):
 
 def validate(d, name):
     problems = [k for k in REQUIRED if k not in d]
+    if "published" in d and "updated" in d:
+        try:
+            if date.fromisoformat(d["published"]) > date.fromisoformat(d["updated"]):
+                problems.append("published must not be later than updated")
+        except (ValueError, TypeError):
+            problems.append("published and updated must be ISO dates")
+    point = d.get("location")
+    if not (isinstance(point, list) and len(point) == 2 and
+            all(isinstance(n, (float, int)) and abs(n) <= limit for n, limit in zip(point, (90, 180)))):
+        problems.append("location must be [latitude, longitude]")
     if len(d.get("steps", [])) != 8:
         problems.append("steps must have exactly 8 entries")
     if d.get("unverified"):
@@ -203,15 +218,57 @@ def data_section(d):
 """ % (e(x["question"]), x["verdict"], tiles, e(x["chart_title"]), e(x["chart_subtitle"]), e(x["chart_source"]))
 
 
-def others(d, everyone):
-    same = [o for o in everyone if o is not d and o["state_code"] == d["state_code"]]
-    rest = [o for o in everyone if o is not d and o["state_code"] != d["state_code"]]
-    picks = (same + rest)[:6]
+def link_cost(a, b):
+    """Approximate distance in degrees, with a strong preference for in-state guides."""
+    lat, lon = a["location"]
+    other_lat, other_lon = b["location"]
+    x = (lon - other_lon) * math.cos(math.radians((lat + other_lat) / 2))
+    return math.hypot(x, lat - other_lat) + (0 if a["state_code"] == b["state_code"] else 360)
+
+
+def related_guides(everyone):
+    """Give each guide the same number of incoming and outgoing recommendations."""
+    districts = {d["key"]: d for d in everyone}
+    if len(districts) != len(everyone):
+        sys.exit("District keys must be unique")
+    size = min(6, len(everyone) - 1)
+    costs = {a: {b: link_cost(d, other) for b, other in districts.items() if a != b}
+             for a, d in districts.items()}
+    # Prefer to keep the three closest choices even when a region is crowded.
+    for row in costs.values():
+        for b in sorted(row, key=lambda b: (row[b], b))[:3]:
+            row[b] -= 25
+
+    # Begin with a balanced ring ordered west to east. Exchange destinations
+    # only if the pair improves and both lists stay unique and free of self-links.
+    order = sorted(districts, key=lambda a: (districts[a]["location"][1], a))
+    links = {a: {order[(i + step) % len(order)] for step in range(-(size // 2), size - size // 2 + 1) if step}
+             for i, a in enumerate(order)}
+    improved = True
+    while improved:
+        improved = False
+        for a, b in combinations(order, 2):
+            left, right = links[a], links[b]
+            swaps = ((costs[a][y] + costs[b][x] - costs[a][x] - costs[b][y], x, y)
+                     for x in left - right - {b} for y in right - left - {a})
+            best = min(swaps, default=None)
+            if best and best[0] < -1e-8:
+                _, x, y = best
+                left.remove(x)
+                right.remove(y)
+                left.add(y)
+                right.add(x)
+                improved = True
+    return {a: [districts[b] for b in sorted(picks, key=lambda b: (costs[a][b], b))]
+            for a, picks in links.items()}
+
+
+def others(picks):
     items = "".join('          <li><a href="%s">%s</a></li>\n' % (url_path(o), e(o["index_label"])) for o in picks)
     return items + '          <li><a href="/report-bullying/">All district guides</a></li>\n'
 
 
-def page(d, everyone, css, js):
+def page(d, related, css, js):
     url = SITE + url_path(d)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -219,9 +276,8 @@ def page(d, everyone, css, js):
             {"@type": "ListItem", "position": 2, "name": "Report bullying by school district", "item": SITE + "/report-bullying/"},
             {"@type": "ListItem", "position": 3, "name": d["breadcrumb_name"], "item": url}]},
         {"@type": "Article", "headline": d["h1"], "description": d["article_description"],
-         "datePublished": d.get("published", d["updated"]), "dateModified": d["updated"], "mainEntityOfPage": url,
-         "author": {"@type": "Organization", "name": "Outside Support", "url": SITE + "/"},
-         "publisher": {"@type": "NGO", "name": "Outside Support", "url": SITE + "/"},
+         "datePublished": d["published"], "dateModified": d["updated"], "mainEntityOfPage": url,
+         "author": ORGANIZATION, "publisher": ORGANIZATION,
          "about": {"@type": "EducationalOrganization", "name": d["district_name"], "alternateName": d["alternate_names"],
                    "address": {"@type": "PostalAddress", "addressLocality": d["locality"], "addressRegion": d["state_code"].upper()}}},
         {"@type": "FAQPage", "mainEntity": [
@@ -238,17 +294,16 @@ def page(d, everyone, css, js):
     has_data = bool(d.get("data"))
     chart_cfg = json.dumps(d["data"]["chart"], ensure_ascii=False) if has_data else "null"
     script = js.replace("/*CHART*/null", chart_cfg)
-    search = ('<meta name="claude:search" content="%s" />\n' % e(d["search_summary"])) if d.get("search_summary") else ""
     return """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>%(title)s</title>
-%(search)s<meta name="description" content="%(desc)s" />
+<meta name="description" content="%(desc)s" />
 <link rel="canonical" href="%(url)s" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="%(h1)s" />
+<meta property="og:title" content="%(title)s" />
 <meta property="og:description" content="%(og)s" />
 <meta property="og:url" content="%(url)s" />
 <meta property="og:site_name" content="Outside Support" />
@@ -268,8 +323,9 @@ def page(d, everyone, css, js):
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/brand-logo.png?v=1" alt="" onerror="this.remove()">Outside Support</a>
+    <a class="logo" href="/" aria-label="Outside Support home"><img src="/brand-logo.png?v=1" alt=""><span>Outside Support</span></a>
     <nav aria-label="Site">
+      <a href="/report-bullying/">All guides</a>
       <a class="pill" href="#group">Free support group</a>
     </nav>
   </div>
@@ -282,7 +338,7 @@ def page(d, everyone, css, js):
     <div class="eyebrow">%(eyebrow)s</div>
     <h1>%(h1)s</h1>
     <p class="dek">And what to do if the school doesn't act.</p>
-    <div class="meta">Updated <time datetime="%(updated)s">%(updated_nice)s</time></div>
+    <div class="meta">Published <time datetime="%(published)s">%(published_nice)s</time>%(revision)s</div>
 
     <div class="quick" id="form">
       <h2>%(qh)s</h2>
@@ -349,16 +405,18 @@ def page(d, everyone, css, js):
 </body>
 </html>
 """ % dict(
-        title=e(d["title"]), search=search, desc=e(d["meta_description"]), url=url, h1=e(d["h1"]), og=e(d["og_description"]),
+        title=e(d["title"]), desc=e(d["meta_description"]), url=url, h1=e(d["h1"]), og=e(d["og_description"]),
         site=SITE, fonts=FONTS, ld=json.dumps(ld, indent=1, ensure_ascii=False).replace("</", "<\\/"), css=css, gtag=GTAG,
-        crumb=e(d["crumb"]), eyebrow=e(d["eyebrow"]), updated=d["updated"], updated_nice=nice_date(d["updated"]),
+        crumb=e(d["crumb"]), eyebrow=e(d["eyebrow"]), published=d["published"], published_nice=nice_date(d["published"]),
+        revision=(' · Updated <time datetime="%s">%s</time>' % (d["updated"], nice_date(d["updated"]))
+                  if d["updated"] != d["published"] else ""),
         qh=e(q["heading"]), qbody=q["body"], buttons=buttons, esc=e(q["escalate_label"]), qnote=q["note"],
         toc=toc, toc_data='        <li><a href="#data">Is it getting better or worse?</a></li>\n' if has_data else "",
         steps_heading=e(d["steps_heading"]), steps=steps, data=data_section(d),
         laws="".join("          <li>%s</li>\n" % x for x in d["laws"]), faq_heading=e(d["faq_heading"]),
         plug=PLUG % group_trigger(d["key"]), inquiry=group_inquiry(d),
         faq="".join("        <details><summary>%s</summary><p>%s</p></details>\n" % (e(f["q"]), f["a"]) for f in d["faq"]),
-        others=others(d, everyone), sources=d["sources"],
+        others=others(related), sources=d["sources"],
         mailsubj=e("Correction: %s bullying guide" % d["crumb"]).replace(" ", "%20").replace(":", "%3A"),
         footer=footer("This guide is not affiliated with or endorsed by %s." % e(d["district_name"])), script=script)
 
@@ -378,20 +436,24 @@ def hub(everyone):
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>How to Report Bullying, by School District | Outside Support</title>
+<title>How to Report Bullying in Your School District | Outside Support</title>
 <meta name="description" content="Step-by-step guides to reporting bullying in your school district: the form, the deadlines the school must meet, and how to escalate if the school doesn't act." />
 <link rel="canonical" href="%(site)s/report-bullying/" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="How to report bullying, by school district" />
+<meta property="og:title" content="How to Report Bullying in Your School District | Outside Support" />
 <meta property="og:url" content="%(site)s/report-bullying/" />
 <meta property="og:site_name" content="Outside Support" />
 <meta property="og:image" content="%(site)s/video-poster.jpg" />
+<link rel="stylesheet" href="/site-nav.css" />
+<script type="application/ld+json">
+%(ld)s
+</script>
 <link rel="icon" type="image/png" href="/favicon.png?v=3" />
 %(fonts)s
 <style>
+:root{--teal:#2E7D78;--teal-dark:#1F5956;--mid-gray:#51625F;--rule:#D9E4E2;--amber:#E8A84C}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#F9F7F4;color:#1C2B2A;font-size:17px;line-height:1.6}
 .wrap{max-width:760px;margin:0 auto;padding:0 1.25rem}a{color:#1F5956}
-header{border-bottom:1px solid #D9E4E2;padding:.9rem 0}header a{display:flex;align-items:center;gap:.55rem;font-weight:700;text-decoration:none}header img{height:30px}
 h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,4.6vw,2.8rem);line-height:1.2;margin:2rem 0 .5rem}
 h2{font-family:Fraunces,Georgia,serif;font-size:1.3rem;margin:2rem 0 .4rem}
 ul.d{list-style:none;padding:0}ul.d a{display:block;background:#fff;border:1px solid #D9E4E2;border-radius:12px;padding:.8rem 1rem;margin:.5rem 0;text-decoration:none;font-weight:600}
@@ -400,7 +462,16 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
 </style>
 %(gtag)s</head>
 <body>
-<header><div class="wrap"><a href="/"><img src="/brand-logo.png?v=1" alt="">Outside Support</a></div></header>
+<nav class="site-nav" aria-label="Main">
+  <a href="/" class="nav-logo"><img src="/brand-logo.png?v=1" alt=""><span class="nm">Outside Support</span></a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/report-bullying/" class="active" aria-current="page">Report Bullying</a></li>
+    <li><a href="/outside-support-for-schools.html">For Schools</a></li>
+    <li><a href="/outside-support-about.html">About Us</a></li>
+  </ul>
+  <a class="nav-cta" %(trigger)s>Get started</a>
+</nav>
 <main class="wrap">
   <h1>How to report bullying, by school district</h1>
   <p>Each guide has the district's bullying form, the deadlines the school must meet, and every step above the principal.</p>
@@ -411,7 +482,11 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
 %(inquiry)s
 </body>
 </html>
-""" % dict(site=SITE, fonts=FONTS, gtag=GTAG, body=body, trigger=group_trigger("directory"), inquiry=group_inquiry())
+""" % dict(site=SITE, fonts=FONTS, gtag=GTAG, body=body,
+           trigger=group_trigger("directory"), inquiry=group_inquiry(),
+           ld=json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                          "name": "How to report bullying by school district",
+                          "url": SITE + "/report-bullying/", "publisher": ORGANIZATION}, indent=2))
 
 
 def sitemap(everyone):
@@ -442,7 +517,7 @@ def check(path):
         assert len(x["tiles"]) == 3, "data needs exactly 3 tiles"
     if not d.get("facts"):
         print("  warning: no facts recorded")
-    out = page(d, [d], css, js)
+    out = page(d, [], css, js)
     import tempfile
     t = os.path.join(tempfile.gettempdir(), "guide-check-%s.html" % d["slug"])
     open(t, "w").write(out)
@@ -460,12 +535,16 @@ def main():
         d = json.load(open(f))
         validate(d, os.path.basename(f))
         everyone.append(d)
+    related = related_guides(everyone)
     for d in everyone:
         out = os.path.join(ROOT, "report-bullying", d["state_code"], d["slug"])
         os.makedirs(out, exist_ok=True)
-        open(os.path.join(out, "index.html"), "w").write(page(d, everyone, css, js))
+        open(os.path.join(out, "index.html"), "w").write(page(d, related[d["key"]], css, js))
         print("built", url_path(d))
     open(os.path.join(ROOT, "report-bullying", "index.html"), "w").write(hub(everyone))
+    sources = {url_path(d): d["key"] for d in everyone}
+    with open(os.path.join(ROOT, "report-bullying", "guide-sources.js"), "w") as f:
+        f.write("// Generated by _guides/build.py\nwindow.OUTSIDE_SUPPORT_GUIDES = " + json.dumps(sources, indent=2) + ";\n")
     sitemap(everyone)
     print("built /report-bullying/ and sitemap.xml (%d guides)" % len(everyone))
 

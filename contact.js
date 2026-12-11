@@ -22,6 +22,29 @@
     }
   }
 
+  // Use only a known public guide key. Never copy a URL or form field to GA4.
+  function trackParentLead() {
+    if (typeof window.gtag !== "function") return;
+    try {
+      var params = { send_to: "G-EQTMWCMP8Y", lead_source: "website" };
+      if (document.referrer) {
+        var source = new URL(document.referrer);
+        if (source.origin === window.location.origin) {
+          var guide = (window.OUTSIDE_SUPPORT_GUIDES || {})[source.pathname];
+          if (guide) {
+            params.lead_source = "district_guide";
+            params.guide = guide;
+          } else if (source.pathname === "/report-bullying/") {
+            params.lead_source = "guide_directory";
+          }
+        }
+      }
+      window.gtag("event", "generate_lead", params);
+    } catch (err) {
+      if (window.console && console.warn) console.warn("Lead tracking failed:", err);
+    }
+  }
+
   // Resolves only if the server confirms {ok:true}. Any transport error,
   // non-2xx status, non-JSON body, or ok:false rejects.
   function submitToEndpoint(endpoint, payload) {
@@ -196,6 +219,8 @@
               form.parentNode.querySelector(".inquiry-action[data-close]").hidden = false;
               status.focus();
               trackGuideEvent("generate_lead", guide);
+            } else if (payload.formType === "interest-home") {
+              trackParentLead();
             }
             trackAdsConversion();
           })

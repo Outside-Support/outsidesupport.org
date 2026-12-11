@@ -27,7 +27,7 @@ li{margin:.3rem 0}
 .top nav{display:flex;gap:1.2rem;align-items:center;font-size:.88rem;font-weight:500}
 .top nav a{text-decoration:none;color:var(--muted)}
 .top nav a.pill{white-space:nowrap;background:var(--teal);color:#fff;padding:.4rem 1rem;border-radius:99px;font-weight:600}
-@media(max-width:720px){.top nav a:not(.pill){display:none}}
+@media(max-width:520px){.top .logo span{display:none}.top nav{gap:1rem;font-size:.82rem}}
 
 .hero{padding:2rem 0 0}
 .crumbs{font-size:.8rem;color:var(--muted);margin-bottom:.9rem}

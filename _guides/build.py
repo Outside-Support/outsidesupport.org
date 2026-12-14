@@ -486,7 +486,6 @@ footer{border-top:1px solid #D9E4E2;margin-top:3rem;padding:1.5rem 0 3rem;font-s
   <a href="/" class="nav-logo"><img src="/brand-logo.png?v=1" alt=""><span class="nm">Outside Support</span></a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
-    <li><a href="/report-bullying/" class="active" aria-current="page">Report Bullying</a></li>
     <li><a href="/outside-support-for-schools.html">For Schools</a></li>
     <li><a href="/outside-support-about.html">About Us</a></li>
   </ul>

@@ -62,7 +62,21 @@ class GuideTests(unittest.TestCase):
                     self.assertEqual((target.scheme, target.path), ("mailto", "team@outsidesupport.org"))
                     self.assertEqual(parse_qs(target.query), {"subject": ["Parent inquiry — " + source]})
 
-    def test_navigation_and_canonicals(self):
+    def test_main_navigation(self):
+        directory = ROOT / "report-bullying/index.html"
+        for path in [*ROOT.glob("*.html"), directory]:
+            page = path.read_text()
+            if 'http-equiv="refresh"' in page:
+                continue
+            with self.subTest(path=path):
+                nav = re.search(r"<nav\b.*?</nav>", page, re.S)[0]
+                self.assertIn('href="/outside-support-for-schools.html"', nav)
+                self.assertNotIn('href="/report-bullying/"', nav)
+                if path != directory:
+                    footer = re.search(r"<footer\b.*?</footer>", page, re.S)[0]
+                    self.assertIn('href="/report-bullying/"', footer)
+
+    def test_canonicals(self):
         sitemap = ET.parse(ROOT / "sitemap.xml")
         urls = [loc.text for loc in sitemap.findall(".//{*}loc")]
         self.assertEqual(len(set(urls)), len(urls))
@@ -72,8 +86,6 @@ class GuideTests(unittest.TestCase):
             page = (ROOT / (path + "index.html" if url.endswith("/") else path)).read_text()
             self.assertIn(f'rel="canonical" href="{url}"', page)
             self.assertNotIn('content="noindex"', page)
-            nav = re.search(r"<nav\b.*?</nav>", page, re.S)[0]
-            self.assertIn('href="/report-bullying/"', nav)
             titles.add(html.unescape(re.search(r"<title>(.+?)</title>", page)[1]))
         self.assertEqual(len(urls), len(titles))
 
@@ -92,6 +104,8 @@ class GuideTests(unittest.TestCase):
         for path, d in paths.items():
             with self.subTest(path=path):
                 page = (ROOT / path[1:] / "index.html").read_text()
+                nav = re.search(r"<nav\b.*?</nav>", page, re.S)[0]
+                self.assertIn('href="/report-bullying/"', nav)
                 self.assertNotIn("claude:search", page)
                 self.assertNotIn("search_summary", d)
                 key = d["key"]

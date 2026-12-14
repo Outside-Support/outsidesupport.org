@@ -20,7 +20,10 @@ Build: `python3 _guides/build.py`. Never edit files under `report-bullying/` by 
 
 `slug` is `<abbreviation parents search for>-<place>`, lower case, e.g. `lausd-los-angeles`.
 `key` is a unique, stable, public analytics label such as `lausd`. Use the common acronym
-as the first entry in `alternate_names`. Include it and the district name in the page title.
+as the first entry in `alternate_names`. Include it and the district name in `title`.
+By default this supplies both the HTML title and the social preview title. For a shorter
+HTML title trial, set `search_title` and keep the acronym there. The full district name
+must remain visible above the main heading and in the social preview title.
 
 Set `published` once to the original publication date. Set `updated` to the last substantive
 revision. Both use YYYY-MM-DD. The initial 25 publication dates come from the Article

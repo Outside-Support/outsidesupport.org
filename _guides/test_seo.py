@@ -14,11 +14,28 @@ ROOT = Path(build.ROOT)
 DISTRICTS = [json.loads(path.read_text()) for path in sorted((ROOT / "_guides/districts").glob("*.json"))]
 
 
-def structured_data(page):
-    return json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)[1])
+def structured_data(page, kind=None):
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+    nodes = [json.loads(block) for block in blocks]
+    if kind:
+        nodes = [node for node in nodes if node.get("@type") == kind]
+    if len(nodes) != 1:
+        raise AssertionError(f"Expected one {kind or 'JSON-LD'} block, found {len(nodes)}")
+    return nodes[0]
 
 
 class GuideTests(unittest.TestCase):
+    def test_homepage_site_name(self):
+        home = (ROOT / "index.html").read_text()
+        website = structured_data(home, "WebSite")
+        org = structured_data(home, "Organization")
+        self.assertEqual(website["name"], "Outside Support")
+        self.assertEqual(website["name"], org["name"])
+        self.assertEqual(website["url"], build.SITE + "/")
+        self.assertEqual(website["publisher"]["@id"], org["@id"])
+        self.assertIn(f'rel="canonical" href="{website["url"]}"', home)
+        self.assertIn(f'property="og:site_name" content="{website["name"]}"', home)
+
     def test_printed_parent_flyer_destination(self):
         # The QR code is on school flyers that families may already have saved.
         page = (ROOT / "outside-support-for-parents.html").read_text()
@@ -61,7 +78,7 @@ class GuideTests(unittest.TestCase):
         self.assertEqual(len(urls), len(titles))
 
     def test_published_guides(self):
-        org = structured_data((ROOT / "index.html").read_text())
+        org = structured_data((ROOT / "index.html").read_text(), "Organization")
         self.assertEqual(org["@type"], "Organization")
         self.assertTrue((ROOT / urlsplit(org["logo"]).path.lstrip("/")).is_file())
         directory = (ROOT / "report-bullying/index.html").read_text()
@@ -80,8 +97,15 @@ class GuideTests(unittest.TestCase):
                 key = d["key"]
                 self.assertIn(f'data-referral-capture="interest-guide-{key}" data-guide="{key}"', page)
                 title = html.unescape(re.search(r"<title>(.+?)</title>", page)[1])
-                self.assertIn(d["district_name"].lower(), title.lower())
+                self.assertEqual(title, d.get("search_title", d["title"]))
                 self.assertIn(d["alternate_names"][0], title)
+                self.assertIn(d["district_name"].lower(), d["title"].lower())
+                self.assertIn(d["alternate_names"][0], d["title"])
+                self.assertIn(f'property="og:title" content="{html.escape(d["title"])}"', page)
+                if "search_title" in d:
+                    eyebrow = re.search(r'<div class="eyebrow">([^<]+)</div>', page)[1]
+                    self.assertIn(d["district_name"], html.unescape(eyebrow))
+                self.assertIn(f'name="description" content="{html.escape(d["meta_description"])}"', page)
                 article = next(a for a in structured_data(page)["@graph"] if a["@type"] == "Article")
                 for role in ("author", "publisher"):
                     self.assertEqual(article[role]["@id"], org["@id"])

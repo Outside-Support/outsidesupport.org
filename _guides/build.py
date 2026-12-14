@@ -317,7 +317,7 @@ def page(d, related, css, js):
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>%(title)s</title>
+<title>%(search_title)s</title>
 <meta name="description" content="%(desc)s" />
 <link rel="canonical" href="%(url)s" />
 <meta property="og:type" content="article" />
@@ -424,7 +424,8 @@ def page(d, related, css, js):
 </body>
 </html>
 """ % dict(
-        title=e(d["title"]), desc=e(d["meta_description"]), url=url, h1=e(d["h1"]), og=e(d["og_description"]),
+        title=e(d["title"]), search_title=e(d.get("search_title", d["title"])),
+        desc=e(d["meta_description"]), url=url, h1=e(d["h1"]), og=e(d["og_description"]),
         site=SITE, fonts=FONTS, ld=json.dumps(ld, indent=1, ensure_ascii=False).replace("</", "<\\/"), css=css, gtag=GTAG,
         crumb=e(d["crumb"]), eyebrow=e(d["eyebrow"]), published=d["published"], published_nice=nice_date(d["published"]),
         revision=(' · Updated <time datetime="%s">%s</time>' % (d["updated"], nice_date(d["updated"]))

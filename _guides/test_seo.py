@@ -19,6 +19,16 @@ def structured_data(page):
 
 
 class GuideTests(unittest.TestCase):
+    def test_printed_parent_flyer_destination(self):
+        # The QR code is on school flyers that families may already have saved.
+        page = (ROOT / "outside-support-for-parents.html").read_text()
+        self.assertIn('http-equiv="refresh" content="0; url=/"', page)
+        self.assertIn('rel="canonical" href="https://outsidesupport.org/"', page)
+        self.assertIn('<a href="/">', page)
+        home = (ROOT / "index.html").read_text()
+        self.assertIn('id="form"', home)
+        self.assertIn('data-referral-capture="interest-home"', home)
+
     def test_parent_email_links(self):
         sources = {build.url_path(d): d["district_name"] for d in DISTRICTS}
         sources["/report-bullying/"] = "All district guides"

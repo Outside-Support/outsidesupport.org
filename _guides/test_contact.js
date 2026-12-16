@@ -8,7 +8,7 @@ const site = "https://outsidesupport.org";
 const guide = site + "/report-bullying/ca/lausd-los-angeles/";
 
 function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":true}',
-                       ok = true, endpoint = "https://example.invalid/", blocked = false } = {}) {
+                       ok = true, endpoint = "https://example.invalid/", blocked = false, poll } = {}) {
   const events = [];
   const button = {};
   const status = { focus() {}, querySelector: () => ({}) };
@@ -36,8 +36,9 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
       referrer,
       addEventListener: (name, handler) => handler(),
       getElementById: id => id === "group-inquiry" ? (key ? dialog : null) : {},
-      querySelector: () => ({ href: guide }),
+      querySelector: selector => selector === "[data-feedback-link]" ? poll.link : { href: guide },
       querySelectorAll: selector => {
+        if (selector === "[data-guide-feedback]") return poll ? [poll] : [];
         if (selector === "[data-referral-capture]") return [form];
         if (selector === '[aria-controls="group-inquiry"]') return [trigger];
         if (selector === "[data-parent-email]") return emailLinks;
@@ -64,6 +65,35 @@ function formFixture({ type = "interest-home", referrer = guide, body = '{"ok":t
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
+
+test("guide feedback counts a single choice, separate from inquiries, even on a double tap", () => {
+  for (const blocked of [false, true]) {
+    for (const answer of ["yes", "not_yet"]) {
+      const choices = { hidden: false }, resources = { hidden: true };
+      const thanks = { hidden: true, querySelector: () => resources, focus() { this.focused = true; } };
+      const buttons = ["yes", "not_yet"].map(value => ({
+        value, addEventListener(name, handler) { this[name] = handler; }
+      }));
+      const poll = {
+        hidden: true, link: { hidden: true }, dataset: { guideFeedback: "ccsd" },
+        querySelector: selector => selector === '[role="group"]' ? choices : thanks,
+        querySelectorAll: () => buttons
+      };
+      const f = formFixture({ poll, blocked, endpoint: "" });
+      assert.equal(poll.hidden, false);
+      assert.equal(poll.link.hidden, false);
+      buttons.find(button => button.value === answer).click();
+      for (const button of buttons) button.click();
+      assert.equal(choices.hidden, true);
+      assert.equal(thanks.hidden, false);
+      assert.equal(thanks.focused, true);
+      assert.equal(resources.hidden, answer === "yes");
+      assert.equal(f.posts(), 0);
+      assert.deepEqual(f.events, blocked ? [] : [["event", "guide_feedback_" + answer,
+        { send_to: "G-EQTMWCMP8Y", guide: "ccsd", lead_source: "district_guide" }]]);
+    }
+  }
+});
 
 test("parent email links report their placement and guide without submitting or claiming a lead", () => {
   for (const key of ["lausd", "directory"]) {

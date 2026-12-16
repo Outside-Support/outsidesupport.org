@@ -167,6 +167,16 @@ li{margin:.3rem 0}
 .btn.primary:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
 .btn.amber{background:var(--amber);border-color:var(--amber);color:#2b1c02}
 
+.feedback{background:var(--teal-light);border-radius:14px;padding:1.15rem 1.3rem;color:var(--teal-dark)}
+.feedback p{margin:0}
+.feedback [role="group"]:not([hidden]),.feedback-actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.feedback [role="group"]{justify-content:space-between}
+#feedback-question{font-weight:600;flex:1 1 20rem}
+.feedback .btn{min-width:5.8rem;min-height:44px;padding:.55rem .95rem;justify-content:center}
+.feedback .btn:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:white}
+.feedback :focus-visible{outline:3px solid var(--teal-dark);outline-offset:3px}
+@media print{.feedback,[data-feedback-link]{display:none}}
+
 .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:3rem;margin-top:2.4rem;align-items:start}
 .toc{position:sticky;top:76px;font-size:.87rem}
 .toc b{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
@@ -301,7 +311,7 @@ a,td,li,p,pre{overflow-wrap:break-word}
 </script>
 <link rel="stylesheet" href="/group-inquiry.css?v=parent-email">
 <script src="/contact-config.js" defer></script>
-<script src="/contact.js?v=parent-email" defer></script>
+<script src="/contact.js?v=guide-feedback" defer></script>
 </head>
 <body>
 
@@ -357,6 +367,7 @@ a,td,li,p,pre{overflow-wrap:break-word}
         <li><a href="#laws">The laws behind this</a></li>
         <li><a href="#group">Support for your child</a></li>
         <li><a href="#faq">Questions parents ask</a></li>
+        <li hidden data-feedback-link><a href="#feedback">Give feedback</a></li>
       </ol>
     </aside>
 
@@ -501,6 +512,16 @@ Since my report: [NEW INCIDENTS WITH DATES, OR &quot;nothing further&quot;].
             </div>
           </li>
         </ol>
+        <div id="feedback" class="feedback" data-guide-feedback="fcps-fairfax" hidden>
+          <div role="group" aria-labelledby="feedback-question">
+            <p id="feedback-question">Did this help you figure out what to do next?</p>
+            <div class="feedback-actions">
+              <button class="btn" type="button" value="yes">Yes</button>
+              <button class="btn" type="button" value="not_yet">Not yet</button>
+            </div>
+          </div>
+          <p tabindex="-1" hidden>Thanks for your feedback.<span hidden> Still unsure? <a href="#faq">Browse common questions</a> or <a href="#parent-contact">contact us</a>.</span></p>
+        </div>
       </section>
 
       <section id="data">

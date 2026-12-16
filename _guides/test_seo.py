@@ -89,6 +89,22 @@ class GuideTests(unittest.TestCase):
             titles.add(html.unescape(re.search(r"<title>(.+?)</title>", page)[1]))
         self.assertEqual(len(urls), len(titles))
 
+    def test_guide_feedback(self):
+        self.assertNotIn("data-guide-feedback", (ROOT / "report-bullying/index.html").read_text())
+        for d in DISTRICTS:
+            with self.subTest(guide=d["key"]):
+                page = (ROOT / build.url_path(d)[1:] / "index.html").read_text()
+                self.assertEqual(page.count('id="feedback"'), 1)
+                self.assertIn(f'data-guide-feedback="{d["key"]}" hidden', page)
+                self.assertIn('href="#feedback"', page)
+                self.assertLess(page.index('id="step-8"'), page.index('id="feedback"'))
+                self.assertIn('aria-labelledby="feedback-question"', page)
+                self.assertIn('id="feedback-question">Did this help you figure out what to do next?', page)
+                self.assertIn('type="button" value="yes">Yes</button>', page)
+                self.assertIn('type="button" value="not_yet">Not yet</button>', page)
+                self.assertIn('id="parent-contact"', page)
+                self.assertIn('id="faq"', page)
+
     def test_published_guides(self):
         org = structured_data((ROOT / "index.html").read_text(), "Organization")
         self.assertEqual(org["@type"], "Organization")

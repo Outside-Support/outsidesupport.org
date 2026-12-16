@@ -45,6 +45,16 @@ li{margin:.3rem 0}
 .btn.primary:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
 .btn.amber{background:var(--amber);border-color:var(--amber);color:#2b1c02}
 
+.feedback{background:var(--teal-light);border-radius:14px;padding:1.15rem 1.3rem;color:var(--teal-dark)}
+.feedback p{margin:0}
+.feedback [role="group"]:not([hidden]),.feedback-actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.feedback [role="group"]{justify-content:space-between}
+#feedback-question{font-weight:600;flex:1 1 20rem}
+.feedback .btn{min-width:5.8rem;min-height:44px;padding:.55rem .95rem;justify-content:center}
+.feedback .btn:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:white}
+.feedback :focus-visible{outline:3px solid var(--teal-dark);outline-offset:3px}
+@media print{.feedback,[data-feedback-link]{display:none}}
+
 .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:3rem;margin-top:2.4rem;align-items:start}
 .toc{position:sticky;top:76px;font-size:.87rem}
 .toc b{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}

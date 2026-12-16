@@ -81,6 +81,26 @@
     }
   }
 
+  function wireGuideFeedback() {
+    document.querySelectorAll("[data-guide-feedback]").forEach(function (poll) {
+      var choices = poll.querySelector('[role="group"]');
+      var thanks = poll.querySelector('[tabindex="-1"]');
+      poll.querySelectorAll("button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (choices.hidden) return;
+          choices.hidden = true;
+          var helped = button.value === "yes";
+          thanks.querySelector("span").hidden = helped;
+          thanks.hidden = false;
+          thanks.focus({ preventScroll: true });
+          trackInquiryEvent(helped ? "guide_feedback_yes" : "guide_feedback_not_yet", poll.dataset.guideFeedback);
+        });
+      });
+      poll.hidden = false;
+      document.querySelector("[data-feedback-link]").hidden = false;
+    });
+  }
+
   function wireGroupInquiry() {
     var dialog = document.getElementById("group-inquiry");
     if (!dialog) return;
@@ -236,5 +256,6 @@
     wireEmailCapture();
     wireReferralCapture();
     wireGroupInquiry();
+    wireGuideFeedback();
   });
 })();

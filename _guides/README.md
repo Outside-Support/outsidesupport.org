@@ -57,6 +57,18 @@ use the same public `guide` key and a `lead_source` of
 direct referrals from a known guide or the directory. Other visits default to `website`.
 The event parameters contain no form values. No tracking cookies or storage are added by this code.
 
+## Guide feedback
+
+Each district guide offers one optional question after the eight steps. In GA4, compare
+event counts for `guide_feedback_yes` and `guide_feedback_not_yet`. Break them down by
+page path for district results. Both events use the existing public guide key and
+`district_guide` source. Neither starts an inquiry or sends a conversion to Ads.
+
+The first answer hides the choices for that page load. The site adds no identifiers
+or storage to prevent repeat votes. Counts reflect responses, not unique families.
+Report both counts alongside the share of Yes answers among respondents. Readers who
+skip the question or block analytics may be absent from the results.
+
 ## Research rules
 
 - Every phone number, email, form name, deadline and URL must come from an official page opened during

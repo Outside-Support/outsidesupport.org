@@ -33,7 +33,7 @@ GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
 </script>
 <link rel="stylesheet" href="/group-inquiry.css?v=parent-email">
 <script src="/contact-config.js" defer></script>
-<script src="/contact.js?v=parent-email" defer></script>
+<script src="/contact.js?v=guide-feedback" defer></script>
 """
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
@@ -378,6 +378,7 @@ def page(d, related, css, js):
 %(toc_data)s        <li><a href="#laws">The laws behind this</a></li>
         <li><a href="#group">Support for your child</a></li>
         <li><a href="#faq">Questions parents ask</a></li>
+        <li hidden data-feedback-link><a href="#feedback">Give feedback</a></li>
       </ol>
     </aside>
 
@@ -387,6 +388,16 @@ def page(d, related, css, js):
         <h2>%(steps_heading)s</h2>
         <ol class="steps">
 %(steps)s        </ol>
+        <div id="feedback" class="feedback" data-guide-feedback="%(guide_key)s" hidden>
+          <div role="group" aria-labelledby="feedback-question">
+            <p id="feedback-question">Did this help you figure out what to do next?</p>
+            <div class="feedback-actions">
+              <button class="btn" type="button" value="yes">Yes</button>
+              <button class="btn" type="button" value="not_yet">Not yet</button>
+            </div>
+          </div>
+          <p tabindex="-1" hidden>Thanks for your feedback.<span hidden> Still unsure? <a href="#faq">Browse common questions</a> or <a href="#parent-contact">contact us</a>.</span></p>
+        </div>
       </section>
 
 %(data)s      <section id="laws">
@@ -432,7 +443,7 @@ def page(d, related, css, js):
                   if d["updated"] != d["published"] else ""),
         qh=e(q["heading"]), qbody=q["body"], buttons=buttons, esc=e(q["escalate_label"]), qnote=q["note"],
         toc=toc, toc_data='        <li><a href="#data">Is it getting better or worse?</a></li>\n' if has_data else "",
-        steps_heading=e(d["steps_heading"]), steps=steps, data=data_section(d),
+        steps_heading=e(d["steps_heading"]), steps=steps, guide_key=e(d["key"]), data=data_section(d),
         laws="".join("          <li>%s</li>\n" % x for x in d["laws"]), faq_heading=e(d["faq_heading"]),
         plug=PLUG % group_trigger(d), inquiry=group_inquiry(d), parent_contact=parent_contact(d),
         faq="".join("        <details><summary>%s</summary><p>%s</p></details>\n" % (e(f["q"]), f["a"]) for f in d["faq"]),

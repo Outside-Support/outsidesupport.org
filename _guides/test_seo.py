@@ -89,6 +89,18 @@ class GuideTests(unittest.TestCase):
             titles.add(html.unescape(re.search(r"<title>(.+?)</title>", page)[1]))
         self.assertEqual(len(urls), len(titles))
 
+    def test_guide_actions(self):
+        directory = (ROOT / "report-bullying/index.html").read_text()
+        for d in DISTRICTS:
+            with self.subTest(guide=d["key"]):
+                page = (ROOT / build.url_path(d)[1:] / "index.html").read_text()
+                self.assertRegex(d["key"], r"^[a-z0-9-]+$")
+                self.assertEqual(page.count('var guideKey = ' + json.dumps(d["key"]) + ';'), 1)
+                self.assertEqual(page.count('data-copy="tpl1"'), 1)
+                for event in ("guide_sample_email_copy", "guide_return_after_click"):
+                    self.assertNotIn(event, directory)
+                    self.assertEqual(page.count('guideAction("' + event + '")'), 1)
+
     def test_guide_feedback(self):
         self.assertNotIn("data-guide-feedback", (ROOT / "report-bullying/index.html").read_text())
         for d in DISTRICTS:

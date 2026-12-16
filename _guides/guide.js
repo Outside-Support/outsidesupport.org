@@ -70,7 +70,90 @@
   var CFG=/*CHART*/null;
   if(CFG)chart("survey",CFG);
 
-  document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){
-    navigator.clipboard.writeText(document.getElementById(b.getAttribute("data-copy")).textContent).then(function(){var o=b.textContent;b.textContent="Copied";setTimeout(function(){b.textContent=o},1600)});
-  })});
+  // Only the public district key is included with these GA4 events.
+  var guideKey = /*GUIDE*/null;
+  function guideAction(name) {
+    if (!guideKey || typeof window.gtag !== "function") return;
+    try {
+      window.gtag("event", name, {send_to: "G-EQTMWCMP8Y", guide: guideKey});
+    } catch (err) { /* Analytics must not interrupt the guide. */ }
+  }
+
+  function watchForReturn() {
+    // A flag on just this entry covers Back without the page cache. Avoid
+    // pushState/replaceState, which GA4 can interpret as another page view.
+    var marker = "outside-support:guide-outbound";
+    var pending = false, away = false, timer;
+    function markEntry(outbound) {
+      try {
+        var nav = window.navigation;
+        if (!nav || !nav.currentEntry) return false;
+        var state = nav.currentEntry.getState();
+        if (outbound && state == null) nav.updateCurrentEntry({state: marker});
+        if (!outbound && state === marker) nav.updateCurrentEntry({state: null});
+        return state === marker;
+      } catch (err) { return false; } // In-memory detection still works.
+    }
+    function cancel() {
+      clearTimeout(timer);
+      pending = false;
+      markEntry(false);
+    }
+    function follow(event) {
+      if (pending) cancel();
+      if (event.defaultPrevented || !event.isTrusted || event.altKey ||
+          (event.type === "click" ? event.button !== 0 : event.button !== 1)) return;
+      var link = event.target.closest("a[href]");
+      if (!link || link.hasAttribute("download") || !/^https?:$/.test(link.protocol) ||
+          link.origin === location.origin || /^(www\.)?outsidesupport\.org$/.test(link.hostname)) return;
+      pending = true;
+      // Ignore clicks that never hide the guide, e.g. a file saved in place.
+      timer = setTimeout(cancel, 5000);
+      if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey &&
+          (!link.target || link.target === "_self")) {
+        markEntry(true);
+      }
+    }
+    function leave() {
+      if (!pending) return;
+      clearTimeout(timer);
+      pending = false;
+      away = true;
+    }
+    function resume() {
+      if (!away || document.visibilityState !== "visible") return;
+      away = false;
+      markEntry(false);
+      guideAction("guide_return_after_click");
+    }
+    try {
+      if (markEntry(false)) {
+        var nav = performance.getEntriesByType("navigation")[0];
+        away = !!nav && nav.type === "back_forward";
+      }
+    } catch (err) { /* Skip uncached returns if navigation timing is unavailable. */ }
+    document.addEventListener("click", follow);
+    document.addEventListener("auxclick", follow);
+    window.addEventListener("pagehide", leave);
+    window.addEventListener("pageshow", resume);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") leave();
+      else resume();
+    });
+  }
+  if (guideKey && typeof window.gtag === "function") watchForReturn();
+
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    var label = button.textContent, resetTimer;
+    button.addEventListener("click", async function () {
+      var template = document.getElementById(button.getAttribute("data-copy"));
+      try {
+        await navigator.clipboard.writeText(template.textContent);
+      } catch (err) { return; }
+      guideAction("guide_sample_email_copy");
+      clearTimeout(resetTimer);
+      button.textContent = "Copied";
+      resetTimer = setTimeout(function () { button.textContent = label; }, 1600);
+    });
+  });
 })();

@@ -43,7 +43,7 @@ Run from the repository root with Python 3 and Node.js 18 or later.
 ```sh
 python3 _guides/build.py
 python3 -B -m unittest discover -s _guides
-node --test _guides/test_contact.js
+node --test _guides/test_*.js
 ```
 
 The contact tests simulate the form endpoint and Google tags. The homepage, directory and
@@ -56,6 +56,28 @@ use the same public `guide` key and a `lead_source` of
 `district_guide` or `guide_directory`. For homepage submissions, the script recognizes
 direct referrals from a known guide or the directory. Other visits default to `website`.
 The event parameters contain no form values. No tracking cookies or storage are added by this code.
+
+## Guide actions
+
+GA4 enhanced measurement already collects outbound `click` events and `file_download`.
+Count sessions with either event once. A reporting PDF may trigger both. Check the
+link destination to separate a reporting form or portal from a policy or source.
+Use the landing page to group arrivals and the page path to locate the outbound link.
+
+Two additional events go only to GA4 with the public `guide` key. Neither is a lead
+or an Ads conversion. They add no clipboard text, addresses, URLs, or visitor IDs.
+
+- `guide_sample_email_copy` fires when the Copy email button successfully writes
+  the sample to the clipboard. It misses manual copies and cannot establish delivery.
+- `guide_return_after_click` fires once when a guide becomes visible again after
+  an external HTTP(S) link click followed by a page hide or tab switch within five
+  seconds. A fixed flag on the current navigation entry covers uncached Back in
+  supporting browsers. The flag clears on return, expiry, cancellation or reload.
+  No cookies or web storage are added. Older browsers may miss some returns. A
+  quick unrelated tab switch after a click can look like a return.
+
+In GA4 use sessions rather than event totals. A return can occur in a later session.
+No recorded return does not establish permanent departure or form completion.
 
 ## Guide feedback
 

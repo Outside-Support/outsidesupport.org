@@ -312,6 +312,7 @@ def page(d, related, css, js):
     has_data = bool(d.get("data"))
     chart_cfg = json.dumps(d["data"]["chart"], ensure_ascii=False) if has_data else "null"
     script = js.replace("/*CHART*/null", chart_cfg)
+    script = script.replace("/*GUIDE*/null", json.dumps(d["key"]).replace("</", "<\\/"))
     return """<!DOCTYPE html>
 <html lang="en">
 <head>

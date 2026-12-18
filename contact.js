@@ -14,8 +14,13 @@
   function trackAdsConversion() {
     try {
       var ads = window.OUTSIDE_SUPPORT_ADS || {};
-      if (ads.conversionSendTo && typeof window.gtag === "function") {
-        window.gtag("event", "conversion", { send_to: ads.conversionSendTo });
+      if (typeof window.gtag === "function") {
+        if (ads.conversionSendTo) {
+          window.gtag("event", "conversion", { send_to: ads.conversionSendTo });
+        }
+        if (ads.conversionSendToGrant) {
+          window.gtag("event", "conversion", { send_to: ads.conversionSendToGrant });
+        }
       }
     } catch (err) {
       if (window.console && console.warn) console.warn("Ads conversion tracking failed:", err);

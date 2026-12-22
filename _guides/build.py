@@ -29,7 +29,8 @@ GTAG = """<!-- Google tag (gtag.js) — GA4 + Google Ads -->
   gtag('js', new Date());
   gtag('config', 'G-EQTMWCMP8Y');
   gtag('config', 'AW-18565855510');
-  window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF' };
+  gtag('config', 'AW-18642011636');
+  window.OUTSIDE_SUPPORT_ADS = { conversionSendTo: 'AW-18565855510/wOvaCLnKnrUdEJby8ZRF', conversionSendToGrant: 'AW-18642011636/8lNNCLHQvc8dEPSLmrlF' };
 </script>
 <link rel="stylesheet" href="/group-inquiry.css?v=parent-email">
 <script src="/contact-config.js" defer></script>
